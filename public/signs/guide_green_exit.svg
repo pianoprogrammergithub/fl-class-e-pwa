@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Green Highway Guide Exit sign">
+  <rect x="14" y="38" width="172" height="124" rx="12" fill="#15803d" stroke="#ffffff" stroke-width="4"/>
+  <rect x="22" y="46" width="156" height="108" rx="8" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <text x="100" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#ffffff">EXIT 24</text>
+  <text x="100" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#ffffff">MIAMI</text>
+  <text x="100" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#ffffff">1 MILE ↗</text>
+</svg>

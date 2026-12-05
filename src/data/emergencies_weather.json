@@ -7,10 +7,10 @@
     "question": "Under Florida's expanded Move Over Law (FL Stat. § 316.126), which stopped roadside vehicles must you move over a lane for (or slow down 20 mph below the limit)?",
     "options": [
       "Only police cars with flashing blue lights",
-      "Emergency, sanitation, utility, tow vehicles, AND any disabled vehicle displaying hazard lights, flares, or emergency signage",
-      "Only ambulances on interstates"
+      "Only ambulances on interstates",
+      "Emergency, sanitation, utility, tow vehicles, AND any disabled vehicle displaying hazard lights, flares, or emergency signage"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Florida's expanded Move Over Law protects law enforcement, emergency, utility, sanitation, tow vehicles, AND any disabled motor vehicle stopped on the roadside with flashing hazard lights, flares, or emergency signage.",
     "sourceUrl": "https://www.flhsmv.gov/safety-center/driving-safety/move-over/"
   },
@@ -21,11 +21,11 @@
     "signId": null,
     "question": "Under Florida's Move Over Law, if you cannot safely change lanes and the posted speed limit is 20 mph or less, what speed must you slow down to?",
     "options": [
+      "5 mph",
       "15 mph",
-      "10 mph",
-      "5 mph"
+      "10 mph"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "If you cannot move over safely, slow to 20 mph below the posted limit—or slow to 5 mph when the posted speed limit is 20 mph or less.",
     "sourceUrl": "https://www.flhsmv.gov/safety-center/driving-safety/move-over/"
   },
@@ -52,10 +52,10 @@
     "question": "If your vehicle has Anti-Lock Brakes (ABS) and you must make an emergency stop, how should you brake?",
     "options": [
       "Pump the brake pedal rapidly",
-      "Press down hard on the brake pedal, hold it down continuously without pumping, and steer out of danger",
-      "Pull the parking brake immediately"
+      "Pull the parking brake immediately",
+      "Press down hard on the brake pedal, hold it down continuously without pumping, and steer out of danger"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "With ABS, press firmly and HOLD the brake pedal continuously (do not pump) while steering around danger.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -66,11 +66,11 @@
     "signId": null,
     "question": "How does emergency braking differ if your vehicle has older CONVENTIONAL (non-ABS) brakes?",
     "options": [
-      "Press and hold as hard as possible until wheels lock",
       "Pump the brakes smoothly (apply, release, reapply) to prevent wheel lockup and maintain steering control",
+      "Press and hold as hard as possible until wheels lock",
       "Never touch the brakes"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "With conventional non-ABS brakes, gently pumping the brake pedal prevents the wheels from locking and skidding.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -97,10 +97,10 @@
     "question": "What should you do if your right wheels drop off the edge of the pavement onto a lower shoulder?",
     "options": [
       "Slam the brakes and yank the wheel hard left",
-      "Ease off the gas, hold the wheel firmly and steer straight, brake lightly, wait until clear, then turn back onto the pavement sharply at slow speed",
-      "Accelerate to climb back on quickly"
+      "Accelerate to climb back on quickly",
+      "Ease off the gas, hold the wheel firmly and steer straight, brake lightly, wait until clear, then turn back onto the pavement sharply at slow speed"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Never swerve back onto the pavement at high speed. Ease off the gas, steer straight, slow down, and turn back onto the road at low speed when clear.",
     "sourceUrl": "https://www.lowestpricetrafficschool.com/handbooks/driver/en/5/32"
   },
@@ -111,11 +111,11 @@
     "signId": null,
     "question": "If your vehicle begins to skid on a wet or slick road, what is the correct recovery action?",
     "options": [
-      "Slam the brakes and steer opposite the skid",
       "Take your foot off the gas, avoid slamming brakes, and steer in the direction of the skid to straighten the vehicle",
+      "Slam the brakes and steer opposite the skid",
       "Accelerate hard"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Ease off the gas, avoid slamming the brakes, and steer in the direction of the skid until the car straightens out.",
     "sourceUrl": "https://www.lowestpricetrafficschool.com/handbooks/driver/en/5/32"
   },
@@ -142,10 +142,10 @@
     "question": "If you are involved in a minor traffic crash with no injuries and your car is drivable but blocking traffic, what must you do?",
     "options": [
       "Leave the car in the travel lane until police arrive",
-      "Move the vehicle out of the flow of traffic (to the shoulder or nearby lot) if safe to do so",
-      "Drive home and call police later"
+      "Drive home and call police later",
+      "Move the vehicle out of the flow of traffic (to the shoulder or nearby lot) if safe to do so"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Under Florida's \"Move It\" law, move drivable vehicles out of active traffic lanes after a minor non-injury crash.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/dl-handbook-study-guide-answer-locations.pdf"
   },
@@ -156,11 +156,11 @@
     "signId": null,
     "question": "If your regular foot brakes suddenly fail while driving, what should you do?",
     "options": [
-      "Turn off the engine immediately",
       "Pump the brake pedal hard and fast (non-ABS), shift to a lower gear, and apply the parking brake slowly while holding the release button/lever",
+      "Turn off the engine immediately",
       "Shift into Park at highway speed"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Pump conventional brakes, downshift to a lower gear for engine braking, and apply the parking brake gradually while holding the release lever so the rear wheels do not lock.",
     "sourceUrl": "https://www.lowestpricetrafficschool.com/handbooks/driver/en/5/32"
   },
@@ -187,10 +187,10 @@
     "question": "On wet roads, your tires can lose traction and begin hydroplaning at speeds as low as:",
     "options": [
       "20 mph",
-      "35 mph",
-      "55 mph"
+      "55 mph",
+      "35 mph"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Hydroplaning can begin at speeds as low as 35 mph in standing water. Ease off the gas and steer straight until tires regain grip.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -201,11 +201,11 @@
     "signId": null,
     "question": "If an oncoming car at night does not dim its high-beam headlights, where should you look to avoid being temporarily blinded?",
     "options": [
-      "Directly into the oncoming headlights",
       "Down and to the right edge of your lane (the white edge line)",
+      "Directly into the oncoming headlights",
       "In your rearview mirror"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Avoid glare by glancing toward the right edge of your lane until the oncoming vehicle passes.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -232,11 +232,821 @@
     "question": "If your vehicle gets caught in a flooded roadway and water is rising, what should you do?",
     "options": [
       "Drive rapidly through deep standing water",
-      "Never drive through flooded roads (\"Turn Around, Don't Drown\"); if trapped, abandon the vehicle for higher ground immediately",
-      "Stay inside with windows rolled up"
+      "Stay inside with windows rolled up",
+      "Never drive through flooded roads (\"Turn Around, Don't Drown\"); if trapped, abandon the vehicle for higher ground immediately"
+    ],
+    "correctIndex": 2,
+    "explanation": "Just a foot or two of moving water can sweep away a vehicle. Never drive into flooded roadways.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L205",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your gas pedal jams or sticks to the floor while driving, what is the proper emergency sequence?",
+    "options": [
+      "Shift into Neutral, apply steady brake pressure to stop, and turn off the ignition (without turning the key to LOCK)",
+      "Turn the ignition key immediately to the LOCK position while steering",
+      "Pump the gas pedal repeatedly while staying in Drive"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shifting to Neutral disconnects engine power from the wheels so you can brake safely. Never turn the key to LOCK while moving, as that locks the steering wheel.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L206",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Why must you NEVER turn the ignition key all the way to the \"LOCK\" position while your vehicle is still moving?",
+    "options": [
+      "It immediately deploys the airbags",
+      "It locks the steering wheel so you can no longer steer the vehicle",
+      "It causes the headlights to burst"
     ],
     "correctIndex": 1,
-    "explanation": "Just a foot or two of moving water can sweep away a vehicle. Never drive into flooded roadways.",
+    "explanation": "Turning the key to LOCK engages the steering column lock while moving, making it impossible to steer off the roadway.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L207",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "After driving through deep standing water, your brakes may become wet and lose stopping power. How should you dry them safely?",
+    "options": [
+      "Drive at highway speed for 5 minutes without touching the brakes",
+      "Pull the emergency parking brake sharply at 40 mph",
+      "Test the brakes lightly, then drive slowly in a low gear while gently applying the brakes until stopping power returns"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gently pressing the brake pedal while driving slowly in a low gear creates light friction heat that evaporates water from the brake pads/rotors.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L208",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your vehicle stalls directly on railroad tracks and a train is approaching, what must you do IMMEDIATELY?",
+    "options": [
+      "Abandon the vehicle immediately and run at a 45-degree angle AWAY from the tracks and TOWARD the approaching train",
+      "Stay inside with your seatbelt fastened and call 911",
+      "Run straight away from the tracks in the same direction the train is traveling"
+    ],
+    "correctIndex": 0,
+    "explanation": "Running at a 45-degree angle toward the approaching train keeps you out of the debris blast zone if the train strikes your car.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L209",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your vehicle stalls on railroad tracks and NO train is visible, what should you do after exiting safely?",
+    "options": [
+      "Stand on the tracks to wave down any train",
+      "Move well clear of the tracks and call the Emergency Notification System (ENS) number posted on the blue sign at the crossing (or 911)",
+      "Wait inside the vehicle until another motorist pushes you"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every public rail crossing has a blue ENS sign with a toll-free rail emergency number and crossing ID so dispatchers can halt approaching trains.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L210",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your vehicle plunges into deep water and begins to submerge, what is the MOST critical immediate action to escape?",
+    "options": [
+      "Wait until the cabin completely fills with water before unbuckling",
+      "Try to kick open the front windshield first",
+      "Unbuckle seatbelts and immediately open or break a side window before outside water pressure prevents doors or windows from opening"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrical systems often work briefly before shorting out, and outside water pressure quickly pins doors shut. Escaping through a side window immediately is critical.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L211",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If a fire starts under the hood or near the fuel tank of your vehicle, what should you NEVER put on a gasoline or diesel fire?",
+    "options": [
+      "Water — water spreads burning fuel rather than extinguishing it",
+      "A Class B/C dry-chemical fire extinguisher",
+      "Sand or dirt on a very small contained flame"
+    ],
+    "correctIndex": 0,
+    "explanation": "Never pour water on a gasoline, diesel, or oil fire because fuel floats on water and spreads the flames. Pull over, shut off the engine, evacuate everyone, and stay well clear.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L212",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If smoke or flames appear from under your hood while driving, what should you do first?",
+    "options": [
+      "Open the hood wide immediately to inspect the engine",
+      "Pull completely off the road, turn off the ignition, get all passengers safely away from the vehicle, and call 911",
+      "Speed up to blow the flames out with airflow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never open the hood during an engine fire because rushing oxygen can trigger a violent flare-up. Evacuate and keep a safe distance.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L213",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your vehicle breaks down on a Florida interstate or expressway, where should you pull over if possible?",
+    "options": [
+      "Stop directly in the right travel lane with hazard lights on",
+      "Stop just past the crest of a hill where traffic slows down",
+      "Move all four wheels completely off the paved roadway onto the shoulder where your car is visible for at least 200 feet in both directions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Getting all four wheels off the travel lanes with at least 200 feet of clear sight distance dramatically lowers the risk of being rear-ended.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L214",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When stranded on an interstate shoulder due to a breakdown, which side of the vehicle should passengers exit from?",
+    "options": [
+      "Exit from the side AWAY from moving traffic and wait well away from the roadway behind a guardrail if available",
+      "Exit from the driver's side facing traffic so drivers see you",
+      "Stand directly behind the trunk waving your arms"
+    ],
+    "correctIndex": 0,
+    "explanation": "Never stand on the traffic side or behind a disabled car on a highway. Exit away from traffic and move to a safe spot off the shoulder.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L215",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Besides turning on your emergency flashers, what visual distress signals does the Florida Driver License Handbook recommend when broken down on a highway?",
+    "options": [
+      "Leave the headlights off and close the hood tightly",
+      "Tie a white cloth to the left door handle or antenna and raise the hood",
+      "Place your spare tire in the right travel lane"
+    ],
+    "correctIndex": 1,
+    "explanation": "A raised hood and a white cloth tied to the left door handle or antenna are standard distress signals alerting Florida Highway Patrol and motorists that you need assistance.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L216",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "From a cell phone in Florida, what star-code dials the Florida Highway Patrol (FHP) directly for roadside emergencies or aggressive drivers?",
+    "options": [
+      "*911",
+      "*511",
+      "*FHP (*347)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dialing *FHP (*347) connects you directly to the nearest Florida Highway Patrol communications center (or dial 911 for life-threatening emergencies).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L217",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "In Florida, what number can drivers call (or check online/app) for real-time statewide traffic conditions, crashes, and road closures?",
+    "options": [
+      "511",
+      "311",
+      "811"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida's FL511 system provides real-time traffic, construction, crash, and evacuation route information statewide.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L218",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Under Florida's expanded Move Over Law (FL Stat. § 316.126), if you see a disabled passenger car on the shoulder displaying emergency road flares or hazard lights on a multi-lane highway, what must you do?",
+    "options": [
+      "Only move over for police cars and ambulances",
+      "Vacate the lane closest to the disabled vehicle as soon as it is safe to do so (or slow to 20 mph below the posted speed limit if you cannot move over)",
+      "Flash your high beams and maintain 70 mph"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida's expanded Move Over Law protects disabled motor vehicles displaying hazard lights, flares, or emergency signage just like emergency and utility vehicles.",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/driving-safety/move-over/"
+  },
+  {
+    "id": "L219",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Under Florida Statute § 316.126 (Move Over Law), if you are on a two-lane road with a 45 mph speed limit and approach a stopped sanitation truck with flashing lights, what speed must you slow down to?",
+    "options": [
+      "35 mph",
+      "40 mph",
+      "25 mph (20 mph below the posted 45 mph speed limit)"
+    ],
+    "correctIndex": 2,
+    "explanation": "On a two-lane road where you cannot vacate the adjacent lane, you must slow down to 20 mph less than the posted speed limit (45 - 20 = 25 mph).",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/driving-safety/move-over/"
+  },
+  {
+    "id": "L220",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Under Florida Statute § 316.2397, when is it ILLEGAL to drive with your hazard (four-way) flashers turned ON?",
+    "options": [
+      "On any roadway with a posted speed limit below 55 mph, or in light rain/normal visibility",
+      "During extreme low visibility (heavy rain, fog, or smoke) on a highway with a 55+ mph speed limit",
+      "When your vehicle is legally stopped on the shoulder due to a breakdown"
+    ],
+    "correctIndex": 0,
+    "explanation": "Driving with hazard lights on is permitted ONLY during extremely low visibility on highways with a speed limit of 55 mph or higher; otherwise it is prohibited while moving.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.2397.html"
+  },
+  {
+    "id": "L221",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you are driving on a 40 mph city avenue during a heavy rainstorm, may you legally turn on your flashing hazard lights while driving?",
+    "options": [
+      "Yes, hazard lights are legal in rain on any road",
+      "No — driving with hazard lights in low visibility is only legal on highways with a posted speed limit of 55 mph or higher",
+      "Yes, if you drive in the right lane"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.2397 restricts moving hazard-light use strictly to highways posted at 55 mph or higher during extremely low visibility.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.2397.html"
+  },
+  {
+    "id": "L222",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your headlights suddenly fail completely while driving at night, what should you do immediately?",
+    "options": [
+      "Slam on the brakes in the middle of the travel lane",
+      "Keep driving until you reach a gas station using streetlights",
+      "Try the dimmer switch and headlight switch once, turn on your parking lights or hazard flashers, slow down, and steer safely off the roadway"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flicking the dimmer/headlight switch may restore lights; if not, parking or hazard lights give minimal visibility while you slow and pull safely off the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L223",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your hood suddenly flies up and blocks your windshield while driving, what should you do?",
+    "options": [
+      "Look through the gap under the hood or out the driver's side window, ease off the gas, signal, and pull safely off the road",
+      "Slam the brakes hard immediately in your lane",
+      "Unbuckle and lean completely out the window while accelerating"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stay calm, peer through the lower gap or left window to keep your bearings, brake gently, and pull off onto the shoulder.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L224",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your power steering suddenly fails while driving, what happens and how should you respond?",
+    "options": [
+      "The steering wheel disconnects completely from the tires",
+      "Steering becomes much heavier and harder to turn, but you still have mechanical steering — grip firmly with both hands, slow down, and pull off the road",
+      "You must shift immediately into Reverse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Loss of power steering assist makes steering heavy, not impossible. Use both hands to steer firmly and bring the vehicle safely to a stop off the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L225",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "During a rear-wheel skid on wet pavement, if the rear of your car slides to the right, which direction should you steer?",
+    "options": [
+      "Steer sharply to the left while slamming the brakes",
+      "Take your hands off the wheel so it self-centers",
+      "Ease off the gas, stay off the brakes, and steer smoothly to the right (in the direction you want the front of the car to go)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Steer smoothly in the direction you want the vehicle to travel (toward the skid), avoid slamming the brakes, and avoid over-correcting.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L226",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What causes a vehicle to hydroplane on a wet Florida road?",
+    "options": [
+      "A thin wedge of water builds up under the tires faster than the tread can channel it away, lifting the tires off the pavement",
+      "Driving with properly inflated new tires at 20 mph",
+      "Using low-beam headlights in rain"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hydroplaning occurs when water separates tire rubber from the asphalt, causing complete loss of steering and braking traction — especially with worn tread or excessive speed.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L227",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you feel your steering go suddenly light and your tires begin to hydroplane on a wet road, what should you do?",
+    "options": [
+      "Brake hard and turn the steering wheel sharply toward the shoulder",
+      "Ease your foot off the accelerator, keep the steering wheel straight, and let the car slow gradually until tires regain contact with the road",
+      "Accelerate slightly to push through the puddle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never slam the brakes or jerk the wheel while hydroplaning. Easing off the gas allows the tires to settle back onto the pavement.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L228",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When is a Florida road surface MOST dangerously slippery during a rainstorm?",
+    "options": [
+      "After 3 hours of steady downpour",
+      "Only when temperatures drop below freezing",
+      "During the first 10 to 30 minutes of rain, when water mixes with oil, grease, and rubber residue on the asphalt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dry-weather oil and grime rise to the surface during the first minutes of rain, creating an extremely slick film before heavier rain washes it away.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L229",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Why should you avoid using cruise control on wet, flooded, or rainy roads?",
+    "options": [
+      "If your tires hydroplane, cruise control may accelerate the wheels and worsen a loss of control",
+      "Cruise control automatically shuts off your windshield wipers",
+      "Cruise control disables your headlights"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keeping direct foot control of the accelerator lets you ease off the gas immediately if you hit standing water or lose traction.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L230",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your vehicle's brakes fail and pumping the pedal does not restore pressure, what should you do next?",
+    "options": [
+      "Turn off the ignition to LOCK immediately",
+      "Shift to a lower gear to use engine braking, sound your horn/flash lights to warn others, and gently apply the parking brake while keeping the release ready so wheels do not lock",
+      "Jump out of the moving vehicle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Downshifting slows the vehicle using engine compression, and gradual parking brake pressure brings you to a controlled stop without locking the rear wheels.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L231",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When you experience a sudden tire blowout at highway speed, why must you avoid slamming on the brakes?",
+    "options": [
+      "Braking does not work when a tire is flat",
+      "The brakes will overheat instantly",
+      "Hard braking can throw the vehicle off balance and trigger a violent spin or rollover"
+    ],
+    "correctIndex": 2,
+    "explanation": "Grip the wheel firmly with both hands, ease off the gas, steer straight until speed drops, and then brake gently while pulling off the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L232",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your right-side tires drop off the paved edge onto a lower unpaved shoulder, what is the FIRST thing you should do?",
+    "options": [
+      "Hold the steering wheel firmly, ease off the gas without braking hard, and straddle the pavement edge until you slow down",
+      "Jerk the steering wheel sharply to the left to jump back onto the pavement",
+      "Accelerate firmly to climb the lip of the asphalt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jerking back onto a raised pavement lip at speed can sling your car across into oncoming traffic. Slow down smoothly first, check traffic, then steer gently back onto the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L233",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What happens when a vehicle with Anti-Lock Brakes (ABS) activates during a panic stop?",
+    "options": [
+      "You must pump the pedal rapidly to help the computer",
+      "You may feel rapid pulsing or hear grinding/clicking in the brake pedal — keep pressing down firmly and steadily while steering",
+      "The steering wheel locks until the car stops"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pedal pulsation and clicking are normal signs that ABS is modulating brake pressure so your wheels do not lock and you can continue steering around hazards.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L234",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you are driving into thick fog or heavy wildfire smoke on a Florida highway and visibility drops to near zero, what should you do?",
+    "options": [
+      "Stop directly in the middle of the right travel lane with headlights on",
+      "Turn on high beams and follow closely behind a semi-truck's taillights",
+      "Slow down drastically, use low beams, and if you must stop, pull completely off the highway away from travel lanes and turn off your exterior lights (except as safe) so approaching cars do not mistake you for a moving lane"
+    ],
+    "correctIndex": 2,
+    "explanation": "In zero-visibility fog/smoke, never stop in a travel lane. Pull completely off the road well away from traffic; leaving taillights on while parked near the edge can draw confused drivers into rear-ending you.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L235",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Why is it dangerous to drive through flooded streets or standing water of unknown depth (\"Turn Around, Don't Drown\")?",
+    "options": [
+      "Even 6 to 12 inches of moving water can stall a car or sweep it off the road, and flooded water hides washed-out pavement and downed power lines",
+      "Only because water gets your floor mats wet",
+      "SUVs and pickup trucks are immune to being swept away by floodwater"
+    ],
+    "correctIndex": 0,
+    "explanation": "Just 12 inches of rushing water can carry away most passenger cars, and 2 feet can sweep away SUVs and trucks. Always turn around and find an alternate route.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L236",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What is the danger of running a vehicle's engine inside a closed garage or sitting in a parked car with a leaking exhaust system?",
+    "options": [
+      "Rapid tire deflation",
+      "Carbon monoxide poisoning — an odorless, colorless, deadly gas that can quickly cause unconsciousness or death",
+      "Overcharging the car battery"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbon monoxide has no smell or color. Never run an engine in an enclosed space, and repair exhaust leaks immediately.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L237",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you are driving at night and feel drowsy, heavy-eyed, or find yourself drifting across lane lines, what is the ONLY truly effective remedy?",
+    "options": [
+      "Turn up the radio and open a window",
+      "Drink cold water and keep pushing for another 100 miles",
+      "Pull off the highway at a safe rest area or parking area and sleep or switch to a rested driver"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loud music, cold air, and caffeine are short-lived at best. Only actual sleep or switching drivers eliminates drowsy driving impairment.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L238",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "At night, why should you keep your interior dashboard lights dimmed to a comfortable low level and avoid turning on overhead dome lights?",
+    "options": [
+      "Bright interior light reflects off the windshield and narrows your pupils, reducing your ability to see dark hazards outside",
+      "Interior lights automatically dim your exterior headlights",
+      "It is illegal to have any dashboard illumination at night"
+    ],
+    "correctIndex": 0,
+    "explanation": "Keeping interior lighting low preserves your night vision and minimizes windshield glare.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L239",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When driving during heavy rain or fog at dusk, what is the safest way to track your lane position if oncoming headlights create glare?",
+    "options": [
+      "Stare directly at the center yellow line",
+      "Glance toward the solid white line along the right edge of the roadway as a visual guide",
+      "Flash your high beams continuously at oncoming cars"
+    ],
+    "correctIndex": 1,
+    "explanation": "Looking slightly toward the right edge line keeps your vehicle centered while avoiding temporary night blindness from oncoming headlights.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L240",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If an animal (such as a deer or dog) suddenly darts directly in front of your vehicle on a highway, what is usually safer than swerving sharply into another lane?",
+    "options": [
+      "Swerve abruptly into oncoming traffic to avoid hitting the animal",
+      "Close your eyes and accelerate",
+      "Brake firmly in a straight line while staying in your lane — sudden swerving often causes fatal rollovers or head-on collisions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brake hard while maintaining lane control rather than swerving violently into oncoming lanes, trees, or ditches.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L241",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What must you do if you are involved in a traffic crash that causes property damage (even to an unattended parked car) or injury?",
+    "options": [
+      "Stop immediately at the scene, check for injuries, call 911/law enforcement if required, and exchange name, address, registration, and insurance information",
+      "Leave the scene if the other car is empty and looks undamaged",
+      "Wait until the next business day to report an injury crash"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leaving the scene of a crash (hit-and-run) is a serious crime in Florida. For an unattended vehicle, you must try to locate the owner or leave a written notice with your contact details and notify police.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L242",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you are involved in a minor fender-bender on a busy highway with NO injuries and your vehicle can still be driven safely, what does Florida law require?",
+    "options": [
+      "Leave your cars blocking the travel lanes until a police officer photographs them",
+      "Move your vehicle out of the travel lanes onto the shoulder or nearest safe off-road area so you do not block traffic or cause a secondary crash",
+      "Drive straight home and call your insurer later"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.061 (\"Move It\" law) requires moving drivable vehicles out of traffic lanes after minor property-damage crashes to prevent dangerous secondary collisions.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L243",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What is the penalty in Florida for leaving the scene of a crash involving injury or death (felony hit-and-run)?",
+    "options": [
+      "A $100 non-criminal traffic ticket",
+      "A 30-day license suspension only",
+      "Felony charges, mandatory driver license revocation (at least 3 years), heavy fines, and mandatory prison time for fatal crashes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Florida's Aaron Cohen Life Protection Act, felony hit-and-run carries severe prison sentences and mandatory license revocation.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L244",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you witness a crash and stop to help an injured person, when should you move an injured victim?",
+    "options": [
+      "Do NOT move an injured person unless there is immediate life-threatening danger such as fire, rising floodwater, or oncoming traffic",
+      "Always pull them out of the car immediately onto the grass",
+      "Seat them upright immediately and give them water"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moving someone with a hidden spinal or neck injury can cause permanent paralysis. Only move them if staying poses an immediate fatal threat.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L245",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When driving in strong gusty crosswinds (such as during tropical storms or on high Florida bridges), how should you maintain control?",
+    "options": [
+      "Hold the steering wheel loosely with one hand",
+      "Reduce speed, grip the steering wheel firmly with both hands, and watch for sudden wind gusts when passing large trucks or leaving sheltered areas",
+      "Speed up to increase aerodynamic downforce"
+    ],
+    "correctIndex": 1,
+    "explanation": "High bridges and open causeways expose vehicles to sudden crosswinds. Slowing down and holding the wheel firmly keeps you centered in your lane.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L246",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What should you do if a traffic signal stops working completely during a hurricane power outage?",
+    "options": [
+      "Drive straight through if you are on the wider road",
+      "Follow the car in front of you without stopping",
+      "Treat the dark intersection as a four-way STOP — come to a complete stop and yield right-of-way before proceeding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.1235 requires every driver approaching an inoperative/dark traffic signal to stop completely and proceed as at a four-way stop.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L247",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When driving through a coastal area or bridge with standing saltwater or debris after a storm, what extra hazard should you watch for?",
+    "options": [
+      "Downed energized power lines, washed-out road shoulders, and non-working traffic signals",
+      "Only slower speed limits",
+      "There are no hazards once rain stops"
+    ],
+    "correctIndex": 0,
+    "explanation": "Never drive over or near downed power lines — assume every downed wire is live and report it to 911 immediately.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L248",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If a live electrical power line falls onto your vehicle during a storm or crash, what is the safest action?",
+    "options": [
+      "Step out quickly with one foot on the ground and one hand on the car door",
+      "Stay inside the vehicle, call 911, warn bystanders to stay far back, and wait for utility crews to cut power (only jump completely clear without touching car and ground together if the car catches fire)",
+      "Push the wire off the hood with a wooden broom"
+    ],
+    "correctIndex": 1,
+    "explanation": "Touching the energized car and the ground simultaneously completes an electrical circuit through your body. Stay inside unless fire forces a clear two-footed jump.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L249",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What is the proper hand position on the steering wheel recommended for modern vehicles equipped with driver-side airbags?",
+    "options": [
+      "Top center of the wheel (12 o'clock) with one hand",
+      "Crossed hands at 10 and 2 directly over the airbag cover",
+      "9 o'clock and 3 o'clock (or 8 and 4) on the outer rim, keeping at least 10 inches between your chest and the steering wheel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Keeping hands at 9 & 3 (or 8 & 4) and sitting at least 10 inches back prevents your arms or chest from being injured if the airbag deploys.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L250",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If a vehicle is approaching head-on in your lane and will not move back, what is the recommended defensive evasive action?",
+    "options": [
+      "Slow down immediately, sound your horn and flash headlights, and steer to the RIGHT (toward the right shoulder) — never swerve left into their lane",
+      "Swerve left into the opposing lane to swap sides",
+      "Speed up and hold your lane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Steering to the right avoids a head-on collision even if the other driver suddenly wakes up and jerks back into their own lane.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L251",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If you are about to be hit from behind while stopped at a light and cannot move forward, what helps reduce whiplash injury?",
+    "options": [
+      "Unbuckle your seatbelt immediately",
+      "Keep your foot firmly on the brake, press your head back against the properly adjusted head restraint, and brace",
+      "Lean forward over the steering wheel"
+    ],
+    "correctIndex": 1,
+    "explanation": "A properly adjusted head restraint (centered behind the middle of your head) and firm brake pressure minimize neck whiplash and keep you from being pushed into cross traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L252",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Why is it dangerous to drive with under-inflated tires on hot Florida highways?",
+    "options": [
+      "Under-inflated tires make the speedometer read too slow",
+      "Under-inflated tires only wear the center of the tread",
+      "Under-inflated tires flex excessively, build up extreme heat, lengthen stopping distances, and can suffer sudden blowouts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Check tire pressure monthly when tires are cold using the PSI listed on the driver-side door jamb sticker (not the max PSI on the tire sidewall).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L253",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your engine temperature warning light turns red or the temperature gauge spikes into the hot zone while driving, what should you do?",
+    "options": [
+      "Turn off the A/C, pull safely off the road, shut off the engine, and NEVER open a hot radiator cap until the engine cools completely",
+      "Immediately twist off the radiator cap to release steam",
+      "Keep driving at 65 mph to force air through the grille"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opening a hot pressurized radiator cap sprays scalding coolant and steam. Let the engine cool thoroughly before checking coolant.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L254",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What does an illuminated red battery/charging warning icon on your dashboard while driving mean?",
+    "options": [
+      "Your fuel tank is empty",
+      "The charging system/alternator is not charging the battery — turn off non-essential electronics (A/C, radio) and drive directly to a safe place or repair shop before the car stalls",
+      "Your tire pressure is low"
+    ],
+    "correctIndex": 1,
+    "explanation": "When the alternator fails, the car runs strictly on remaining battery charge and can shut down unexpectedly.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L255",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What should you do if your red OIL PRESSURE warning light comes on while driving?",
+    "options": [
+      "Continue driving another 50 miles to your destination",
+      "Rev the engine to push more oil through",
+      "Pull off the road safely as soon as possible and shut off the engine immediately to prevent severe engine seizure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loss of oil pressure can destroy an engine within seconds and cause sudden stalling in traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L256",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When driving in heavy sun glare at sunrise or sunset, what helps you stay safe?",
+    "options": [
+      "Keep your windshield clean inside and out, use sunglasses and your sun visor, slow down, and increase following distance",
+      "Turn on your high-beam headlights",
+      "Follow closer to the car ahead to use its shadow"
+    ],
+    "correctIndex": 0,
+    "explanation": "A dirty windshield scatters sunlight into blinding glare. Slowing down and increasing following distance offsets reduced visibility.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L257",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "Why should you keep your windshield wipers and washer fluid reservoir in good working condition in Florida?",
+    "options": [
+      "Only to pass annual state emissions testing",
+      "Sudden Florida tropical downpours and road spray can blind your windshield in seconds; worn blades smear water and reduce visibility",
+      "Windshield wipers are optional on passenger cars"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida law requires working windshield wipers, and sudden heavy rainstorms demand crisp wiper blades and full washer fluid.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L258",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What does \"defensive driving\" mean according to the Official Florida Driver License Handbook?",
+    "options": [
+      "Driving aggressively so other motorists give you space",
+      "Driving strictly 10 mph below every speed limit",
+      "Anticipating hazards, scanning ahead, maintaining space cushions, and being prepared to react safely to other drivers' mistakes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Defensive driving combines visual scanning, proper following distance, speed control, and expecting the unexpected from other road users.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   }
 ]

@@ -202,12 +202,38 @@ if (lawsCount < 38) {
   errors.push(`Insufficient 'laws' pool: need at least 38, found ${lawsCount}`);
 }
 
+const dist = [0, 0, 0];
+for (const item of allQuestions) {
+  if (Number.isInteger(item.q.correctIndex) && item.q.correctIndex >= 0 && item.q.correctIndex <= 2) {
+    dist[item.q.correctIndex]++;
+  }
+}
+const pct = dist.map((n) => (allQuestions.length > 0 ? (n / allQuestions.length) * 100 : 0));
+const warnings = [];
+['A', 'B', 'C'].forEach((letter, idx) => {
+  if (pct[idx] < 30 || pct[idx] > 37) {
+    warnings.push(
+      `Answer distribution skew: option ${letter} is ${pct[idx].toFixed(1)}% (${dist[idx]}/${allQuestions.length}), outside recommended 30%–37% range`
+    );
+  }
+});
+
 console.log('=== FL Class E Question Pool Validation ===');
 console.log(`Packs checked: ${EXPECTED_FILES.length}`);
 console.log(`Signs: ${signsCount}`);
 console.log(`Laws:  ${lawsCount}`);
 console.log(`Total: ${allQuestions.length}`);
 console.log(`SVGs verified: ${referencedSigns.size}`);
+console.log(
+  `Answer balance (A/B/C): A=${dist[0]} (${pct[0].toFixed(1)}%), B=${dist[1]} (${pct[1].toFixed(1)}%), C=${dist[2]} (${pct[2].toFixed(1)}%)`
+);
+
+if (warnings.length > 0) {
+  console.warn(`\nWARNINGS (${warnings.length}):`);
+  for (const w of warnings) {
+    console.warn(`  ! ${w}`);
+  }
+}
 
 if (errors.length > 0) {
   console.error(`\nFAILED with ${errors.length} error(s):`);

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="US Route 1 shield">
+  <path d="M36,36 Q100,18 164,36 L154,60 Q174,90 162,134 Q146,164 100,180 Q54,164 38,134 Q26,90 46,60 Z" fill="#ffffff" stroke="#111827" stroke-width="6"/>
+  <text x="100" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#111827">U.S.</text>
+  <text x="100" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="72" fill="#111827">1</text>
+</svg>

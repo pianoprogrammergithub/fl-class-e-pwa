@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="No Bicycles sign">
+  <rect x="16" y="16" width="168" height="168" rx="12" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+  <rect x="23" y="23" width="154" height="154" rx="8" fill="none" stroke="#111827" stroke-width="3"/>
+  <circle cx="72" cy="118" r="18" fill="none" stroke="#111827" stroke-width="6"/>
+  <circle cx="128" cy="118" r="18" fill="none" stroke="#111827" stroke-width="6"/>
+  <path d="M72,118 L94,86 L128,118 M94,86 L118,86 L128,118 M94,86 L86,74 M118,86 L124,74 L132,74" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="#dc2626" stroke-width="14"/>
+  <line x1="56" y1="56" x2="144" y2="144" stroke="#dc2626" stroke-width="14"/>
+</svg>

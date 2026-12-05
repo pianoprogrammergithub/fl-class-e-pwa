@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Steady Red Left Arrow Signal">
+  <rect x="52" y="52" width="96" height="96" rx="16" fill="#111827" stroke="#334155" stroke-width="4"/>
+  <circle cx="100" cy="100" r="34" fill="#1f2937"/>
+  <path d="M120,100 L90,100" stroke="#ef4444" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="74,100 98,82 98,118" fill="#ef4444"/>
+</svg>

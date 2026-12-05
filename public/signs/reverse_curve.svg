@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Reverse Curve warning sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <path d="M78,154 C78,124 122,122 122,94 C122,82 112,74 112,66" fill="none" stroke="#111827" stroke-width="13" stroke-linecap="round"/>
+  <polygon points="112,44 94,72 130,72" fill="#111827"/>
+</svg>

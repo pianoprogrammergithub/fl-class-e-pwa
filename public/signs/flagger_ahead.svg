@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Flagger Ahead orange work zone sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#f97316" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <circle cx="100" cy="60" r="10" fill="#111827"/>
+  <path d="M90,74 L110,74 L112,110 L108,144 L98,144 L98,116 L92,144 L82,144 L88,108 Z" fill="#111827"/>
+  <line x1="110" y1="84" x2="136" y2="84" stroke="#111827" stroke-width="7" stroke-linecap="round"/>
+  <line x1="136" y1="64" x2="136" y2="122" stroke="#111827" stroke-width="5"/>
+  <polygon points="136,52 146,52 152,58 152,68 146,74 136,74 130,68 130,58" fill="#dc2626" stroke="#111827" stroke-width="2"/>
+</svg>

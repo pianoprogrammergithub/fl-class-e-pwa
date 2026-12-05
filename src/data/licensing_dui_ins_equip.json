@@ -6,11 +6,11 @@
     "signId": null,
     "question": "Under Florida's updated Implied Consent Law (FL Stat. § 316.1932 & § 316.1939), what happens on a driver's FIRST refusal to take a lawful breath or urine test after a DUI arrest?",
     "options": [
-      "A written warning only",
       "Automatic 1-year license suspension AND a criminal second-degree misdemeanor charge",
+      "A written warning only",
       "A 30-day suspension only"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Effective October 1, 2025, a first refusal to submit to a lawful breath or urine test results in a 1-year license suspension (18 months for subsequent refusals) and a second-degree misdemeanor criminal charge.",
     "sourceUrl": "https://floridalel.info/resources/implied-consent/"
   },
@@ -37,10 +37,10 @@
     "question": "What does Florida Personal Injury Protection (PIP) cover, and within how many days of a crash must you get initial medical care to qualify?",
     "options": [
       "100% of car repairs within 30 days",
-      "80% of medical expenses and 60% of lost wages (up to $10,000) regardless of fault, if initial medical care is received within 14 days",
-      "Only damage to the other driver's car"
+      "Only damage to the other driver's car",
+      "80% of medical expenses and 60% of lost wages (up to $10,000) regardless of fault, if initial medical care is received within 14 days"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "PIP pays 80% of covered medical expenses and 60% of lost wages up to $10,000 regardless of fault, provided initial medical care is obtained within 14 days.",
     "sourceUrl": "https://flapersonalinjury.com/insurance-coverage-limits-florida/"
   },
@@ -51,11 +51,11 @@
     "signId": null,
     "question": "Under Florida's Financial Responsibility Law (FL Stat. Ch. 324), if an at-fault driver causes a crash with injuries, what minimum Bodily Injury Liability coverage is required?",
     "options": [
-      "$5,000 per person / $10,000 per crash",
       "$10,000 per person / $20,000 per crash (plus $10,000 PDL and $10,000 PIP)",
+      "$5,000 per person / $10,000 per crash",
       "$50,000 per person / $100,000 per crash"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Florida's Financial Responsibility Law requires at-fault drivers in injury crashes to carry at least $10,000/$20,000 Bodily Injury Liability, $10,000 PDL, and $10,000 PIP.",
     "sourceUrl": "https://www.flhsmv.gov/insurance/involved-in-a-crash/"
   },
@@ -67,10 +67,10 @@
     "question": "Under FL Stat. § 316.065, you must immediately contact law enforcement after a crash if there is an injury, death, or estimated property damage of at least:",
     "options": [
       "$100",
-      "$250",
-      "$500"
+      "$500",
+      "$250"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Drivers must immediately report any crash involving injury, death, or at least $500 in estimated vehicle or property damage.",
     "sourceUrl": "https://www.flhsmv.gov/insurance/involved-in-a-crash/"
   },
@@ -82,10 +82,10 @@
     "question": "In Florida, what Blood/Breath Alcohol Level (BAL) is the legal DUI limit for drivers age 21+, and what is the Zero Tolerance limit for drivers UNDER 21?",
     "options": [
       "0.10% (21+) / 0.05% (under 21)",
-      "0.08% (21+) / 0.02% (under 21)",
-      "0.05% (21+) / 0.01% (under 21)"
+      "0.05% (21+) / 0.01% (under 21)",
+      "0.08% (21+) / 0.02% (under 21)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Drivers 21+ are legally impaired at 0.08% BAL; drivers under 21 face an automatic 6-month suspension at 0.02% BAL or higher.",
     "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/education-courses/dui-and-iid/florida-dui-administrative-suspension-laws/"
   },
@@ -96,11 +96,11 @@
     "signId": null,
     "question": "Under Florida's Point System, what license suspension applies if you accumulate 12 points in 12 months, 18 points in 18 months, or 24 points in 36 months?",
     "options": [
-      "15 days / 60 days / 6 months",
       "30 days / 3 months / 1 year",
+      "15 days / 60 days / 6 months",
       "60 days / 6 months / 2 years"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "FLHSMV Point Suspensions: 12 pts/12 mos = 30 days; 18 pts/18 mos = 3 months; 24 pts/36 mos = 1 year.",
     "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-suspensions-revocations/points-point-suspensions/"
   },
@@ -127,10 +127,10 @@
     "question": "If you move to a new Florida address or legally change your name, within how many days must you update your Florida driver license?",
     "options": [
       "10 days",
-      "30 days",
-      "60 days"
+      "60 days",
+      "30 days"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Florida law requires updating your driver license or ID card within 30 days of an address or legal name change.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -141,11 +141,11 @@
     "signId": null,
     "question": "For a teen holding a Florida Learner's License, what are the driving hour rules during the FIRST 3 months vs. AFTER 3 months?",
     "options": [
-      "Anytime with a friend age 18+",
       "First 3 months: daylight hours only; After 3 months: until 10 p.m. — ALWAYS with a licensed driver age 21+ in the front passenger seat",
+      "Anytime with a friend age 18+",
       "Until midnight from day one"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Learner's license holders may drive only during daylight for the first 3 months, and until 10 p.m. after 3 months, always accompanied by a licensed driver 21+ in the closest front seat.",
     "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
   },
@@ -172,10 +172,10 @@
     "question": "What are the nighttime driving curfews for licensed 16-year-old and 17-year-old drivers in Florida (unless driving to/from work or with a licensed adult 21+)?",
     "options": [
       "16: 10 p.m.–6 a.m. / 17: midnight–5 a.m.",
-      "16: may NOT drive 11 p.m.–6 a.m. / 17: may NOT drive 1 a.m.–5 a.m.",
-      "16: 9 p.m.–7 a.m. / 17: 11 p.m.–6 a.m."
+      "16: 9 p.m.–7 a.m. / 17: 11 p.m.–6 a.m.",
+      "16: may NOT drive 11 p.m.–6 a.m. / 17: may NOT drive 1 a.m.–5 a.m."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Licensed 16-year-olds may drive only 6 a.m.–11 p.m.; licensed 17-year-olds may drive only 5 a.m.–1 a.m. (work or 21+ licensed driver excepted).",
     "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
   },
@@ -186,11 +186,11 @@
     "signId": null,
     "question": "What happens if a minor under 18 receives 6 points on their Florida driving record within a 12-month period?",
     "options": [
-      "No action until 12 points",
       "Their license is automatically restricted to \"Business Purposes Only\" for 12 months or until age 18, whichever comes first",
+      "No action until 12 points",
       "A $25 fine only"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "A minor who accumulates 6 points in 12 months is automatically restricted to \"Business Purposes Only\" for 12 months or until age 18.",
     "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
   },
@@ -217,10 +217,10 @@
     "question": "In Florida, two red taillights must be visible from how far away, and two red brake lights must be visible from how far away in daytime?",
     "options": [
       "Taillights 300 ft / Brake lights 100 ft",
-      "Taillights 1,000 ft / Brake lights 300 ft",
-      "Taillights 500 ft / Brake lights 500 ft"
+      "Taillights 500 ft / Brake lights 500 ft",
+      "Taillights 1,000 ft / Brake lights 300 ft"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Required rear lighting: two red taillights visible from 1,000 feet, and two red brake lights visible from 300 feet in daytime.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -231,11 +231,11 @@
     "signId": null,
     "question": "Florida equipment laws require a working horn audible from at least ____ feet, and a rearview mirror showing at least ____ feet to the rear.",
     "options": [
-      "50 feet / 100 feet",
       "200 feet / 200 feet",
+      "50 feet / 100 feet",
       "500 feet / 500 feet"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Your horn must be heard from at least 200 feet away, and your rearview mirror must provide a clear view of at least 200 feet to the rear.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   },
@@ -262,11 +262,791 @@
     "question": "Which of the following vehicle equipment items is ILLEGAL on a standard passenger car in Florida?",
     "options": [
       "Two separate braking systems",
-      "Red lights visible from the front, blue lights, a siren/bell/whistle, or a loud muffler heard from more than 50 feet",
-      "Amber front turn signals"
+      "Amber front turn signals",
+      "Red lights visible from the front, blue lights, a siren/bell/whistle, or a loud muffler heard from more than 50 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Red lights visible from the front, blue lights (law enforcement only), sirens/bells/whistles, and excessively loud or smoking mufflers are illegal on passenger vehicles.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L259",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida Statute § 316.530, when towing another vehicle with a chain, rope, or cable, what visibility warning MUST be attached to the connection?",
+    "options": [
+      "A white flag or cloth at least 12 inches square",
+      "A red flag at least 18 inches square",
+      "A yellow reflective triangle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.530 requires displaying a white flag or cloth not less than 12 inches square on any chain, rope, or cable used to tow another vehicle.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.530.html"
+  },
+  {
+    "id": "L260",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida Statute § 316.530, what is the MAXIMUM legal length of a drawbar or tow connection between two vehicles (except for indivisible poles, pipes, or machinery)?",
+    "options": [
+      "10 feet",
+      "15 feet",
+      "25 feet"
     ],
     "correctIndex": 1,
-    "explanation": "Red lights visible from the front, blue lights (law enforcement only), sirens/bells/whistles, and excessively loud or smoking mufflers are illegal on passenger vehicles.",
+    "explanation": "The drawbar or other connection between a towing vehicle and towed vehicle may not exceed 15 feet in length (with narrow exceptions for indivisible loads like utility poles).",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.530.html"
+  },
+  {
+    "id": "L261",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "If cargo extends 4 feet or more beyond the REAR of your vehicle, what warning markers does Florida law require during the DAY and at NIGHT?",
+    "options": [
+      "A white 12-inch flag day and night",
+      "No marker is needed under 6 feet",
+      "A red flag at least 18 inches square during the day, and a red light visible from at least 500 feet at night"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rear loads extending 4+ feet require an 18-inch square red flag by day and a red lamp visible from 500 feet at night (plus red reflectors/lights if wider than 2 feet).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L262",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "How far may a cargo load legally extend past the FRONT of a passenger vehicle in Florida?",
+    "options": [
+      "No more than 3 feet beyond the front wheels or front bumper",
+      "Up to 6 feet if marked with a red flag",
+      "Up to 10 feet during daylight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida law limits front-projecting loads to no more than 3 feet beyond the front wheels or front bumper of the vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L263",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "How far may a load legally project beyond the LEFT side (fender line) of a passenger vehicle in Florida?",
+    "options": [
+      "Up to 12 inches",
+      "It may NOT extend beyond the line of the fenders on the left side (and no more than 6 inches beyond the right fenders)",
+      "Up to 18 inches on either side"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.510 prohibits loads on passenger cars from extending past the left fender line or more than 6 inches past the right fender line.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L264",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "When towing a trailer in Florida, what safety equipment is required between the towing vehicle and trailer in addition to the main hitch?",
+    "options": [
+      "Only a padlock on the trailer door",
+      "Two white flags on the rear bumper",
+      "Safety chains or cables strong enough to hold the trailer if the hitch disconnects, plus working brake/tail/turn lights (and trailer brakes if GVWR is 3,000 lbs or more)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trailers must have safety chains, proper lighting, and independent brakes when gross weight reaches 3,000 pounds or more.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L265",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida Statute § 316.306, in which zones is holding or operating a wireless device in a HANDHELD manner strictly illegal while driving (even for voice calls)?",
+    "options": [
+      "Designated school crossings, active school zones, and active work zones where construction personnel are present",
+      "Only inside hospital parking garages",
+      "Only on interstate highways"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida's hands-free law strictly bans handheld wireless device use in school crossings, active school zones, and active work zones with workers present.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.306.html"
+  },
+  {
+    "id": "L266",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida's Wireless Communications While Driving Law, when is texting on a handheld phone legally allowed while in the driver's seat?",
+    "options": [
+      "When driving slowly in traffic under 15 mph",
+      "Only when the vehicle is completely stationary (e.g., stopped at a red light) — or when reporting an emergency/crime or using voice-to-text/navigation hands-free",
+      "Whenever both hands are not needed on a straight highway"
+    ],
+    "correctIndex": 1,
+    "explanation": "Texting while a motor vehicle is in motion is a primary offense in Florida. Handheld use in active school/work zones is illegal even for phone calls.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.306.html"
+  },
+  {
+    "id": "L267",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's updated Implied Consent Law (effective October 2025), what are the penalties for a FIRST refusal to submit to a lawful breath or urine test after a DUI arrest?",
+    "options": [
+      "A 90-day suspension with no criminal charge",
+      "A $50 administrative fee only",
+      "A 1-year administrative license suspension AND a second-degree misdemeanor criminal charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Effective October 2025 under FL Stat. § 316.1932 & § 316.1939, a first refusal carries a 1-year license suspension and is now a second-degree misdemeanor.",
+    "sourceUrl": "https://floridalel.info/resources/implied-consent/"
+  },
+  {
+    "id": "L268",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Implied Consent Law, what are the penalties for a SECOND or subsequent refusal to submit to a lawful breath or urine test?",
+    "options": [
+      "An 18-month license suspension AND a first-degree misdemeanor criminal charge",
+      "A 6-month suspension and a civil infraction",
+      "A 1-year suspension with no criminal penalty"
+    ],
+    "correctIndex": 0,
+    "explanation": "A second or subsequent refusal results in an 18-month administrative license suspension and a first-degree misdemeanor charge.",
+    "sourceUrl": "https://floridalel.info/resources/implied-consent/"
+  },
+  {
+    "id": "L269",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What does Florida's \"Implied Consent\" law mean the moment you accept a Florida driver license and drive on Florida roads?",
+    "options": [
+      "You consent to random vehicle searches without probable cause",
+      "You automatically consent to submit to a lawful chemical test of your breath, urine, or blood if lawfully arrested for DUI",
+      "You consent to letting passengers drive your car"
+    ],
+    "correctIndex": 1,
+    "explanation": "By driving in Florida, you legally consent to approved chemical testing if a law enforcement officer has probable cause to arrest you for DUI.",
+    "sourceUrl": "https://floridalel.info/resources/implied-consent/"
+  },
+  {
+    "id": "L270",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Zero Tolerance law, what Blood/Breath Alcohol Level (BAL) triggers an immediate administrative license suspension for a driver UNDER age 21?",
+    "options": [
+      "0.08% or higher",
+      "0.05% or higher",
+      "0.02% or higher (6-month suspension for a first offense; 1-year suspension for a second offense)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida enforces a strict 0.02% BAL Zero Tolerance limit for drivers under age 21, triggering an automatic 6-month suspension on a first offense.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L271",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What is the legal Blood/Breath Alcohol Level (BAL) limit for a driver operating a COMMERCIAL motor vehicle (CDL) in Florida?",
+    "options": [
+      "0.04% or higher",
+      "0.08% or higher",
+      "0.10% or higher"
+    ],
+    "correctIndex": 0,
+    "explanation": "Commercial drivers are held to a stricter 0.04% BAL limit in Florida (half the standard 0.08% adult Class E limit).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L272",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "In Florida, which factors trigger ENHANCED DUI penalties (higher fines, longer jail time, and mandatory Ignition Interlock Device) even on a first conviction?",
+    "options": [
+      "Driving a red sports car",
+      "Having a BAL of 0.15% or higher, OR having a minor under 18 in the vehicle at the time of the DUI",
+      "Being pulled over on a weekday"
+    ],
+    "correctIndex": 1,
+    "explanation": "A BAL of 0.15% or higher or transporting a minor while DUI significantly increases minimum fines, imprisonment limits, and mandates an Ignition Interlock Device.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L273",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Can you be convicted of DUI in Florida for driving while impaired by legal prescription medications or over-the-counter allergy/cold drugs?",
+    "options": [
+      "No — DUI laws apply strictly to alcohol and illegal street drugs",
+      "Only if you also drank alcohol",
+      "Yes — DUI applies to impairment by alcohol, illegal drugs, OR legal prescription/over-the-counter medications that impair normal faculties"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida's DUI statute covers any controlled substance or chemical/medication that impairs your normal physical or mental driving faculties.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L274",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What is the ONLY effective way to sober up and lower your Blood Alcohol Level (BAL) after drinking alcohol?",
+    "options": [
+      "Time — your liver processes roughly one standard drink per hour",
+      "Drinking two cups of strong black coffee",
+      "Taking a cold shower and eating greasy food"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coffee, cold showers, and exercise do not speed up alcohol metabolism. Only time lowers BAL.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L275",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Open Container Law, where must an opened bottle of wine or alcohol be kept if transported in a passenger car?",
+    "options": [
+      "In the front cup holder if the cap is screwed back on",
+      "In a locked glove compartment, locked trunk, or other non-passenger area inaccessible to the driver and passengers",
+      "On the backseat floorboard"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.1936 prohibits possessing an open alcoholic beverage container inside the passenger compartment of a vehicle on a roadway.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L276",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What is the Florida driver license suspension period if you accumulate 18 points within 18 months?",
+    "options": [
+      "30 days",
+      "60 days",
+      "3 months (90 days)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida point suspensions: 12 points in 12 months = 30 days; 18 points in 18 months = 3 months; 24 points in 36 months = 1 year.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L277",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How long does FLHSMV suspend a Florida driver license when 24 points are accumulated over a 36-month period?",
+    "options": [
+      "6 months",
+      "3 months",
+      "1 full year"
+    ],
+    "correctIndex": 2,
+    "explanation": "Accumulating 24 points within 36 months triggers a 1-year suspension of your Florida driving privilege.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L278",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are assessed on a Florida driving record for unlawful speeding that results in a crash, OR leaving the scene of a crash with property damage over $50?",
+    "options": [
+      "3 points",
+      "6 points",
+      "4 points"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both speeding resulting in a crash and leaving the scene of a property-damage crash (> $50) carry 6 points — the highest single-violation point tier.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L279",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are added to a Florida driving record for reckless driving, passing a stopped school bus, or running a red light?",
+    "options": [
+      "2 points",
+      "6 points",
+      "4 points"
+    ],
+    "correctIndex": 2,
+    "explanation": "Reckless driving, passing a stopped school bus, running a red light, and speeding more than 15 mph over the limit each carry 4 points.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L280",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are added to a Florida driving record for a child restraint violation or a moving violation not resulting in a crash (such as failing to yield or improper lane change)?",
+    "options": [
+      "3 points",
+      "6 points",
+      "1 point"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard moving violations (including child restraint violations, open container as driver, and speeding <= 15 mph over) add 3 points.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L281",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Habitual Traffic Offender (HTO) law, how long is your license revoked if you accumulate 3 major convictions (like DUI or driving while suspended) or 15 point-bearing moving violations within 5 years?",
+    "options": [
+      "1 year",
+      "5 years",
+      "6 months"
+    ],
+    "correctIndex": 1,
+    "explanation": "Being classified as a Habitual Traffic Offender results in a mandatory 5-year driver license revocation.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L282",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "If you fail to maintain continuous Florida PIP ($10,000) and PDL ($10,000) insurance on a registered Florida vehicle, what can FLHSMV do?",
+    "options": [
+      "Nothing until your next license renewal",
+      "Add 2 points to your driving record only",
+      "Suspend your driver license AND vehicle license plate/registration for up to 3 years, with reinstatement fees up to $500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida continuously verifies insurance electronically. Letting PIP/PDL lapse while holding a Florida tag triggers suspension of both license and registration.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/"
+  },
+  {
+    "id": "L283",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's PIP (Personal Injury Protection) No-Fault insurance, what percentage of reasonable medical expenses does PIP typically cover up to the $10,000 limit?",
+    "options": [
+      "80% of necessary and reasonable medical expenses (and 60% of lost wages), provided initial care is received within 14 days of the crash",
+      "100% of vehicle body repairs",
+      "50% of medical bills only if the other driver was at fault"
+    ],
+    "correctIndex": 0,
+    "explanation": "PIP covers 80% of reasonable medical bills and 60% of lost wages up to $10,000 regardless of fault, subject to the 14-day initial medical treatment deadline.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/"
+  },
+  {
+    "id": "L284",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What does Florida's mandatory $10,000 Property Damage Liability (PDL) insurance pay for?",
+    "options": [
+      "Repairs to your own vehicle if you hit a tree",
+      "Damage you or a covered driver cause to someone else's vehicle or property in a crash",
+      "Your own hospital emergency room bills"
+    ],
+    "correctIndex": 1,
+    "explanation": "PDL covers damage you cause to other people's cars, fences, poles, or property — NOT damage to your own vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/"
+  },
+  {
+    "id": "L285",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Financial Responsibility Law, if you are convicted of DUI in Florida, what special high-limit bodily injury liability insurance must you carry for 3 years?",
+    "options": [
+      "$10,000/$20,000 Bodily Injury only",
+      "No extra insurance is required after a first DUI",
+      "$100,000 per person / $300,000 per crash Bodily Injury Liability and $50,000 Property Damage Liability (FR-44)"
+    ],
+    "correctIndex": 2,
+    "explanation": "DUI convictions require an FR-44 certificate showing 100/300/50 liability limits for 3 years — ten times the standard 10/20/10 FR limits.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/"
+  },
+  {
+    "id": "L286",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "If you are in a minor crash with property damage under $500 and NO injuries, where law enforcement does not file an official crash report, what must you do within 10 days?",
+    "options": [
+      "Submit a Driver Report of Traffic Crash (self-report) to FLHSMV within 10 days",
+      "Nothing needs to be documented",
+      "Turn in your license plate at the tax collector"
+    ],
+    "correctIndex": 0,
+    "explanation": "When a crash is not investigated by law enforcement, drivers must file a self-report of the crash with FLHSMV within 10 days.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L287",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "If a new Florida resident establishes residency, starts a job, or enrolls children in Florida public school, within how many days must they obtain a Florida driver license?",
+    "options": [
+      "10 days",
+      "30 days",
+      "90 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "New Florida residents must obtain a Florida driver license within 30 days of establishing residency (and register their vehicle within 10 days of employment/residency).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L288",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What documents are you legally required to carry with you whenever you drive a motor vehicle in Florida?",
+    "options": [
+      "Your birth certificate and vehicle title",
+      "Only a photo of your driver license on your phone",
+      "Your valid physical driver license, vehicle registration certificate, and proof of Florida PIP/PDL insurance"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida law requires carrying your valid driver license, current registration, and proof of insurance whenever operating a motor vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L289",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "When a teen holds a Florida Learner's License, who must sit in the front passenger seat beside them at all times while driving?",
+    "options": [
+      "A licensed driver age 21 or older",
+      "Any licensed friend age 18 or older",
+      "Any adult passenger even without a driver license"
+    ],
+    "correctIndex": 0,
+    "explanation": "A learner's license holder must always be accompanied by a licensed driver who is at least 21 years old occupying the closest seat to the right of the driver.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L290",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "After the FIRST 3 months of holding a Florida Learner's License, what are the permitted driving hours?",
+    "options": [
+      "24 hours a day with no restriction",
+      "From 6:00 a.m. to 10:00 p.m. (always supervised by a licensed driver 21+)",
+      "Daylight hours only until age 18"
+    ],
+    "correctIndex": 1,
+    "explanation": "During the first 3 months, learner's license holders may drive only during daylight hours; after 3 months, hours extend to 6:00 a.m.–10:00 p.m.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L291",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "For a licensed 16-year-old driver in Florida, when is driving between 11:00 p.m. and 6:00 a.m. legally permitted?",
+    "options": [
+      "Anytime if driving with two teen friends",
+      "Never under any circumstances",
+      "Only when accompanied by a licensed driver age 21 or older, OR when traveling directly to or from work"
+    ],
+    "correctIndex": 2,
+    "explanation": "16-year-old curfew is 11:00 p.m. to 6:00 a.m. (17-year-old curfew is 1:00 a.m. to 5:00 a.m.), with exceptions for work travel or a licensed 21+ passenger.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L292",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What course must every first-time Florida driver license applicant complete before being issued a Class E license (unless already licensed in another state/country)?",
+    "options": [
+      "The Traffic Law and Substance Abuse Education (TLSAE) course (or Driver Education Licensing Assistance Program)",
+      "A defensive motorcycle riding course",
+      "A commercial trucking apprenticeship"
+    ],
+    "correctIndex": 0,
+    "explanation": "First-time Florida drivers must complete the approved Traffic Law & Substance Abuse Education (TLSAE) course before receiving a learner's or Class E license.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L293",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida's Seat Belt Law, who MUST wear a safety belt in a moving passenger vehicle?",
+    "options": [
+      "Only the driver and children under 12",
+      "The driver, all front-seat passengers regardless of age, and ALL passengers under age 18 in any seating position",
+      "Only passengers on interstate highways"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.614 is a primary-enforcement seat belt law requiring belts for the driver, all front-seat passengers, and all passengers under 18 anywhere in the vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L294",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "If you must wear glasses or contact lenses to pass the Florida FLHSMV vision screening (20/40 minimum acuity), what restriction applies?",
+    "options": [
+      "A Corrective Lenses restriction is placed on your license, and you must legally wear them whenever you drive",
+      "You are restricted to daylight driving only",
+      "No restriction is placed on your license"
+    ],
+    "correctIndex": 0,
+    "explanation": "Drivers who require glasses or contact lenses to meet Florida's 20/40 vision standard receive a corrective-lenses restriction and must wear them whenever operating a vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L295",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What is the legal consequence in Florida for knowingly driving a motor vehicle while your driver license is suspended, canceled, or revoked (DWLS)?",
+    "options": [
+      "A minor parking ticket with no points",
+      "A criminal misdemeanor offense (escalating to a third-degree felony on a third or subsequent conviction) and a major strike toward Habitual Traffic Offender revocation",
+      "Only a  late fee"
+    ],
+    "correctIndex": 1,
+    "explanation": "Knowingly driving with a suspended or revoked license is a criminal offense in Florida; three convictions within 5 years trigger a 5-year Habitual Traffic Offender revocation.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L296",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Where should a rear-facing infant car seat NEVER be placed in a vehicle?",
+    "options": [
+      "In the center of the rear seat",
+      "In the front passenger seat in front of an active passenger airbag",
+      "Behind the driver's seat"
+    ],
+    "correctIndex": 1,
+    "explanation": "An inflating front passenger airbag strikes the back of a rear-facing infant seat with lethal force. Children 12 and under are always safest properly restrained in the back seat.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L297",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What is the minimum legal tire tread depth required for passenger vehicle tires in Florida?",
+    "options": [
+      "1/32 of an inch",
+      "4/32 of an inch",
+      "2/32 of an inch (measurable using the Lincoln penny test — if the top of Lincoln's head is visible, replace the tire)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida requires at least 2/32 inch of tread depth so tires can evacuate water and maintain traction on wet roads.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L298",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What color turn signal lights are legally required on the FRONT and REAR of a passenger vehicle in Florida?",
+    "options": [
+      "White or amber in front; red or amber in the rear",
+      "Blue in front; green in the rear",
+      "Red in front; white in the rear"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida equipment law requires white or amber front turn signals and red or amber rear turn signals.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L299",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Which exterior colored lights are STRICTLY PROHIBITED from being displayed on a private passenger vehicle in Florida?",
+    "options": [
+      "Amber turn signals and white headlights",
+      "Red lights visible from the front, OR blue lights visible from any direction (reserved exclusively for emergency and law enforcement vehicles)",
+      "White backup lights when in reverse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Private vehicles may never show red lights from the front or blue lights anywhere; blue lights are reserved strictly for law enforcement.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L300",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "In Florida, how many independent braking systems must every passenger motor vehicle have in good working order?",
+    "options": [
+      "One — only the foot brake",
+      "Three — foot, engine, and air brakes",
+      "Two separate means of applying brakes: a service (foot) brake and a parking (emergency) brake"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida requires both a working hydraulic service brake (capable of stopping within 25 ft at 20 mph) and a separate mechanical parking/emergency brake.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L301",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida window-tinting laws, how far down the front windshield may non-reflective tinting material be applied?",
+    "options": [
+      "Only above the AS-1 line (top strip of the windshield)",
+      "Over the entire front windshield as long as it is 50% tint",
+      "Down to the halfway point of the windshield"
+    ],
+    "correctIndex": 0,
+    "explanation": "Front windshield tinting is strictly limited to above the manufacturer's AS-1 line; dark tint below that line impairs night visibility and is illegal.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L302",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What is Florida's legal rule regarding vehicle mufflers and exhaust systems?",
+    "options": [
+      "Exhaust cutouts and straight pipes are legal on highways",
+      "Every motor vehicle must have a working muffler in constant operation to prevent excessive or unusual noise and fumes, and muffler bypasses/cutouts are illegal",
+      "Mufflers are required only inside city limits"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.272 requires a functioning muffler and prohibits exhaust cutouts or modifications that amplify noise beyond factory levels.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L303",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "In Florida, if your rear window is blocked by cargo or a trailer so the inside rearview mirror cannot see 200 feet behind you, what equipment is required?",
+    "options": [
+      "No mirrors are required if you have a backup camera",
+      "Only a left-side mirror",
+      "Outside mirrors on the left and right sides giving a clear view of the highway at least 200 feet to the rear"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every vehicle must have a mirror reflecting at least 200 feet to the rear; if the interior mirror is obstructed, outside side mirrors must provide that view.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L304",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What does Florida law prohibit regarding television screens or video displays inside a motor vehicle?",
+    "options": [
+      "Any video screen displaying entertainment/TV visible to the driver while driving (except GPS navigation, backup cameras, or vehicle telemetry displays)",
+      "Rear-seat DVD screens visible only to backseat passengers",
+      "Dashboard GPS navigation maps"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.303 prohibits operating a vehicle with a television or entertainment video screen visible from the driver's seat.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L305",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida's littering law, what is the penalty for throwing trash or lighted cigarettes from a vehicle onto a public highway?",
+    "options": [
+      "A verbal warning only",
+      "Fines starting at $150 (up to $1,000+ or felony charges for large/commercial dumping), possible community service, and points/penalties",
+      "Littering is legal outside city limits"
+    ],
+    "correctIndex": 1,
+    "explanation": "Littering from a vehicle — especially tossing lighted cigarettes that spark brush fires — carries steep fines and potential criminal penalties in Florida.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L306",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What is Florida's rule on riding in the open cargo bed of a pickup truck?",
+    "options": [
+      "Anyone of any age may ride in an open pickup bed on interstates",
+      "Riding in a pickup bed is completely banned for all ages everywhere",
+      "Minors under age 18 are strictly prohibited from riding in the unenclosed cargo area of a pickup truck on limited-access facilities or public highways (unless properly secured by seatbelts)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.2015 forbids minors under 18 from riding in an open pickup bed without federally approved restraints.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L307",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What does Florida's \"Class E\" driver license authorize you to operate?",
+    "options": [
+      "Any non-commercial motor vehicle with a Gross Vehicle Weight Rating (GVWR) of less than 26,001 pounds, plus mopeds and recreational vehicles (RVs)",
+      "18-wheeler commercial tractor-trailers over 26,001 pounds",
+      "Motorcycles over 50cc without a motorcycle endorsement"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Class E license covers standard non-commercial cars, SUVs, vans, pickup trucks under 26,001 lbs GVWR, and RVs; motorcycles over 50cc require a separate motorcycle endorsement.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L308",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "How long is a standard Florida Class E driver license valid for drivers under age 80 before renewal is required?",
+    "options": [
+      "4 years",
+      "8 years (drivers age 80 and older must renew every 6 years with a vision test)",
+      "12 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard Florida Class E licenses are valid for 8 years; drivers age 80+ renew every 6 years and must pass a vision test each renewal.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L309",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What happens if you knowingly lend your vehicle to someone whose driver license is suspended or who is unlicensed?",
+    "options": [
+      "Only the borrower faces legal consequences",
+      "Nothing if they are a family member",
+      "You can be charged with a misdemeanor and held financially liable under Florida's Dangerous Instrumentality Doctrine for any crash they cause"
+    ],
+    "correctIndex": 2,
+    "explanation": "Allowing an unlicensed or suspended person to drive your vehicle is illegal in Florida and exposes the vehicle owner to civil and criminal liability.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L310",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Before registering a vehicle in Florida, what must be attached to the rear of the vehicle and kept clean and readable at all times?",
+    "options": [
+      "A valid Florida license plate securely fastened, unobstructed by tinted covers or frames that hide numbers/decals, and lit by a white light readable from 50 feet at night",
+      "Both front and rear Florida license plates",
+      "A tinted plastic shield over the plate to prevent glare"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida issues a single rear license plate. Covering or obscuring the plate letters, numbers, or validation decal is illegal, and the plate light must illuminate it from 50 feet.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   }
 ]

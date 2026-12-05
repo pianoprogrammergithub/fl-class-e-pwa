@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="School Speed Limit 20 When Flashing sign">
+  <rect x="24" y="12" width="152" height="176" rx="12" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+  <rect x="31" y="19" width="138" height="162" rx="8" fill="none" stroke="#111827" stroke-width="3"/>
+  <rect x="31" y="19" width="138" height="36" rx="4" fill="#d9f900" stroke="#111827" stroke-width="2.5"/>
+  <text x="100" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#111827">SCHOOL</text>
+  <text x="100" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#111827">SPEED LIMIT</text>
+  <text x="100" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="56" fill="#111827">20</text>
+  <text x="100" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#111827">WHEN FLASHING</text>
+</svg>

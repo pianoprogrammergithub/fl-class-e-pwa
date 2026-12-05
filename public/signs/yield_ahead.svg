@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Yield Ahead warning sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <polygon points="100,44 84,66 116,66" fill="#111827"/>
+  <rect x="94" y="62" width="12" height="16" fill="#111827"/>
+  <polygon points="64,90 136,90 100,154" fill="#dc2626" stroke="#111827" stroke-width="3"/>
+  <polygon points="78,99 122,99 100,137" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Deer Crossing warning sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <path d="M68,128 L76,102 L116,96 L130,72 L142,74 L134,88 L124,108 L134,136 L124,138 L114,114 L88,116 L78,136 Z" fill="#111827"/>
+  <path d="M128,74 L122,56 M132,72 L136,54" stroke="#111827" stroke-width="4" stroke-linecap="round"/>
+</svg>

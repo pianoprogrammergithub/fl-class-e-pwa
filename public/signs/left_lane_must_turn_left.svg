@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Left Lane Only Must Turn Left sign">
+  <rect x="28" y="12" width="144" height="176" rx="12" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+  <rect x="35" y="19" width="130" height="162" rx="8" fill="none" stroke="#111827" stroke-width="3"/>
+  <path d="M122,126 L122,80 A16,16 0 0,0 106,64 L82,64" fill="none" stroke="#111827" stroke-width="14" stroke-linecap="round"/>
+  <polygon points="56,64 88,44 88,84" fill="#111827"/>
+  <text x="100" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="30" fill="#111827">ONLY</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Flashing Red Traffic Signal">
+  <rect x="52" y="52" width="96" height="96" rx="16" fill="#111827" stroke="#334155" stroke-width="4"/>
+  <circle cx="100" cy="100" r="28" fill="#ef4444"/>
+  <g stroke="#ef4444" stroke-width="6" stroke-linecap="round">
+    <line x1="100" y1="18" x2="100" y2="38"/>
+    <line x1="100" y1="162" x2="100" y2="182"/>
+    <line x1="18" y1="100" x2="38" y2="100"/>
+    <line x1="162" y1="100" x2="182" y2="100"/>
+    <line x1="36" y1="36" x2="48" y2="48"/>
+    <line x1="152" y1="152" x2="164" y2="164"/>
+    <line x1="164" y1="36" x2="152" y2="48"/>
+    <line x1="48" y1="152" x2="36" y2="164"/>
+  </g>
+</svg>
