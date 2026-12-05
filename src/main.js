@@ -21,13 +21,14 @@ let state = {
   questions: [],
   answers: [],
   flagged: [],
+  guessed: [],
   currentIndex: 0,
   startedAt: 0,
   endTime: 0,
   mapOpen: false,
   confirmSubmitOpen: false,
   results: null,
-  reviewFilter: 'all', // 'all' | 'missed' | 'flagged'
+  reviewFilter: 'all', // 'all' | 'missed' | 'flagged' | 'guessed'
 };
 
 let timerInterval = null;
@@ -64,6 +65,7 @@ function saveActiveSession() {
         questions: state.questions,
         answers: state.answers,
         flagged: state.flagged,
+        guessed: state.guessed,
         currentIndex: state.currentIndex,
         startedAt: state.startedAt,
         endTime: state.endTime,
@@ -134,6 +136,7 @@ function startNewExam() {
     questions,
     answers: new Array(EXAM_TOTAL_QUESTIONS).fill(null),
     flagged: new Array(EXAM_TOTAL_QUESTIONS).fill(false),
+    guessed: new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     currentIndex: 0,
     startedAt: now,
     endTime: now + EXAM_DURATION_MS,
@@ -159,6 +162,9 @@ function resumeSavedExam() {
     questions: saved.questions,
     answers: saved.answers,
     flagged: saved.flagged,
+    guessed: Array.isArray(saved.guessed) && saved.guessed.length === EXAM_TOTAL_QUESTIONS
+      ? saved.guessed
+      : new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     currentIndex: Math.min(EXAM_TOTAL_QUESTIONS - 1, Math.max(0, saved.currentIndex || 0)),
     startedAt: saved.startedAt,
     endTime: saved.endTime,
@@ -178,7 +184,7 @@ function resumeSavedExam() {
 function finishExam() {
   stopTimer();
   const elapsedMs = Math.min(EXAM_DURATION_MS, Math.max(0, Date.now() - state.startedAt));
-  const results = scoreAndRecordExam(state.questions, state.answers, elapsedMs);
+  const results = scoreAndRecordExam(state.questions, state.answers, elapsedMs, state.guessed);
   clearActiveSession();
   state.view = 'results';
   state.results = results;
@@ -300,6 +306,7 @@ function renderExam() {
   const q = state.questions[state.currentIndex];
   const selected = state.answers[state.currentIndex];
   const isFlagged = state.flagged[state.currentIndex];
+  const isGuessed = state.guessed[state.currentIndex];
   const answeredCount = getAnsweredCount();
   const remainingMs = state.endTime - Date.now();
 
@@ -398,6 +405,17 @@ function renderExam() {
             })
             .join('')}
         </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center">
+          <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 cursor-pointer select-none">
+            <input
+              id="chk-guessed"
+              type="checkbox"
+              ${isGuessed ? 'checked' : ''}
+              class="w-4 h-4 rounded border-slate-300 text-[#0f2942] focus:ring-[#0f2942] cursor-pointer"
+            />
+            <span>Guessed / Not sure</span>
+          </label>
+        </div>
       </section>
     </main>
 
@@ -448,6 +466,11 @@ function renderExam() {
     state.flagged[state.currentIndex] = !state.flagged[state.currentIndex];
     saveActiveSession();
     renderExam();
+  });
+
+  document.getElementById('chk-guessed')?.addEventListener('change', (e) => {
+    state.guessed[state.currentIndex] = Boolean(e.target.checked);
+    saveActiveSession();
   });
 
   document.getElementById('btn-prev')?.addEventListener('click', () => {
@@ -610,6 +633,7 @@ function renderResults() {
   const r = state.results;
   const missedCount = r.totalQuestions - r.totalCorrect;
   const flaggedCount = state.flagged.filter(Boolean).length;
+  const guessedCount = state.guessed.filter(Boolean).length;
 
   const reviewItems = state.questions
     .map((q, index) => ({
@@ -618,10 +642,12 @@ function renderResults() {
       userAnswer: state.answers[index],
       isCorrect: state.answers[index] === q.correctIndex,
       isFlagged: state.flagged[index],
+      isGuessed: state.guessed[index],
     }))
     .filter((item) => {
       if (state.reviewFilter === 'missed') return !item.isCorrect;
       if (state.reviewFilter === 'flagged') return item.isFlagged;
+      if (state.reviewFilter === 'guessed') return item.isGuessed;
       return true;
     });
 
@@ -660,6 +686,9 @@ function renderResults() {
             </h2>
             <p class="text-xs mt-1 opacity-85">
               Passing threshold: ${EXAM_PASS_THRESHOLD}/${EXAM_TOTAL_QUESTIONS} (80%) · Time used: ${formatDuration(r.elapsedMs)}
+            </p>
+            <p class="text-xs mt-1 font-medium opacity-90">
+              Lucky Guesses Queued for Brush-Up: <strong class="tabular-nums">${r.luckyGuessesCount}</strong>
             </p>
           </div>
 
@@ -718,6 +747,13 @@ function renderResults() {
           >
             Flagged (${flaggedCount})
           </button>
+          <button
+            type="button"
+            data-filter="guessed"
+            class="filter-btn px-3 py-1.5 rounded-lg cursor-pointer ${state.reviewFilter === 'guessed' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'}"
+          >
+            Guessed (${guessedCount})
+          </button>
         </div>
 
         <button
@@ -734,7 +770,7 @@ function renderResults() {
           reviewItems.length === 0
             ? `<div class="bg-white rounded-xl border border-slate-200 p-6 text-center text-sm text-slate-500">No questions match this filter.</div>`
             : reviewItems
-                .map(({ q, index, userAnswer, isCorrect, isFlagged }) => {
+                .map(({ q, index, userAnswer, isCorrect, isFlagged, isGuessed }) => {
                   return `
                     <article class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
                       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -742,6 +778,7 @@ function renderResults() {
                           <span class="font-bold text-slate-900">Q${index + 1}</span>
                           <span class="text-slate-500">${escapeHtml(q.category)}</span>
                           ${isFlagged ? '<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-900 font-semibold">Flagged</span>' : ''}
+                          ${isGuessed ? '<span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Guessed</span>' : ''}
                         </div>
                         <span class="px-2.5 py-0.5 rounded text-xs font-bold ${
                           isCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
@@ -807,6 +844,17 @@ function renderResults() {
                 })
                 .join('')
         }
+        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center">
+          <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 cursor-pointer select-none">
+            <input
+              id="chk-guessed"
+              type="checkbox"
+              ${isGuessed ? 'checked' : ''}
+              class="w-4 h-4 rounded border-slate-300 text-[#0f2942] focus:ring-[#0f2942] cursor-pointer"
+            />
+            <span>Guessed / Not sure</span>
+          </label>
+        </div>
       </section>
     </main>
   `;

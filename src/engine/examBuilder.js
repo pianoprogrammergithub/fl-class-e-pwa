@@ -75,6 +75,7 @@ export function getProgressSummary() {
 
   let unseen = 0;
   let needsReview = 0;
+  let brushUp = 0;
 
   for (const q of all) {
     const rec = history[q.id];
@@ -82,6 +83,8 @@ export function getProgressSummary() {
       unseen++;
     } else if (rec.needsReview) {
       needsReview++;
+    } else if (rec.brushUp) {
+      brushUp++;
     }
   }
 
@@ -93,6 +96,7 @@ export function getProgressSummary() {
     seenCount: all.length - unseen,
     unseenCount: unseen,
     needsReviewCount: needsReview,
+    brushUpCount: brushUp,
     attemptCount: attempts.length,
     passedCount,
     lastAttempt,
@@ -111,8 +115,9 @@ function shuffle(items) {
 /**
  * Selects `count` questions from `pool` using adaptive priority:
  * 1. Unseen questions first (seenCount === 0)
- * 2. Previously missed questions that have not yet been answered correctly in 2 distinct sessions
- * 3. Remaining seen/mastered questions, prioritizing least recently seen
+ * 2. Previously missed questions that have not yet been answered correctly (without guessing) in 2 distinct sessions
+ * 3. Previously guessed-right questions queued for brush-up (brushUp === true)
+ * 4. Remaining seen/mastered questions, prioritizing least recently seen
  */
 function selectAdaptive(pool, count, history) {
   if (pool.length < count) {
@@ -121,6 +126,7 @@ function selectAdaptive(pool, count, history) {
 
   const unseen = [];
   const missedNeedsReview = [];
+  const guessedBrushUp = [];
   const mastered = [];
 
   for (const q of pool) {
@@ -129,6 +135,8 @@ function selectAdaptive(pool, count, history) {
       unseen.push(q);
     } else if (rec.needsReview) {
       missedNeedsReview.push(q);
+    } else if (rec.brushUp) {
+      guessedBrushUp.push(q);
     } else {
       mastered.push(q);
     }
@@ -143,6 +151,7 @@ function selectAdaptive(pool, count, history) {
   const combined = [
     ...shuffle(unseen),
     ...shuffle(missedNeedsReview),
+    ...shuffle(guessedBrushUp),
     ...orderedMastered,
   ];
 
@@ -168,11 +177,14 @@ export function buildExam() {
 
 /**
  * Grades a completed 50-question exam and updates localStorage history:
+ * - Official Pass/Fail score counts all correct answers (including those marked "Guessed / Not sure").
  * - Missed questions are flagged `needsReview = true` with `correctStreakAfterMiss = 0`.
- * - Answering a flagged question correctly increments `correctStreakAfterMiss`;
- *   it clears `needsReview` only after 2 distinct correct sessions.
+ * - Questions answered correctly while marked "Guessed / Not sure" are NOT credited toward confident
+ *   mastery and are flagged `brushUp = true` so they resurface until answered correctly without guessing.
+ * - Confident correct answers clear `brushUp` and increment `correctStreakAfterMiss` (clearing
+ *   `needsReview` after 2 distinct confident correct sessions).
  */
-export function scoreAndRecordExam(questions, answers, elapsedMs) {
+export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) {
   const history = loadHistory();
   const now = Date.now();
 
@@ -181,14 +193,21 @@ export function scoreAndRecordExam(questions, answers, elapsedMs) {
   let signsTotal = 0;
   let lawsCorrect = 0;
   let lawsTotal = 0;
+  let guessedCount = 0;
+  let luckyGuessesCount = 0;
   const categoryMap = new Map();
 
   for (let i = 0; i < questions.length; i++) {
     const q = questions[i];
     const selected = answers[i];
     const isCorrect = selected === q.correctIndex;
+    const isGuessed = Boolean(guessed[i]);
 
     if (isCorrect) totalCorrect++;
+    if (isGuessed) {
+      guessedCount++;
+      if (isCorrect) luckyGuessesCount++;
+    }
 
     if (q.group === 'signs') {
       signsTotal++;
@@ -206,6 +225,7 @@ export function scoreAndRecordExam(questions, answers, elapsedMs) {
     const prev = history[q.id] || {
       seenCount: 0,
       needsReview: false,
+      brushUp: false,
       correctStreakAfterMiss: 0,
       lastSeenAt: 0,
     };
@@ -213,17 +233,26 @@ export function scoreAndRecordExam(questions, answers, elapsedMs) {
     const next = {
       seenCount: prev.seenCount + 1,
       needsReview: prev.needsReview,
+      brushUp: Boolean(prev.brushUp),
       correctStreakAfterMiss: prev.correctStreakAfterMiss,
       lastSeenAt: now,
     };
 
     if (!isCorrect) {
       next.needsReview = true;
+      next.brushUp = false;
       next.correctStreakAfterMiss = 0;
-    } else if (prev.needsReview) {
-      next.correctStreakAfterMiss = prev.correctStreakAfterMiss + 1;
-      if (next.correctStreakAfterMiss >= 2) {
-        next.needsReview = false;
+    } else if (isGuessed) {
+      // Lucky guess: counts toward official score, but queued for brush-up and does NOT advance mastery
+      next.brushUp = true;
+    } else {
+      // Confident correct answer
+      next.brushUp = false;
+      if (prev.needsReview) {
+        next.correctStreakAfterMiss = prev.correctStreakAfterMiss + 1;
+        if (next.correctStreakAfterMiss >= 2) {
+          next.needsReview = false;
+        }
       }
     }
 
@@ -248,6 +277,8 @@ export function scoreAndRecordExam(questions, answers, elapsedMs) {
     signsTotal,
     lawsCorrect,
     lawsTotal,
+    guessedCount,
+    luckyGuessesCount,
     elapsedMs,
     categories,
   };
@@ -263,6 +294,8 @@ export function scoreAndRecordExam(questions, answers, elapsedMs) {
     signsTotal,
     lawsCorrect,
     lawsTotal,
+    guessedCount,
+    luckyGuessesCount,
     elapsedMs,
   });
   saveAttempts(attempts);
