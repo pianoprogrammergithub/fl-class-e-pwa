@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fl-class-e-pwa-v2';
+const CACHE_NAME = 'fl-class-e-pwa-v3';
 
 const CORE_ASSETS = [
   './',
@@ -125,6 +125,27 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
+  if (event.request.mode === 'navigate') {
+    const indexUrl = new URL('./index.html', self.registration.scope).href;
+    event.respondWith(
+      caches.match(event.request).then((cachedNav) => {
+        if (cachedNav) return cachedNav;
+        return fetch(event.request)
+          .then((response) => {
+            if (response && response.status === 200 && response.type === 'basic') {
+              const clone = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(indexUrl, clone));
+            }
+            return response;
+          })
+          .catch(() =>
+            caches.match(indexUrl).then((cachedIndex) => cachedIndex || caches.match('./'))
+          );
+      })
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) {
@@ -139,12 +160,7 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
           return response;
         })
-        .catch(() => {
-          if (event.request.mode === 'navigate') {
-            return caches.match('./index.html');
-          }
-          return new Response('Offline', { status: 503, statusText: 'Offline' });
-        });
+        .catch(() => new Response('Offline', { status: 503, statusText: 'Offline' }));
     })
   );
 });
