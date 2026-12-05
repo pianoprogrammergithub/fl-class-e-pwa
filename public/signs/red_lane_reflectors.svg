@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Red lane reflectors facing driver at night">
+  <rect x="10" y="10" width="180" height="180" rx="14" fill="#0f172a"/>
+  <polygon points="35,188 84,36 116,36 165,188" fill="#1e293b"/>
+  <line x1="35" y1="188" x2="84" y2="36" stroke="#475569" stroke-width="3"/>
+  <line x1="165" y1="188" x2="116" y2="36" stroke="#475569" stroke-width="3"/>
+  <line x1="100" y1="188" x2="100" y2="36" stroke="#334155" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="100" cy="166" r="10" fill="#ef4444" opacity="0.35"/>
+  <rect x="93" y="161" width="14" height="10" rx="2" fill="#ef4444"/>
+  <circle cx="100" cy="130" r="8.5" fill="#ef4444" opacity="0.35"/>
+  <rect x="94" y="126" width="12" height="8" rx="2" fill="#ef4444"/>
+  <circle cx="100" cy="98" r="7" fill="#ef4444" opacity="0.35"/>
+  <rect x="95" y="95" width="10" height="6" rx="1.5" fill="#ef4444"/>
+  <circle cx="100" cy="70" r="5.5" fill="#ef4444" opacity="0.35"/>
+  <rect x="96" y="68" width="8" height="5" rx="1" fill="#ef4444"/>
+  <circle cx="100" cy="48" r="4" fill="#ef4444"/>
+</svg>

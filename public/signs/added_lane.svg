@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Added Lane sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <line x1="78" y1="146" x2="78" y2="72" stroke="#111827" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="78,52 63,76 93,76" fill="#111827"/>
+  <path d="M134,136 C126,118 118,108 118,92 L118,74" fill="none" stroke="#111827" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="118,54 103,78 133,78" fill="#111827"/>
+  <line x1="98" y1="146" x2="98" y2="70" stroke="#111827" stroke-width="4" stroke-dasharray="10 8"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Divided Highway Ends sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <path d="M88,152 L112,152 L112,114 C112,104 100,96 100,96 C100,96 88,104 88,114 Z" fill="#111827"/>
+  <path d="M74,56 L74,86 C74,98 64,104 64,116 L64,132" fill="none" stroke="#111827" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="64,146 53,126 75,126" fill="#111827"/>
+  <path d="M136,138 L136,116 C136,104 126,98 126,86 L126,68" fill="none" stroke="#111827" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="126,52 115,72 137,72" fill="#111827"/>
+</svg>

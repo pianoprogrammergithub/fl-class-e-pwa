@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Two-Way Traffic Ahead sign">
+  <rect x="33" y="33" width="134" height="134" rx="10" transform="rotate(45 100 100)" fill="#facc15" stroke="#111827" stroke-width="5"/>
+  <rect x="41" y="41" width="118" height="118" rx="6" transform="rotate(45 100 100)" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <line x1="76" y1="62" x2="76" y2="128" stroke="#111827" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="76,148 59,122 93,122" fill="#111827"/>
+  <line x1="124" y1="138" x2="124" y2="72" stroke="#111827" stroke-width="11" stroke-linecap="round"/>
+  <polygon points="124,52 107,78 141,78" fill="#111827"/>
+</svg>

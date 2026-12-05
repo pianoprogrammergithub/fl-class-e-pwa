@@ -1,0 +1,272 @@
+[
+  {
+    "id": "L05",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's updated Implied Consent Law (FL Stat. § 316.1932 & § 316.1939), what happens on a driver's FIRST refusal to take a lawful breath or urine test after a DUI arrest?",
+    "options": [
+      "A written warning only",
+      "Automatic 1-year license suspension AND a criminal second-degree misdemeanor charge",
+      "A 30-day suspension only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Effective October 1, 2025, a first refusal to submit to a lawful breath or urine test results in a 1-year license suspension (18 months for subsequent refusals) and a second-degree misdemeanor criminal charge.",
+    "sourceUrl": "https://floridalel.info/resources/implied-consent/"
+  },
+  {
+    "id": "L74",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Before registering a four-wheel motor vehicle in Florida, what minimum auto insurance is required under Florida's No-Fault Law?",
+    "options": [
+      "$5,000 PIP and $5,000 Collision",
+      "$10,000 Personal Injury Protection (PIP) and $10,000 Property Damage Liability (PDL)",
+      "$25,000 Bodily Injury and $25,000 Comprehensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida requires continuous coverage of at least $10,000 PIP and $10,000 PDL from a Florida-licensed insurer.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/"
+  },
+  {
+    "id": "L75",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What does Florida Personal Injury Protection (PIP) cover, and within how many days of a crash must you get initial medical care to qualify?",
+    "options": [
+      "100% of car repairs within 30 days",
+      "80% of medical expenses and 60% of lost wages (up to $10,000) regardless of fault, if initial medical care is received within 14 days",
+      "Only damage to the other driver's car"
+    ],
+    "correctIndex": 1,
+    "explanation": "PIP pays 80% of covered medical expenses and 60% of lost wages up to $10,000 regardless of fault, provided initial medical care is obtained within 14 days.",
+    "sourceUrl": "https://flapersonalinjury.com/insurance-coverage-limits-florida/"
+  },
+  {
+    "id": "L76",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Financial Responsibility Law (FL Stat. Ch. 324), if an at-fault driver causes a crash with injuries, what minimum Bodily Injury Liability coverage is required?",
+    "options": [
+      "$5,000 per person / $10,000 per crash",
+      "$10,000 per person / $20,000 per crash (plus $10,000 PDL and $10,000 PIP)",
+      "$50,000 per person / $100,000 per crash"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida's Financial Responsibility Law requires at-fault drivers in injury crashes to carry at least $10,000/$20,000 Bodily Injury Liability, $10,000 PDL, and $10,000 PIP.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/involved-in-a-crash/"
+  },
+  {
+    "id": "L77",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under FL Stat. § 316.065, you must immediately contact law enforcement after a crash if there is an injury, death, or estimated property damage of at least:",
+    "options": [
+      "$100",
+      "$250",
+      "$500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Drivers must immediately report any crash involving injury, death, or at least $500 in estimated vehicle or property damage.",
+    "sourceUrl": "https://www.flhsmv.gov/insurance/involved-in-a-crash/"
+  },
+  {
+    "id": "L78",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "In Florida, what Blood/Breath Alcohol Level (BAL) is the legal DUI limit for drivers age 21+, and what is the Zero Tolerance limit for drivers UNDER 21?",
+    "options": [
+      "0.10% (21+) / 0.05% (under 21)",
+      "0.08% (21+) / 0.02% (under 21)",
+      "0.05% (21+) / 0.01% (under 21)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drivers 21+ are legally impaired at 0.08% BAL; drivers under 21 face an automatic 6-month suspension at 0.02% BAL or higher.",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/education-courses/dui-and-iid/florida-dui-administrative-suspension-laws/"
+  },
+  {
+    "id": "L79",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Point System, what license suspension applies if you accumulate 12 points in 12 months, 18 points in 18 months, or 24 points in 36 months?",
+    "options": [
+      "15 days / 60 days / 6 months",
+      "30 days / 3 months / 1 year",
+      "60 days / 6 months / 2 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "FLHSMV Point Suspensions: 12 pts/12 mos = 30 days; 18 pts/18 mos = 3 months; 24 pts/36 mos = 1 year.",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-suspensions-revocations/points-point-suspensions/"
+  },
+  {
+    "id": "L80",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are added to a Florida driving record for (1) speeding 15 mph or less over the limit, (2) passing a stopped school bus, and (3) leaving the scene of a crash (>$50 damage)?",
+    "options": [
+      "2 / 3 / 4 points",
+      "3 / 4 / 6 points",
+      "4 / 6 / 8 points"
+    ],
+    "correctIndex": 1,
+    "explanation": "Speeding <=15 mph over = 3 pts; passing a stopped school bus (or speeding 16+ mph over) = 4 pts; leaving the scene of a crash (>$50 damage) or speeding resulting in a crash = 6 pts.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L81",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "If you move to a new Florida address or legally change your name, within how many days must you update your Florida driver license?",
+    "options": [
+      "10 days",
+      "30 days",
+      "60 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida law requires updating your driver license or ID card within 30 days of an address or legal name change.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L82",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "For a teen holding a Florida Learner's License, what are the driving hour rules during the FIRST 3 months vs. AFTER 3 months?",
+    "options": [
+      "Anytime with a friend age 18+",
+      "First 3 months: daylight hours only; After 3 months: until 10 p.m. — ALWAYS with a licensed driver age 21+ in the front passenger seat",
+      "Until midnight from day one"
+    ],
+    "correctIndex": 1,
+    "explanation": "Learner's license holders may drive only during daylight for the first 3 months, and until 10 p.m. after 3 months, always accompanied by a licensed driver 21+ in the closest front seat.",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
+  },
+  {
+    "id": "L83",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "How long must a teen hold a Florida Learner's License and how many supervised practice hours are required before getting a Class E Driver License?",
+    "options": [
+      "6 months and 25 hours",
+      "12 months (or until age 18) and 50 supervised hours, including 10 hours at night",
+      "3 months and 10 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Teens must hold a learner's license for at least 12 months (or turn 18) and complete 50 supervised driving hours (10 at night).",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/"
+  },
+  {
+    "id": "L84",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What are the nighttime driving curfews for licensed 16-year-old and 17-year-old drivers in Florida (unless driving to/from work or with a licensed adult 21+)?",
+    "options": [
+      "16: 10 p.m.–6 a.m. / 17: midnight–5 a.m.",
+      "16: may NOT drive 11 p.m.–6 a.m. / 17: may NOT drive 1 a.m.–5 a.m.",
+      "16: 9 p.m.–7 a.m. / 17: 11 p.m.–6 a.m."
+    ],
+    "correctIndex": 1,
+    "explanation": "Licensed 16-year-olds may drive only 6 a.m.–11 p.m.; licensed 17-year-olds may drive only 5 a.m.–1 a.m. (work or 21+ licensed driver excepted).",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
+  },
+  {
+    "id": "L85",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What happens if a minor under 18 receives 6 points on their Florida driving record within a 12-month period?",
+    "options": [
+      "No action until 12 points",
+      "Their license is automatically restricted to \"Business Purposes Only\" for 12 months or until age 18, whichever comes first",
+      "A $25 fine only"
+    ],
+    "correctIndex": 1,
+    "explanation": "A minor who accumulates 6 points in 12 months is automatically restricted to \"Business Purposes Only\" for 12 months or until age 18.",
+    "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/licensing-requirements-teens-graduated-driver-license-laws-driving-curfews/traffic-laws-florida-teens/"
+  },
+  {
+    "id": "L86",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "According to Florida vehicle equipment standards, how far ahead must LOW-beam and HIGH-beam headlights illuminate objects?",
+    "options": [
+      "Low beams 50 ft / High beams 200 ft",
+      "Low beams 150 ft / High beams 450 ft",
+      "Low beams 300 ft / High beams 1,000 ft"
+    ],
+    "correctIndex": 1,
+    "explanation": "Low-beam headlights must reveal objects 150 feet ahead; high-beam headlights must reveal objects 450 feet ahead.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L87",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "In Florida, two red taillights must be visible from how far away, and two red brake lights must be visible from how far away in daytime?",
+    "options": [
+      "Taillights 300 ft / Brake lights 100 ft",
+      "Taillights 1,000 ft / Brake lights 300 ft",
+      "Taillights 500 ft / Brake lights 500 ft"
+    ],
+    "correctIndex": 1,
+    "explanation": "Required rear lighting: two red taillights visible from 1,000 feet, and two red brake lights visible from 300 feet in daytime.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L88",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Florida equipment laws require a working horn audible from at least ____ feet, and a rearview mirror showing at least ____ feet to the rear.",
+    "options": [
+      "50 feet / 100 feet",
+      "200 feet / 200 feet",
+      "500 feet / 500 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Your horn must be heard from at least 200 feet away, and your rearview mirror must provide a clear view of at least 200 feet to the rear.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L89",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "A white license plate light must make your rear license plate readable from at least how many feet away?",
+    "options": [
+      "25 feet",
+      "50 feet",
+      "100 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida requires a white light illuminating the rear license plate so it is visible from 50 feet away.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L90",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Which of the following vehicle equipment items is ILLEGAL on a standard passenger car in Florida?",
+    "options": [
+      "Two separate braking systems",
+      "Red lights visible from the front, blue lights, a siren/bell/whistle, or a loud muffler heard from more than 50 feet",
+      "Amber front turn signals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Red lights visible from the front, blue lights (law enforcement only), sirens/bells/whistles, and excessively loud or smoking mufflers are illegal on passenger vehicles.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  }
+]

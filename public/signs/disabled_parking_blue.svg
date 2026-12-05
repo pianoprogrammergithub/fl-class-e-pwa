@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Reserved Disabled Parking blue sign">
+  <rect x="28" y="14" width="144" height="172" rx="12" fill="#1d4ed8" stroke="#ffffff" stroke-width="4"/>
+  <rect x="36" y="22" width="128" height="156" rx="8" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <text x="100" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="18" fill="#ffffff">RESERVED</text>
+  <text x="100" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="18" fill="#ffffff">PARKING</text>
+  <circle cx="96" cy="96" r="9" fill="#ffffff"/>
+  <path d="M96,108 L96,132 L120,132 L128,154 L136,151" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88,120 A22,22 0 1,0 116,144" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>

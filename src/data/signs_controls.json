@@ -1,0 +1,452 @@
+[
+  {
+    "id": "S01",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "stop_octagon",
+    "question": "An eight-sided (octagon) road sign ALWAYS requires you to:",
+    "options": [
+      "Slow down and yield only if traffic is present",
+      "Come to a complete stop at the stop line, before the crosswalk, or before the intersection",
+      "Stop only during rush hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "The octagon (8-sided) shape is used exclusively for STOP signs. Come to a full stop before entering the crosswalk or intersection.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S02",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "yield_triangle",
+    "question": "What does a downward-pointing red and white triangle sign mean?",
+    "options": [
+      "Slow down and yield right-of-way to pedestrians and vehicles, stopping if necessary",
+      "Speed up to merge ahead of cross traffic",
+      "Always stop even if no traffic is near"
+    ],
+    "correctIndex": 0,
+    "explanation": "An upside-down triangle is exclusively a YIELD sign. Slow down, give right-of-way, and stop if needed.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S03",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "no_passing_pennant",
+    "question": "Where is this yellow pennant-shaped sign placed, and what does it mark?",
+    "options": [
+      "Right side of the road; merge lane ahead",
+      "Left side of a two-lane road; beginning of a No Passing Zone",
+      "Freeway exit ramp"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yellow pennant signs are mounted on the LEFT side of two-lane roads to mark the start of a No Passing Zone.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S04",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "school_pentagon",
+    "question": "A five-sided (pentagon) fluorescent yellow-green sign warns of:",
+    "options": [
+      "State park or recreation area",
+      "School zone or school crossing ahead",
+      "Hospital emergency entrance"
+    ],
+    "correctIndex": 1,
+    "explanation": "The five-sided pentagon shape is reserved exclusively for School Advance Warning and School Crossing signs.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S05",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "rr_round_advance",
+    "question": "What does a round yellow warning sign with a black \"X\" and the letters \"RR\" mean?",
+    "options": [
+      "Road repair ahead",
+      "Advance warning of a railroad crossing ahead — slow down, look, and listen for trains",
+      "Roundabout intersection ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "A circular yellow sign is used only for Railroad Crossing Advance Warning.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S06",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "rr_crossbuck",
+    "question": "A white X-shaped \"RAILROAD CROSSING\" crossbuck sign located at the tracks has the same legal meaning as a:",
+    "options": [
+      "Yield sign — you must yield the right-of-way to any approaching train",
+      "Green traffic light",
+      "Detour sign"
+    ],
+    "correctIndex": 0,
+    "explanation": "The white crossbuck is a regulatory sign requiring you to yield to approaching trains before crossing.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S07",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "do_not_enter",
+    "question": "What does a red circle with a white horizontal bar and the words \"DO NOT ENTER\" mean?",
+    "options": [
+      "Road closed to trucks only",
+      "You are about to enter a one-way street or exit ramp against traffic — do not enter",
+      "Stop first, then proceed with caution"
+    ],
+    "correctIndex": 1,
+    "explanation": "DO NOT ENTER signs are placed at one-way streets and exit ramps to prevent drivers from entering against oncoming traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S08",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "wrong_way",
+    "question": "If you see a red \"WRONG WAY\" sign facing you on a highway ramp or roadway, what should you do?",
+    "options": [
+      "Continue quickly to the next exit",
+      "Pull off the pavement immediately, stop safely, and turn around when clear",
+      "Flash your high beams so oncoming cars move over"
+    ],
+    "correctIndex": 1,
+    "explanation": "WRONG WAY means you are traveling against oncoming traffic. Pull off the road immediately and turn around when safe.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S09",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "red_lane_reflectors",
+    "question": "At night, you see RED reflectors on the lane lines facing you. What does this indicate?",
+    "options": [
+      "Construction work zone ahead",
+      "You are driving the wrong way against traffic — pull off immediately and turn around safely",
+      "HOV carpool lane ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Red lane reflectors facing you always mean you are driving the wrong way against oncoming traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/dl-handbook-study-guide-answer-locations.pdf"
+  },
+  {
+    "id": "S10",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "no_u_turn",
+    "question": "What does this white square sign with a red circle and slash over a curved U-arrow mean?",
+    "options": [
+      "Sharp curve ahead",
+      "U-turns are prohibited here",
+      "Roundabout ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "A red circle with a diagonal slash over a curved U-arrow means U-turns are strictly prohibited.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S11",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "no_left_turn",
+    "question": "What does this white regulatory sign with a red circle and slash over a left arrow mean?",
+    "options": [
+      "Left lane ends ahead",
+      "Left turns are prohibited at this intersection",
+      "Left turn on green arrow only"
+    ],
+    "correctIndex": 1,
+    "explanation": "A red circle and slash over a left-pointing arrow prohibits making a left turn.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S12",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "keep_right",
+    "question": "What does this white rectangular \"KEEP RIGHT\" sign with a divider symbol instruct you to do?",
+    "options": [
+      "Turn right at the next street",
+      "Drive to the right of the traffic island, median, or obstruction ahead",
+      "Pull onto the right shoulder"
+    ],
+    "correctIndex": 1,
+    "explanation": "White vertical rectangles state traffic regulations. KEEP RIGHT directs all traffic to stay to the right of the median or divider.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S13",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "divided_highway_begins",
+    "question": "What does this yellow diamond sign (with the black median divider at the TOP) mean?",
+    "options": [
+      "Divided highway ends ahead",
+      "Divided highway begins ahead — stay to the right of the median",
+      "Bridge narrows ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "When the median divider is at the TOP of the diamond, a divided highway is BEGINNING ahead.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S14",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "divided_highway_ends",
+    "question": "What does this yellow diamond sign (with the black median divider at the BOTTOM) mean?",
+    "options": [
+      "Divided highway begins ahead",
+      "Divided highway ends ahead — prepare for two-way undivided traffic",
+      "Center turn lane begins"
+    ],
+    "correctIndex": 1,
+    "explanation": "When the median divider is at the BOTTOM, the divided highway is ENDING and two-way undivided traffic begins.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S15",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "slippery_when_wet",
+    "question": "What does this yellow diamond sign showing a car with wavy skid marks warn you about?",
+    "options": [
+      "Winding mountain road ahead",
+      "Pavement is slippery when wet — slow down and avoid sudden braking or sharp steering",
+      "Unpaved gravel road ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "This warning sign alerts you that the road becomes unusually slick when wet; reduce speed and steer smoothly.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S16",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "merge_ahead",
+    "question": "What does this yellow diamond sign showing a side arrow joining a main arrow indicate?",
+    "options": [
+      "Added lane — no merging required",
+      "Merging traffic ahead — vehicles from another road or ramp will enter your lane",
+      "Exit ramp on the right"
+    ],
+    "correctIndex": 1,
+    "explanation": "This Merge sign warns that traffic from an entrance ramp or side road will merge into your travel lane.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S17",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "added_lane",
+    "question": "What does this \"Added Lane\" sign (two parallel arrows separated by a dashed line) mean?",
+    "options": [
+      "Entering traffic gets its own new lane, so immediate merging is not required",
+      "Right lane ends ahead",
+      "Both lanes must stop"
+    ],
+    "correctIndex": 0,
+    "explanation": "An Added Lane sign shows two separate parallel arrows, meaning entering traffic has its own lane and does not have to merge immediately.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S18",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "lane_ends_right",
+    "question": "What does this yellow diamond sign showing the right line angling inward toward the left line mean?",
+    "options": [
+      "Right lane ends ahead — drivers in the right lane must merge left",
+      "New right lane added ahead",
+      "Divided highway begins"
+    ],
+    "correctIndex": 0,
+    "explanation": "This Lane Ends sign warns that the right lane narrows and ends; traffic in the right lane must yield and merge left.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S19",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "low_clearance",
+    "question": "What does a yellow diamond sign showing \"12' 6'\" with top and bottom arrows mean?",
+    "options": [
+      "The bridge or overpass ahead has a maximum vertical clearance of 12 feet 6 inches",
+      "The travel lane is 12 feet 6 inches wide",
+      "The next exit is 12.6 miles ahead"
+    ],
+    "correctIndex": 0,
+    "explanation": "Top and bottom arrows framing a height measurement warn of Low Overhead Clearance under a bridge or overpass.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S20",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "winding_road",
+    "question": "What does this yellow diamond sign with an arrow curving three or more times warn of?",
+    "options": [
+      "Slippery road surface",
+      "A winding road with three or more curves ahead — slow down before entering",
+      "Detour ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "A curving arrow with three or more bends warns of a Winding Road ahead.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S21",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "stop_ahead",
+    "question": "What does a yellow diamond sign containing a red octagon and an upward black arrow mean?",
+    "options": [
+      "Yield sign ahead",
+      "Stop sign ahead — slow down and prepare to come to a full stop",
+      "Do not enter ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "This symbol warning sign alerts drivers to an approaching STOP sign ahead.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S22",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "signal_ahead",
+    "question": "What does a yellow diamond sign displaying a red, yellow, and green traffic signal symbol mean?",
+    "options": [
+      "Traffic control signal ahead — be ready to slow down or stop",
+      "Railroad crossing ahead",
+      "Flashing yellow caution light only"
+    ],
+    "correctIndex": 0,
+    "explanation": "This warning sign alerts you to a traffic signal ahead so you can anticipate a red light and brake smoothly.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S23",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "orange_work_zone",
+    "question": "What do ORANGE diamond-shaped signs always signify in Florida?",
+    "options": [
+      "Public parks and recreation areas",
+      "Construction and maintenance work zones — watch for workers, lane shifts, and doubled speeding fines",
+      "Motorist services (gas, food, lodging)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Orange is used exclusively for construction and maintenance work zone warnings; speeding fines double when workers are present.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S24",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "roundabout_sign",
+    "question": "When approaching a roundabout indicated by this circular-arrow sign, you must:",
+    "options": [
+      "Drive clockwise and expect traffic inside to yield to you",
+      "Slow down, yield to pedestrians and vehicles already in the circle, and travel counterclockwise",
+      "Always stop even if empty"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yield to pedestrians and vehicles already circulating in the roundabout, and always travel counterclockwise.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S25",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "two_way_traffic",
+    "question": "What does a yellow diamond sign with one arrow pointing UP and one pointing DOWN warn of?",
+    "options": [
+      "Divided highway begins",
+      "Two-way traffic ahead — you are entering a road with oncoming traffic",
+      "Reversible lane ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opposing up-and-down arrows warn that you are leaving a one-way road and entering two-way traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S26",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "disabled_parking_blue",
+    "question": "In Florida, BLUE road signs are used for which two official purposes?",
+    "options": [
+      "Construction detours and toll plazas",
+      "Motorist services guidance (hospitals, gas, rest areas) AND parking reserved for disabled permits",
+      "State parks and scenic trails"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blue signs guide motorists to roadside services and mark parking spaces reserved for vehicles with a disabled parking permit.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S27",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "lane_signal_red_x",
+    "question": "On a highway with overhead lane signals, what does a steady RED \"X\" above a lane mean?",
+    "options": [
+      "Proceed with caution in that lane",
+      "You must NEVER drive in a lane under a red X",
+      "Left turns only"
+    ],
+    "correctIndex": 1,
+    "explanation": "A steady red X means the lane is closed to your direction of travel; never drive under a red X.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S28",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "lane_signal_yellow_x",
+    "question": "What does a steady YELLOW \"X\" overhead lane signal mean?",
+    "options": [
+      "Carpool lane only",
+      "The lane signal is about to change to a red X — move out of the lane safely",
+      "Stay in the lane under 30 mph"
+    ],
+    "correctIndex": 1,
+    "explanation": "A steady yellow X warns that the lane is closing (changing to a red X) and you must prepare to exit it safely.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S29",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "flashing_yellow_arrow",
+    "question": "What does a FLASHING YELLOW LEFT ARROW at a Florida intersection allow you to do?",
+    "options": [
+      "Turn left with full right-of-way while oncoming traffic stops",
+      "Turn left only after yielding to oncoming traffic and pedestrians in the crosswalk",
+      "Left turns are prohibited"
+    ],
+    "correctIndex": 1,
+    "explanation": "A flashing yellow arrow permits a left turn only after you yield to oncoming traffic and pedestrians.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S30",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_yellow_center",
+    "question": "On a two-lane road, a broken (dashed) yellow line is on YOUR side and a solid yellow line is on the left. What is permitted?",
+    "options": [
+      "Neither side may pass",
+      "YOU may cross the center line to pass when clear, because the broken line is on your side",
+      "Only oncoming traffic may pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "When a broken yellow line is paired with a solid yellow line, passing is allowed only for traffic on the side of the broken line.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  }
+]

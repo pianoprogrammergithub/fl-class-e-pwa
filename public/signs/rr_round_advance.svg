@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Railroad Crossing advance warning sign">
+  <circle cx="100" cy="100" r="84" fill="#facc15" stroke="#111827" stroke-width="6"/>
+  <circle cx="100" cy="100" r="75" fill="none" stroke="#111827" stroke-width="3.5"/>
+  <line x1="46" y1="46" x2="154" y2="154" stroke="#111827" stroke-width="14" stroke-linecap="butt"/>
+  <line x1="154" y1="46" x2="46" y2="154" stroke="#111827" stroke-width="14" stroke-linecap="butt"/>
+  <text x="52" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="38" fill="#111827">R</text>
+  <text x="148" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="38" fill="#111827">R</text>
+</svg>

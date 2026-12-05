@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="STOP sign">
+  <polygon points="62,14 138,14 186,62 186,138 138,186 62,186 14,138 14,62" fill="#dc2626" stroke="#ffffff" stroke-width="5"/>
+  <polygon points="66,22 134,22 178,66 178,134 134,178 66,178 22,134 22,66" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <text x="100" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="48" letter-spacing="2" fill="#ffffff">STOP</text>
+</svg>

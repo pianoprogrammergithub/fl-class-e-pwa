@@ -1,0 +1,437 @@
+[
+  {
+    "id": "L04",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "Under Florida Statute § 316.306, where is it strictly illegal to use a cell phone or wireless device in a HANDHELD manner while driving (even to talk)?",
+    "options": [
+      "Only on rural interstates",
+      "In designated school crossings, school zones, and active work zones where workers or equipment are present",
+      "Only in residential areas after dark"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida law prohibits operating a vehicle while using any wireless communications device in a handheld manner in school crossings, school zones, and active construction/work zones.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.306.html"
+  },
+  {
+    "id": "L06",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "In Florida, is texting while driving a primary offense (meaning an officer can pull you over solely for texting)?",
+    "options": [
+      "No, only a secondary offense",
+      "Yes, texting while driving is a primary offense statewide",
+      "Only for drivers under age 18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Florida Statute § 316.305, texting while driving is a primary offense; law enforcement can stop a vehicle solely for texting while driving.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L34",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "On a two-way street or a multi-lane road with a paved center turn lane, a school bus stops with flashing red lights and stop arm out. Who must stop?",
+    "options": [
+      "Only traffic behind the bus",
+      "All vehicles moving in BOTH directions must stop until the stop signal is withdrawn and all children are clear",
+      "Oncoming traffic slows to 20 mph"
+    ],
+    "correctIndex": 1,
+    "explanation": "Painted center turn lanes are not barriers. Traffic in BOTH directions must stop and remain stopped until the stop signal is withdrawn and children are clear.",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/child-safety/school-bus-safety/"
+  },
+  {
+    "id": "L35",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When are drivers traveling in the OPPOSITE direction of a stopped school bus NOT required to stop in Florida?",
+    "options": [
+      "On any road with 4 or more lanes",
+      "Only on a divided highway separated by a raised barrier, physical median, or an unpaved space at least 5 feet wide",
+      "Whenever there is a double yellow line"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under FL Stat. § 316.172(2), oncoming traffic does not have to stop ONLY if separated by a raised median, physical barrier, or an unpaved space of at least 5 feet.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.172.html"
+  },
+  {
+    "id": "L36",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "At a four-way stop, two vehicles arrive and stop at the exact same moment. Who must yield the right-of-way?",
+    "options": [
+      "The driver on the right yields to the driver on the left",
+      "The driver on the LEFT must yield to the driver on the RIGHT",
+      "The smaller vehicle yields"
+    ],
+    "correctIndex": 1,
+    "explanation": "When two vehicles reach a 4-way stop or open intersection simultaneously, the driver on the left must yield to the driver on the right.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L37",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When entering a paved road from an unpaved road, driveway, or alley at an open intersection, you must:",
+    "options": [
+      "Speed up to merge quickly",
+      "Yield the right-of-way to all vehicles on the paved road and pedestrians on the sidewalk",
+      "Honk and proceed"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drivers entering a paved road from an unpaved road, driveway, alley, or private road must always yield to pedestrians and traffic on the main road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L38",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When is a LEFT turn on a steady red traffic light legally permitted in Florida (unless a sign prohibits it)?",
+    "options": [
+      "Never",
+      "Only from a ONE-WAY street onto another ONE-WAY street after coming to a full stop and yielding",
+      "From a two-way street onto a one-way street"
+    ],
+    "correctIndex": 1,
+    "explanation": "After coming to a full stop and yielding, a left turn on red is legal ONLY when turning from a one-way street onto another one-way street.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L39",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "If a traffic signal light at an intersection is completely dark (power outage) and no police officer is directing traffic, how must you treat the intersection?",
+    "options": [
+      "Drive through without stopping",
+      "Treat the intersection as a four-way STOP",
+      "Treat it as a flashing yellow light"
+    ],
+    "correctIndex": 1,
+    "explanation": "When traffic signals are out due to a power failure, treat the intersection as a four-way stop: come to a full stop and yield appropriately.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L40",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "On a multi-lane Florida highway, if you are driving in the far-left lane and a faster vehicle approaches behind you, what must you do?",
+    "options": [
+      "Hold your lane if you are driving the speed limit",
+      "Move out of the left lane to the right so the faster vehicle can safely overtake you",
+      "Tap your brakes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida's left-lane law requires you to move out of the left lane when being overtaken by a faster vehicle from behind.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L41",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "What is the proper use of a center lane bordered by a solid yellow line on the outside and a broken yellow line on the inside (shared center turn lane)?",
+    "options": [
+      "Passing slower vehicles",
+      "Making left turns from either direction (do not travel in it for long distances or use it for passing)",
+      "Emergency parking"
+    ],
+    "correctIndex": 1,
+    "explanation": "A shared center turn lane may be used ONLY for preparing to make a left turn (or entering from a side driveway to merge), never for passing or through travel.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L42",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When making a three-point turn (turnabout), where should you NEVER attempt one?",
+    "options": [
+      "On a quiet, straight, narrow residential street with clear visibility",
+      "Near a curve, hillcrest, intersection, railroad crossing, or heavy traffic where you cannot see clearly in both directions",
+      "In a 30-to-40-foot wide roadway"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use a three-point turn only when the road is too narrow for a U-turn and you cannot go around the block; never make one on a curve, hill, busy road, or near an intersection.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/dl-handbook-study-guide-answer-locations.pdf"
+  },
+  {
+    "id": "L43",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When an emergency vehicle (police, fire, ambulance) approaches with sirens and flashing lights, what must you do?",
+    "options": [
+      "Stop immediately in the middle of the intersection",
+      "Pull over to the closest edge (usually right) of the roadway, clear of intersections, and stop until it passes",
+      "Speed up to stay ahead of it"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yield right-of-way by pulling to the nearest edge of the roadway, clear of intersections, and stopping until the emergency vehicle has passed.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L44",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When you encounter a pedestrian using a white cane or a guide dog at an intersection or crosswalk, you must:",
+    "options": [
+      "Honk gently to let them know you are passing",
+      "Come to a complete stop and yield the right-of-way — never use your horn, which could startle them",
+      "Slow down to 10 mph and drive around them"
+    ],
+    "correctIndex": 1,
+    "explanation": "Always yield right-of-way and stop for visually impaired pedestrians using a white cane or guide dog; do not honk.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L45",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When a funeral procession with headlights on is passing through an intersection after the lead vehicle enters legally, what must other drivers do?",
+    "options": [
+      "Cut through the procession if your light turns green",
+      "Yield the right-of-way to all vehicles in the funeral procession and never cut into the line",
+      "Honk to warn the procession"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pedestrians and drivers must yield the right-of-way to a funeral procession; do not drive between vehicles in the procession unless directed by police.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L46",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When using hand and arm signals, what does extending your LEFT arm straight DOWNWARD mean?",
+    "options": [
+      "Left turn",
+      "Right turn",
+      "Stop or suddenly decrease speed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hand signals: Left arm straight out = Left turn; Left arm bent UP = Right turn; Left arm straight DOWN = Stop or slow down.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L47",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When using hand and arm signals, what does extending your LEFT arm out and bent UPWARD at the elbow mean?",
+    "options": [
+      "Left turn",
+      "Right turn",
+      "Stop or slow down"
+    ],
+    "correctIndex": 1,
+    "explanation": "Left arm bent upward at a 90-degree angle signals a Right Turn.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L48",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "If you miss your exit on a limited-access expressway or interstate, what is the ONLY legal and safe action?",
+    "options": [
+      "Stop on the shoulder and carefully back up to the exit",
+      "Drive to the next exit and turn around safely",
+      "Cross the grassy median to reverse direction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never back up, stop in a travel lane, or cross a median on an expressway; continue to the next exit.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L49",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When merging onto an interstate or expressway using an entrance ramp and acceleration lane, you should:",
+    "options": [
+      "Stop at the end of the acceleration lane and wait for a gap",
+      "Accelerate to match the speed of expressway traffic, signal, check blind spots, and merge smoothly",
+      "Force highway traffic to brake for you"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use the acceleration lane to reach the speed of highway traffic before merging into a safe gap.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L50",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "What is the difference between white lane lines and yellow lane lines on Florida roads?",
+    "options": [
+      "White lines separate opposite-direction traffic; yellow lines separate same-direction traffic",
+      "White lines separate lanes moving in the SAME direction; yellow lines separate traffic moving in OPPOSITE directions",
+      "White lines are only for highways; yellow lines are only for neighborhoods"
+    ],
+    "correctIndex": 1,
+    "explanation": "White lines separate traffic moving in the SAME direction; yellow lines separate traffic moving in OPPOSITE directions.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L51",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When approaching a drawbridge with flashing red lights and a lowering gate, you must:",
+    "options": [
+      "Accelerate to beat the gate before it closes",
+      "Stop before the gate or marked stop line and wait until the gate rises and lights stop flashing",
+      "Drive around the gate if the bridge has not lifted yet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never drive around a lowering or lowered drawbridge gate; stop and wait until the lights stop flashing and the gate is fully raised.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L65",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "When passing a bicyclist on a Florida roadway, what minimum clearance distance must you leave?",
+    "options": [
+      "At least 1 foot",
+      "At least 3 feet",
+      "At least 6 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.083 requires at least 3 feet of clearance when passing a bicyclist.",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/driving-safety/share-the-road/"
+  },
+  {
+    "id": "L66",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "If you overtake a bicyclist and want to turn right at the next intersection, when may you turn in front of the cyclist?",
+    "options": [
+      "Anytime if you honk first",
+      "Only if the bicyclist is at least 20 feet from the intersection and it is safe; otherwise yield and turn behind them",
+      "Always, because cars have right-of-way over bikes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under FL Stat. § 316.151, yield and turn behind the bicyclist unless they are at least 20 feet from the intersection and clear.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L67",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Where are the large blind spots (\"No-Zones\") around a commercial semi-truck?",
+    "options": [
+      "Only directly behind the trailer",
+      "20 feet in front of the cab, 200 feet behind the trailer, and along both sides (especially the right side)",
+      "Only on the driver's left side"
+    ],
+    "correctIndex": 1,
+    "explanation": "Truck No-Zones extend 20 ft in front, 200 ft behind, and along both sides. If you cannot see the truck driver in their side mirror, they cannot see you.",
+    "sourceUrl": "https://www.dmvquestionbank.com/handbooks/florida/summary"
+  },
+  {
+    "id": "L68",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "When sharing the road with a motorcycle, how much lane space is a motorcyclist legally entitled to?",
+    "options": [
+      "Half a lane — cars may share the lane beside them",
+      "The full width of a traffic lane, just like any other motor vehicle",
+      "Only the right shoulder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Motorcycles are legally entitled to the full width of a traffic lane; never share a lane beside a motorcycle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L69",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Under Florida's Child Restraint Law (FL Stat. § 316.613), what restraint is required for children ages 0 through 3?",
+    "options": [
+      "Adult lap belt in the back seat",
+      "A separate child carrier or a vehicle manufacturer's integrated child seat",
+      "A booster seat only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Children ages 0–3 must be secured in a separate crash-tested child carrier or an integrated child seat.",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/child-safety/safety-belts-child-restraints/"
+  },
+  {
+    "id": "L70",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Under Florida's Child Restraint Law, what restraint is required for children ages 4 through 5?",
+    "options": [
+      "Standard adult seat belt alone",
+      "A separate child carrier, an integrated child seat, or a crash-tested child booster seat",
+      "No restraint required"
+    ],
+    "correctIndex": 1,
+    "explanation": "Children ages 4–5 must use a separate carrier, integrated child seat, or booster seat.",
+    "sourceUrl": "https://www.flhsmv.gov/safety-center/child-safety/safety-belts-child-restraints/"
+  },
+  {
+    "id": "L71",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Under Florida's Safety Belt Law, who must wear a seat belt in a passenger vehicle?",
+    "options": [
+      "Only the driver",
+      "The driver, ALL front-seat passengers, and ALL passengers under age 18 regardless of seating position",
+      "Only passengers under age 12"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida's primary seat belt law requires the driver, all front-seat passengers, and all passengers under 18 in any seat to be buckled up.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L72",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Is it legal in Florida to wear headphones or earbuds covering both ears while driving a car or riding a bicycle?",
+    "options": [
+      "Yes, if volume is low",
+      "No — Florida law prohibits wearing headsets/headphones covering both ears while operating a vehicle (exceptions: hearing aids or single-ear phone headset)",
+      "Yes, during daylight only"
+    ],
+    "correctIndex": 1,
+    "explanation": "FL Stat. § 316.304 prohibits wearing headphones covering both ears while driving or cycling.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L73",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "If a load extends 4 feet or more beyond the rear of your vehicle, what must you attach to the rear end of the load?",
+    "options": [
+      "Nothing during the day",
+      "A red flag at least 18 inches square during the day, and a red light visible from 500 feet at night",
+      "A yellow triangle only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Projecting rear loads of 4+ feet require an 18-inch-square red flag during daytime and a red light visible from 500 feet at night.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  }
+]

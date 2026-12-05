@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Overhead Lane Signal Yellow X">
+  <rect x="24" y="24" width="152" height="152" rx="16" fill="#0f172a" stroke="#334155" stroke-width="5"/>
+  <line x1="56" y1="56" x2="144" y2="144" stroke="#facc15" stroke-width="22" stroke-linecap="round"/>
+  <line x1="144" y1="56" x2="56" y2="144" stroke="#facc15" stroke-width="22" stroke-linecap="round"/>
+</svg>

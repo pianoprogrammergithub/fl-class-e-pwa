@@ -1,0 +1,407 @@
+[
+  {
+    "id": "L07",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Unless otherwise posted, what is the standard Florida speed limit in a municipal, business, or residential area?",
+    "options": [
+      "20 mph",
+      "25 mph",
+      "30 mph"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida's statutory speed limit in municipal, business, or residential areas is 30 mph unless otherwise posted.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L08",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Unless otherwise posted, what is the standard Florida speed limit in an active School Zone?",
+    "options": [
+      "15 mph",
+      "20 mph",
+      "25 mph"
+    ],
+    "correctIndex": 1,
+    "explanation": "The standard speed limit in an active Florida school zone is 20 mph.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L09",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Unless otherwise posted, what is the standard Florida speed limit on two-lane rural highways (\"all other roads\")?",
+    "options": [
+      "45 mph",
+      "50 mph",
+      "55 mph"
+    ],
+    "correctIndex": 2,
+    "explanation": "On all other roads and two-lane rural highways outside business/residential districts, the standard Florida speed limit is 55 mph.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L10",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Unless otherwise posted, what is the maximum standard speed limit on Florida rural interstates and limited-access highways?",
+    "options": [
+      "55 mph",
+      "60 mph",
+      "70 mph"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rural interstates and limited-access highways in Florida have a standard maximum speed limit of 70 mph.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L11",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "On a Florida highway where the posted maximum speed limit is 70 mph, what is the legal MINIMUM speed limit?",
+    "options": [
+      "40 mph",
+      "45 mph",
+      "50 mph"
+    ],
+    "correctIndex": 2,
+    "explanation": "On Florida highways posted at 70 mph, the minimum speed limit is 50 mph (unless traffic or weather requires slower speeds).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L12",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When you double your vehicle's speed from 20 mph to 40 mph, how much greater are your braking distance and impact force?",
+    "options": [
+      "2 times greater",
+      "4 times greater",
+      "6 times greater"
+    ],
+    "correctIndex": 1,
+    "explanation": "Per the Florida Driver License Handbook, doubling speed (20 to 40 mph) makes impact force and braking distance 4 times greater; tripling speed (20 to 60 mph) makes them 9 times greater.",
+    "sourceUrl": "https://www.lowestpricetrafficschool.com/handbooks/driver/en/7/1"
+  },
+  {
+    "id": "L13",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When you triple your speed from 20 mph to 60 mph, how much greater are your braking distance and impact force?",
+    "options": [
+      "3 times greater",
+      "6 times greater",
+      "9 times greater"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tripling your speed from 20 mph to 60 mph multiplies both braking distance and crash impact force by 9 times.",
+    "sourceUrl": "https://www.lowestpricetrafficschool.com/handbooks/driver/en/7/1"
+  },
+  {
+    "id": "L14",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "According to the Official Florida Driver License Handbook, what is the minimum safe following distance behind the vehicle ahead under good conditions?",
+    "options": [
+      "At least 2 seconds",
+      "At least 3 seconds",
+      "At least 4 seconds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maintain at least a 4-second following distance in good conditions, and increase it in rain, fog, night, or heavy traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L15",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Before making a left or right turn, Florida law requires you to signal continuously for at least how many feet before turning?",
+    "options": [
+      "50 feet",
+      "100 feet",
+      "200 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "FL Stat. § 316.155 requires a continuous turn signal for at least the last 100 feet traveled before turning.",
+    "sourceUrl": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.155.html"
+  },
+  {
+    "id": "L16",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Under Florida law, passing another vehicle by crossing into the oncoming lane is prohibited within how many feet of an intersection, bridge, viaduct, tunnel, or railroad crossing?",
+    "options": [
+      "50 feet",
+      "100 feet",
+      "200 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "You may not pass within 100 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L17",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When approaching a railroad crossing with flashing red lights, lowered gates, or an approaching train, how far from the nearest rail must you stop?",
+    "options": [
+      "Between 5 and 10 feet",
+      "Between 15 and 50 feet",
+      "At least 100 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stop at least 15 feet and no more than 50 feet from the nearest rail whenever a train approaches or warning signals are active.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L18",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "At night, within how many feet of an ONCOMING vehicle must you dim your high-beam headlights to low beams?",
+    "options": [
+      "200 feet",
+      "300 feet",
+      "500 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dim high beams to low beams within 500 feet of an oncoming vehicle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L19",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "At night, within how many feet of FOLLOWING behind another vehicle must you dim your high-beam headlights?",
+    "options": [
+      "100 feet",
+      "300 feet",
+      "500 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dim high beams within 300 feet when following another vehicle from the rear.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L20",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When driving a truck or towing another vehicle on a highway outside a business or residential district, how far behind another truck/towing vehicle must you stay?",
+    "options": [
+      "100 feet",
+      "200 feet",
+      "300 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trucks and vehicles towing trailers must stay at least 300 feet behind another truck or towing vehicle so other cars can pass safely.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L21",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "What happens to speeding fines in Florida when you speed in an active school zone or construction work zone with workers present?",
+    "options": [
+      "They stay the same",
+      "Fines are doubled",
+      "Only a warning is issued"
+    ],
+    "correctIndex": 1,
+    "explanation": "Speeding fines are doubled in active school zones and in construction zones when workers are present.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L22",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "What is the minimum distance you must stay behind a fire apparatus (fire truck) responding to an emergency alarm?",
+    "options": [
+      "100 feet",
+      "300 feet",
+      "500 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Drivers must not follow within 500 feet of any fire apparatus traveling in response to a fire alarm, nor park within the same block.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L23",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When parking UPHILL on a street WITH a curb, which direction must you turn your front wheels?",
+    "options": [
+      "Toward the curb (to the right)",
+      "Away from the curb (to the left)",
+      "Straight ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uphill WITH a curb: turn front wheels AWAY from the curb (left) so the back of the front tire catches the curb if the car rolls backward.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L24",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When parking DOWNHILL on a street (with or without a curb), which direction must you turn your front wheels?",
+    "options": [
+      "Away from the curb (to the left)",
+      "Toward the curb or right edge of the road (to the right)",
+      "Straight ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Downhill (with or without a curb): turn front wheels TOWARD the curb / right edge so the vehicle rolls into the curb or off the road rather than into traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L25",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When parking UPHILL on a street WITHOUT a curb, which direction must you turn your front wheels?",
+    "options": [
+      "Away from the road edge (to the left)",
+      "Toward the right edge of the road (to the right)",
+      "Straight ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uphill WITHOUT a curb: turn front wheels to the RIGHT so if the vehicle rolls backward, the rear rolls off the roadway instead of into traffic.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L26",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When parking parallel to a curb on a public street in Florida, what is the maximum distance your tires may be from the curb?",
+    "options": [
+      "6 inches",
+      "12 inches (1 foot)",
+      "18 inches"
+    ],
+    "correctIndex": 1,
+    "explanation": "You must park within 12 inches (1 foot) of the curb, set the parking brake, turn off the engine, and remove the keys.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L27",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Under Florida Statute § 316.1945, how close are you legally prohibited from parking to a fire hydrant?",
+    "options": [
+      "Within 10 feet",
+      "Within 15 feet",
+      "Within 20 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parking is strictly prohibited within 15 feet of a fire hydrant.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L28",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Parking is prohibited within how many feet of a crosswalk at an intersection or the driveway entrance to a fire, ambulance, or rescue station?",
+    "options": [
+      "10 feet",
+      "15 feet",
+      "20 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "You may not park within 20 feet of a crosswalk/intersection or within 20 feet of a fire, ambulance, or rescue station entrance.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L29",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Parking is prohibited within how many feet of a stop sign, flashing signal, or traffic control signal?",
+    "options": [
+      "15 feet",
+      "20 feet",
+      "30 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "You may not park within 30 feet of any flashing signal, stop sign, or traffic control signal.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L30",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Parking is prohibited within how many feet of a rural mailbox on a state highway between 8:00 a.m. and 6:00 p.m.?",
+    "options": [
+      "15 feet",
+      "20 feet",
+      "30 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Do not park within 30 feet of a rural mailbox on a state highway between 8 a.m. and 6 p.m.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L31",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Parking is prohibited within how many feet of the nearest rail of a railroad crossing?",
+    "options": [
+      "15 feet",
+      "25 feet",
+      "50 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parking is illegal within 50 feet of a railroad crossing.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L32",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When leaving a parked vehicle unattended in Florida, what does Florida law require you to do?",
+    "options": [
+      "Leave the engine running with doors locked",
+      "Stop the engine, lock the ignition, remove the key, and set the parking brake",
+      "Leave hazard lights on"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida law requires you to stop the engine, set the parking brake, lock the vehicle, and take the keys out before leaving it.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L33",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "What does a YELLOW painted curb next to a street indicate?",
+    "options": [
+      "Loading zone for passenger cars",
+      "No parking allowed (often near fire hydrants or intersections)",
+      "Disabled permit parking only"
+    ],
+    "correctIndex": 1,
+    "explanation": "It is against the law in Florida to park alongside yellow-painted curbs.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  }
+]

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="YIELD sign">
+  <polygon points="18,30 182,30 100,178" fill="#dc2626" stroke="#dc2626" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="46,48 154,48 100,144" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <text x="100" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="26" fill="#dc2626">YIELD</text>
+</svg>

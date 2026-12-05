@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Florida Class E Exam">
+  <rect width="512" height="512" rx="112" fill="#0f2942"/>
+  <rect x="44" y="44" width="424" height="424" rx="80" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="10"/>
+  <polygon points="256,88 378,154 378,274 256,340 134,274 134,154" fill="#f59e0b" stroke="#ffffff" stroke-width="14" stroke-linejoin="round"/>
+  <text x="256" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="112" fill="#0f2942">FL</text>
+  <text x="256" y="418" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="54" letter-spacing="4" fill="#ffffff">CLASS E</text>
+</svg>

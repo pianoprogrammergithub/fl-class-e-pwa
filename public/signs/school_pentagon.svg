@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="School Zone pentagon sign">
+  <polygon points="100,16 180,76 162,180 38,180 20,76" fill="#d9f900" stroke="#111827" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="100,26 170,79 154,171 46,171 30,79" fill="none" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="80" cy="74" r="10" fill="#111827"/>
+  <path d="M74,88 L88,88 L92,120 L84,120 L82,152 L73,152 L73,124 L68,152 L59,152 L66,112 L60,104 Z" fill="#111827"/>
+  <circle cx="122" cy="82" r="9" fill="#111827"/>
+  <path d="M116,95 L129,95 L134,124 L126,124 L128,152 L119,152 L116,128 L111,152 L103,152 L109,115 Z" fill="#111827"/>
+</svg>
