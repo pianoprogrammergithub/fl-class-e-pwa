@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Steady Yellow Left Arrow Traffic Signal">
+  <rect x="52" y="12" width="96" height="176" rx="18" fill="#0f172a" stroke="#334155" stroke-width="5"/>
+  <circle cx="100" cy="48" r="22" fill="#334155"/>
+  <circle cx="100" cy="100" r="24" fill="#1e293b"/>
+  <polygon points="80,100 100,84 100,94 120,94 120,106 100,106 100,116" fill="#facc15"/>
+  <circle cx="100" cy="152" r="22" fill="#334155"/>
+</svg>

@@ -1348,5 +1348,455 @@
     "correctIndex": 2,
     "explanation": "White \"R X R\" pavement markings and stop lines provide advance warning of an approaching railroad grade crossing.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S91",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "lane_signal_flashing_yellow_x",
+    "question": "What does an overhead lane control signal showing a flashing yellow X mean?",
+    "options": [
+      "You may use this lane only to make a left turn",
+      "The lane is open for straight-through express travel",
+      "The lane is permanently closed to all vehicles"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Florida overhead lane control systems, a flashing yellow X means the lane may be used only for making a left turn.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S92",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_sharrow_marking",
+    "question": "What does this bicycle-and-double-chevron (sharrow) pavement marking indicate?",
+    "options": [
+      "Bicycles are prohibited from entering this travel lane",
+      "Bicyclists and motor vehicles share the travel lane",
+      "Only electric bicycles may travel in this lane"
+    ],
+    "correctIndex": 1,
+    "explanation": "A shared-lane marking (sharrow) alerts motorists that bicyclists may occupy the full lane and shows bicyclists where to position themselves safely.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S93",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_bike_lane_marking",
+    "question": "What does a solid white line with this bicycle symbol and arrow on the pavement designate?",
+    "options": [
+      "A shoulder reserved for disabled vehicles only",
+      "A passing lane for slow-moving motorcycles",
+      "A dedicated bicycle lane that motorists must not drive or park in except when turning"
+    ],
+    "correctIndex": 2,
+    "explanation": "A marked bicycle lane is reserved for bicyclists. Motorists may not drive or park in a bike lane and must yield to cyclists before crossing it to turn.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S94",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_hov_diamond_marking",
+    "question": "What does a white diamond symbol painted directly in a highway lane mean?",
+    "options": [
+      "The lane is restricted to specific vehicles such as HOVs, buses, or bicycles",
+      "You must come to a complete stop before crossing the diamond",
+      "Passing is allowed in both directions ahead"
+    ],
+    "correctIndex": 0,
+    "explanation": "A white diamond pavement marking identifies a preferential or restricted lane—such as a High Occupancy Vehicle (HOV) lane, bus lane, or bike lane.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S95",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_solid_broken_yellow",
+    "question": "When a solid yellow line is beside a broken yellow line in the center of a two-way road, who may pass?",
+    "options": [
+      "Neither direction may pass under any condition",
+      "Only drivers on the side with the broken yellow line may pass when safe",
+      "Only drivers on the side with the solid yellow line may pass"
+    ],
+    "correctIndex": 1,
+    "explanation": "When a solid yellow line and a broken yellow line appear together, passing is permitted only from the broken-line side when the way ahead is clear.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S96",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_stop_line_crosswalk",
+    "question": "Where must you bring your vehicle to a stop when approaching a red light or stop sign with this wide white stop line before a crosswalk?",
+    "options": [
+      "With your front wheels resting inside the crosswalk",
+      "Past the crosswalk so you can see cross traffic clearly",
+      "Completely behind the white stop line before entering the crosswalk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida law requires drivers to stop completely behind the painted white stop line so the crosswalk remains clear and safe for pedestrians.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
+  },
+  {
+    "id": "S97",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_yield_triangles",
+    "question": "What does a row of white triangles (\"shark's teeth\") painted across your lane pointing toward you mean?",
+    "options": [
+      "Yield the right-of-way to approaching traffic or pedestrians before crossing the line",
+      "Speed bumps are located immediately ahead",
+      "You have the unconditional right-of-way over cross traffic"
+    ],
+    "correctIndex": 0,
+    "explanation": "A yield line of white triangles pointing toward approaching vehicles indicates the exact point where you must yield to other traffic or pedestrians.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S98",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pavement_double_white_express",
+    "question": "What do double solid white lines separating traffic traveling in the same direction (such as Florida Express Lanes) mean?",
+    "options": [
+      "Lane changes are encouraged to bypass slower vehicles",
+      "Crossing the lines or changing lanes is prohibited",
+      "You may cross the lines whenever you use your turn signal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Double solid white lines prohibit lane changes and crossing between lanes, commonly used along Florida Express Lanes and tunnels.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S99",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "object_marker_striped",
+    "question": "What do the downward-sloping black-and-yellow stripes on this roadside object marker tell you?",
+    "options": [
+      "Stop and wait for a flagger before proceeding",
+      "Turn sharply toward the higher end of the stripes",
+      "A roadside hazard is present, and traffic should pass on the side toward which the stripes slope downward"
+    ],
+    "correctIndex": 2,
+    "explanation": "Type 3 object markers mark roadside obstructions such as bridge pillars. The diagonal stripes slope downward toward the safe side for traffic to pass.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S100",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "dead_end_sign",
+    "question": "What does this yellow diamond DEAD END sign warn drivers?",
+    "options": [
+      "The street ahead ends and does not connect to another roadway",
+      "A one-way highway begins immediately ahead",
+      "No parking is allowed on either side of the road"
+    ],
+    "correctIndex": 0,
+    "explanation": "A DEAD END warning sign alerts drivers that the road terminates ahead without an exit to another street.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S101",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "no_outlet_sign",
+    "question": "What does this yellow diamond NO OUTLET sign indicate?",
+    "options": [
+      "Electrical charging stations are unavailable ahead",
+      "The road network ahead has no through exit to other roads",
+      "Left turns are prohibited at the next intersection"
+    ],
+    "correctIndex": 1,
+    "explanation": "NO OUTLET warns that the roadway or neighborhood street network ahead has no through exit.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S102",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "one_lane_bridge",
+    "question": "When you see this ONE LANE BRIDGE warning sign, what should you do?",
+    "options": [
+      "Accelerate to cross the bridge before oncoming traffic arrives",
+      "Sound your horn continuously while crossing",
+      "Slow down and be prepared to yield to oncoming vehicles because the bridge is only wide enough for one vehicle at a time"
+    ],
+    "correctIndex": 2,
+    "explanation": "ONE LANE BRIDGE warns that the bridge ahead is too narrow for two vehicles to pass side by side; slow down and yield if an oncoming vehicle is already crossing.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S103",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "bump_ahead",
+    "question": "How should you respond when you encounter this BUMP warning sign?",
+    "options": [
+      "Slow down to avoid losing control or damaging your vehicle on an abrupt rise in the pavement",
+      "Maintain highway speed and grip the wheel with one hand",
+      "Move onto the unpaved shoulder to bypass the road surface"
+    ],
+    "correctIndex": 0,
+    "explanation": "A BUMP warning sign alerts you to a sudden raised section in the roadway ahead; reduce speed for vehicle control and safety.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S104",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "uneven_lanes",
+    "question": "What hazard does this orange UNEVEN LANES work-zone sign warn about?",
+    "options": [
+      "The number of lanes doubles immediately ahead",
+      "Adjacent travel lanes are at different pavement heights; slow down and use caution if changing lanes",
+      "Traffic is being reversed into oncoming lanes"
+    ],
+    "correctIndex": 1,
+    "explanation": "During resurfacing, adjacent lanes may have a sharp height drop-off. Slow down and cross the seam cautiously only when necessary.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S105",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "shoulder_work_orange",
+    "question": "What does this orange SHOULDER WORK sign mean?",
+    "options": [
+      "The paved shoulder is open as an extra passing lane",
+      "Road construction has ended and normal speeds resume",
+      "Workers or equipment are active on the roadside shoulder; stay alert and give them extra space"
+    ],
+    "correctIndex": 2,
+    "explanation": "Orange diamond signs indicate temporary traffic control work zones. SHOULDER WORK warns of crews or machinery along the shoulder.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S106",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "road_closed_ahead",
+    "question": "What does this orange ROAD CLOSED AHEAD sign tell you?",
+    "options": [
+      "The roadway ahead is closed to through traffic; prepare to stop or follow detour signs",
+      "Only commercial trucks are prohibited beyond this point",
+      "You may continue through at 10 mph if no workers are visible"
+    ],
+    "correctIndex": 0,
+    "explanation": "ROAD CLOSED AHEAD warns that the road is closed ahead and drivers must prepare to stop or follow posted detour routes.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S107",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "end_road_work",
+    "question": "What does this rectangular orange END ROAD WORK sign indicate?",
+    "options": [
+      "A new work zone begins 500 feet ahead",
+      "You have exited the active construction work zone",
+      "All speed limits are lifted for the next mile"
+    ],
+    "correctIndex": 1,
+    "explanation": "END ROAD WORK marks the end of a temporary work zone, after which standard posted traffic controls and speed limits apply.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S108",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "school_crossing_arrow",
+    "question": "What does a fluorescent yellow-green pentagon school sign with a downward-pointing diagonal arrow plaque mark?",
+    "options": [
+      "A school bus parking lot entrance",
+      "The end of a school zone",
+      "The exact location of a marked school crosswalk; watch closely and yield to children crossing"
+    ],
+    "correctIndex": 2,
+    "explanation": "While a standalone pentagon warns of a school zone ahead, adding the downward arrow plaque pinpoints the exact school crosswalk location.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S109",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pedestrian_walk_signal",
+    "question": "When a pedestrian signal displays this steady white walking-person (\"WALK\") symbol, what must turning drivers remember?",
+    "options": [
+      "Pedestrians have the legal right to enter the crosswalk, and turning vehicles must yield to them",
+      "Motorists turning right on green always have priority over pedestrians",
+      "Pedestrians must run across because the light is about to turn red"
+    ],
+    "correctIndex": 0,
+    "explanation": "The white walking-person signal authorizes pedestrians to begin crossing; turning motorists must yield the right-of-way to pedestrians in the crosswalk.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
+  },
+  {
+    "id": "S110",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "pedestrian_dont_walk_hand",
+    "question": "What does a flashing red upraised hand (\"DON'T WALK\") pedestrian signal mean?",
+    "options": [
+      "Pedestrians already in the crosswalk must turn around immediately",
+      "Pedestrians must not start crossing, though anyone already in the crosswalk may finish crossing",
+      "Traffic signals are out of order for motorists"
+    ],
+    "correctIndex": 1,
+    "explanation": "A flashing upraised hand warns pedestrians not to start crossing; pedestrians who have already started may safely finish crossing while drivers wait.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
+  },
+  {
+    "id": "S111",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "steady_yellow_arrow",
+    "question": "What does a steady yellow left arrow traffic signal mean?",
+    "options": [
+      "You may make an unprotected left turn at any time without yielding",
+      "Speed up because the green arrow is about to turn on",
+      "The protected left-turn movement is ending; prepare to stop before the red arrow appears"
+    ],
+    "correctIndex": 2,
+    "explanation": "A steady yellow arrow warns that the protected turn signal is about to turn red; stop safely if you have not already entered the intersection.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
+  },
+  {
+    "id": "S112",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "rr_multiple_tracks",
+    "question": "What extra danger does this railroad crossbuck with a \"3 TRACKS\" plaque warn you about?",
+    "options": [
+      "More than one set of tracks is present; a second train may be hidden behind the first train on another track",
+      "Trains travel only at 3 mph through this crossing",
+      "Vehicles must stop three times before crossing"
+    ],
+    "correctIndex": 0,
+    "explanation": "A multiple-track plaque indicates how many tracks you must cross. Never start across after one train passes until you confirm no other train is approaching on another track.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S113",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "do_not_block_intersection",
+    "question": "What does this white regulatory DO NOT BLOCK INTERSECTION sign require?",
+    "options": [
+      "Do not turn left during rush hour",
+      "Do not enter the intersection—even on a green light—unless there is enough space on the other side to clear it completely",
+      "Come to a full stop at every green light"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.2061 prohibits entering an intersection or crosswalk unless there is sufficient space on the far side to avoid obstructing cross traffic.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.2061.html"
+  },
+  {
+    "id": "S114",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "right_lane_must_turn_right",
+    "question": "If you are driving in the far-right lane when you see this regulatory sign, what must you do?",
+    "options": [
+      "Proceed straight through if the intersection is clear",
+      "Make a U-turn at the next break in the median",
+      "Turn right at the intersection—going straight from this lane is prohibited"
+    ],
+    "correctIndex": 2,
+    "explanation": "White rectangular regulatory signs state laws you must obey. RIGHT LANE MUST TURN RIGHT requires all vehicles in the right lane to turn right.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.074.html"
+  },
+  {
+    "id": "S115",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "no_pedestrians_symbol",
+    "question": "What does this white regulatory sign with a red circle and slash over a walking figure mean?",
+    "options": [
+      "Pedestrians are prohibited from walking along or crossing this roadway",
+      "Pedestrians have the right-of-way at all times",
+      "A school crosswalk is 200 feet ahead"
+    ],
+    "correctIndex": 0,
+    "explanation": "A red circle with a diagonal slash always indicates a prohibition—here, pedestrians are not permitted on this roadway (such as limited-access expressways).",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S116",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "keep_left_sign",
+    "question": "What does this white regulatory KEEP LEFT sign direct drivers to do?",
+    "options": [
+      "Make an immediate sharp left turn at the next driveway",
+      "Drive to the left of the traffic island, median, or obstruction ahead",
+      "Pass slower traffic only on the right shoulder"
+    ],
+    "correctIndex": 1,
+    "explanation": "KEEP LEFT directs approaching traffic to pass to the left of a divider, island, or roadway obstruction.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.074.html"
+  },
+  {
+    "id": "S117",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "speed_zone_ahead",
+    "question": "What does this white regulatory REDUCED SPEED LIMIT AHEAD sign tell you?",
+    "options": [
+      "Minimum speed limits are suspended ahead",
+      "You must stop completely at the sign before continuing",
+      "A lower posted speed limit zone begins ahead; prepare to slow down"
+    ],
+    "correctIndex": 2,
+    "explanation": "REDUCED SPEED LIMIT AHEAD gives advance notice of a lower speed zone so drivers can decelerate smoothly before reaching the new limit sign.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S118",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "service_blue_gas_food",
+    "question": "What type of information do blue rectangular highway signs like this provide?",
+    "options": [
+      "Motorist services such as fuel, food, lodging, rest areas, and hospitals",
+      "Mandatory regulatory traffic laws",
+      "Temporary construction detours and lane closures"
+    ],
+    "correctIndex": 0,
+    "explanation": "In the MUTCD color code used across Florida, blue signs identify motorist services including gas, food, lodging, rest areas, and hospitals.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S119",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "express_lanes_purple_green",
+    "question": "What does a purple-banner SunPass Express Lanes sign indicate on Florida highways?",
+    "options": [
+      "Cash toll booths are located at the next exit ramp",
+      "Electronic tolling (such as SunPass) is required; do not stop or attempt to pay cash in the lane",
+      "The lanes are free for all single-occupant vehicles during rush hour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Purple banners on Florida toll/express lane signs denote electronic toll collection (SunPass or compatible transponder) with no cash payment or stopping.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "S120",
+    "group": "signs",
+    "category": "Road Signs & Controls",
+    "signId": "drawbridge_ahead",
+    "question": "What should you expect when approaching this yellow diamond DRAWBRIDGE AHEAD sign in Florida?",
+    "options": [
+      "A toll plaza requiring exact change",
+      "A sharp left curve onto an unpaved road",
+      "A movable bridge that may open for boat traffic; be prepared to stop for flashing lights and lowered gates"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida coastal and waterway highways feature drawbridges that open for vessels. Slow down and be ready to stop behind the signal or gate when activated.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   }
 ]

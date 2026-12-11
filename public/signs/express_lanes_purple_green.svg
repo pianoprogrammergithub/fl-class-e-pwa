@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Florida Express Lanes Electronic Toll Sign">
+  <rect x="14" y="20" width="172" height="160" rx="12" fill="#15803d" stroke="#111827" stroke-width="4"/>
+  <rect x="20" y="26" width="160" height="44" rx="8" fill="#6b21a8"/>
+  <text x="100" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="17" fill="#ffffff">SUNPASS ONLY</text>
+  <text x="100" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="22" fill="#ffffff">EXPRESS</text>
+  <text x="100" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="22" fill="#ffffff">LANES</text>
+  <text x="100" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#dcfce7">NO CASH · NO STOPPING</text>
+</svg>

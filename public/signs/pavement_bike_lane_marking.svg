@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Dedicated Bicycle Lane Pavement Marking">
+  <rect x="20" y="14" width="160" height="172" rx="12" fill="#334155"/>
+  <line x1="48" y1="14" x2="48" y2="186" stroke="#ffffff" stroke-width="8"/>
+  <polygon points="116,32 136,56 123,56 123,78 109,78 109,56 96,56" fill="#ffffff"/>
+  <circle cx="90" cy="142" r="17" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="142" cy="142" r="17" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <polyline points="90,142 108,116 130,116 142,142" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="108" y1="116" x2="120" y2="142" stroke="#ffffff" stroke-width="5"/>
+</svg>

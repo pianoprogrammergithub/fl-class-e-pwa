@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Drawbridge Ahead Warning Sign">
+  <polygon points="100,10 190,100 100,190 10,100" fill="#facc15" stroke="#111827" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="100,20 180,100 100,180 20,100" fill="none" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
+  <text x="100" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="17" fill="#111827">DRAWBRIDGE</text>
+  <text x="100" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="19" fill="#111827">AHEAD</text>
+  <line x1="58" y1="138" x2="92" y2="138" stroke="#111827" stroke-width="6"/>
+  <line x1="92" y1="138" x2="122" y2="122" stroke="#111827" stroke-width="6"/>
+  <line x1="126" y1="138" x2="146" y2="138" stroke="#111827" stroke-width="6"/>
+</svg>

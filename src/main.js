@@ -954,7 +954,7 @@ function renderEarlyPassModal() {
     <div class="fixed inset-0 z-40 bg-slate-900/55 flex items-center justify-center p-4">
       <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl border-2 border-emerald-400 p-6 text-center">
         <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-emerald-100 text-2xl mb-3" aria-hidden="true">
-          🎉
+          &#x1F389;
         </div>
         <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
           Congratulations! You Passed!

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Overhead Lane Signal Flashing Yellow X">
+  <rect x="24" y="24" width="152" height="152" rx="16" fill="#0f172a" stroke="#334155" stroke-width="5"/>
+  <line x1="60" y1="60" x2="140" y2="140" stroke="#facc15" stroke-width="20" stroke-linecap="round"/>
+  <line x1="140" y1="60" x2="60" y2="140" stroke="#facc15" stroke-width="20" stroke-linecap="round"/>
+  <line x1="100" y1="34" x2="100" y2="46" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+  <line x1="100" y1="154" x2="100" y2="166" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+  <line x1="34" y1="100" x2="46" y2="100" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+  <line x1="154" y1="100" x2="166" y2="100" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+</svg>

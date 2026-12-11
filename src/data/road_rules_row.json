@@ -1423,5 +1423,380 @@
     "correctIndex": 1,
     "explanation": "Florida Statute § 316.2005 forbids opening a vehicle door into moving traffic until safe — always check mirrors and use the \"Dutch Reach\" (far hand) to spot approaching cyclists.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L311",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When turning left from a two-way street with multiple lanes onto another multi-lane two-way street, which lane should you finish your turn in?",
+    "options": [
+      "The leftmost lane lawfully available for your direction of travel",
+      "The far-right curb lane to clear the intersection faster",
+      "Any open lane as long as you signal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unless pavement markings or signs direct otherwise, finish a left turn in the leftmost lane lawfully available for traffic moving in your direction.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.151.html"
+  },
+  {
+    "id": "L312",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When making a right turn at an intersection with two lanes in your direction, where must you position your vehicle before turning?",
+    "options": [
+      "In the center lane so you can swing wide around the corner",
+      "As close as practicable to the right-hand curb or edge of the roadway",
+      "Straddling the dashed white line between both lanes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Florida Statute § 316.151, both the approach for a right turn and the right turn itself must be made as close as practicable to the right-hand curb or edge of the roadway.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.151.html"
+  },
+  {
+    "id": "L313",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "At an intersection with dual left-turn lanes, what must you do while completing the turn?",
+    "options": [
+      "Merge into the outer lane halfway through the intersection",
+      "Wait for the outer turn lane to finish before entering",
+      "Stay strictly within your marked turn lane throughout the entire turn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Changing lanes mid-turn in dual turn lanes causes side-swipe crashes; follow the dashed guide lines and stay in your assigned lane until the turn is complete.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L314",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "Under Florida law, when is a U-turn prohibited even if no \"No U-Turn\" sign is posted?",
+    "options": [
+      "Whenever it cannot be made safely without interfering with other traffic, or on a curve/hill with limited sight distance",
+      "Only between 7:00 a.m. and 9:00 a.m. on weekdays",
+      "Only when driving a pickup truck or SUV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.1515 prohibits turning a vehicle to proceed in the opposite direction unless the movement can be made in safety and without interfering with other traffic.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1515.html"
+  },
+  {
+    "id": "L315",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "How may a driver legally use a shared two-way center left-turn lane?",
+    "options": [
+      "To pass slower traffic for up to half a mile",
+      "Only to prepare for and make a left turn from or onto the roadway, not as a passing or travel lane",
+      "As a parking lane when making quick deliveries"
+    ],
+    "correctIndex": 1,
+    "explanation": "A center two-way left-turn lane is exclusively for slowing down to turn left or waiting to merge after turning left from a driveway—never for passing or regular driving.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L316",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "When is it legal in Florida to pass another vehicle on the right?",
+    "options": [
+      "Whenever you can fit your vehicle onto the unpaved right shoulder",
+      "At any two-lane rural intersection by accelerating past the curb",
+      "When the vehicle ahead is making or about to make a left turn and there is a safe paved lane, or on a multi-lane road with unobstructed lanes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.084 allows passing on the right when a vehicle ahead is turning left or on roads with two or more lanes in your direction, provided you do not leave the paved roadway.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.084.html"
+  },
+  {
+    "id": "L317",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "On a two-lane, two-way roadway, within how many feet of an intersection, railroad crossing, bridge, viaduct, or tunnel is driving on the left side to pass prohibited?",
+    "options": [
+      "Within 100 feet",
+      "Within 25 feet",
+      "Within 300 feet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.087 prohibits driving on the left side of the roadway when approaching within 100 feet of an intersection, railroad grade crossing, bridge, viaduct, or tunnel.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.087.html"
+  },
+  {
+    "id": "L318",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "How does a flashing yellow left-turn arrow differ from a solid green left-turn arrow?",
+    "options": [
+      "A flashing yellow arrow gives you protected right-of-way over oncoming traffic",
+      "A flashing yellow arrow allows a left turn only after you yield to oncoming traffic and pedestrians, whereas a green arrow gives protected priority",
+      "A flashing yellow arrow means left turns are completely prohibited"
+    ],
+    "correctIndex": 1,
+    "explanation": "A green arrow provides a protected turn with oncoming traffic stopped; a flashing yellow arrow means you may turn left only when there is a safe gap after yielding.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L319",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "What must you do when you approach an intersection whose traffic signals are completely dark due to a power outage?",
+    "options": [
+      "Proceed at normal speed if you are on the wider roadway",
+      "Slow to 15 mph and roll through without stopping",
+      "Treat the intersection as an all-way (four-way) stop: come to a complete stop and yield the right-of-way before proceeding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.1235 requires drivers approaching an intersection with an inoperative traffic signal to stop and treat it as a four-way stop.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1235.html"
+  },
+  {
+    "id": "L320",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When an emergency vehicle with flashing lights and siren approaches from the opposite direction on an undivided two-lane road, what must you do?",
+    "options": [
+      "Pull as close as possible to the right edge of the road and stop until the emergency vehicle has passed",
+      "Maintain your lane and speed because it is traveling in the opposite direction",
+      "Pull onto the left shoulder to give it room on the right"
+    ],
+    "correctIndex": 0,
+    "explanation": "On an undivided roadway, vehicles traveling in both directions must yield the right-of-way by pulling to the right edge and stopping until the emergency vehicle passes.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.126.html"
+  },
+  {
+    "id": "L321",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "On a highway divided by a raised physical median, an ambulance with siren and lights approaches from the opposite direction on the other side of the median. What should you do?",
+    "options": [
+      "Slam on your brakes immediately in the travel lane",
+      "Continue driving cautiously without blocking intersections, since traffic separated by a physical median is not required to pull over unless the emergency vehicle is crossing",
+      "Make a U-turn and follow behind the ambulance"
+    ],
+    "correctIndex": 1,
+    "explanation": "On a physically divided highway, oncoming drivers separated by a raised median do not pull over for emergency vehicles on the opposite side, though they should stay alert near crossovers.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L322",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Under Florida's White Cane Law, what must you do when you see a pedestrian crossing with a white cane or a guide dog?",
+    "options": [
+      "Sound your horn lightly so they know your car is approaching",
+      "Pass slowly around them inside the crosswalk",
+      "Come to a complete stop and yield the right-of-way, taking all necessary precautions to avoid injuring them"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.1301 requires drivers to come to a full stop and yield the right-of-way to any totally or partially blind pedestrian carrying a white cane or using a guide dog.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1301.html"
+  },
+  {
+    "id": "L323",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "When you are making a right turn across a marked bicycle lane, what is the safest and lawful procedure?",
+    "options": [
+      "Signal, yield to any bicyclist in the bike lane, and merge safely near the right curb before turning",
+      "Speed up to cut sharply in front of a cyclist approaching on your right",
+      "Turn right from the middle travel lane without checking your right mirror"
+    ],
+    "correctIndex": 0,
+    "explanation": "Always signal, check your right mirror and blind spot, yield to cyclists in the bike lane, and avoid cutting across a cyclist's path (\"right hook\").",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L324",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "In Florida, how are electric bicycles (e-bikes) treated under traffic laws?",
+    "options": [
+      "They must be registered like motorcycles and cannot use bike lanes",
+      "E-bike riders generally have the same rights and duties as traditional bicyclists, and motorists must give them at least 3 feet of clearance when passing",
+      "Motorists are not required to yield to e-bikes at crosswalks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Florida Statute § 316.20655, e-bike operators have the same rights and privileges as traditional bicyclists, and motorists must maintain at least 3 feet of passing clearance.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html"
+  },
+  {
+    "id": "L325",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "Where may a standard golf cart (not a street-legal Low-Speed Vehicle) be legally operated on Florida public roads?",
+    "options": [
+      "On any road with a speed limit of 45 mph or less",
+      "On interstate highway shoulders during daylight hours",
+      "Only on designated roadways posted for golf cart operation (typically with speed limits of 30 mph or less)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.212 allows golf carts only on roadways specifically designated and signed by a local government or FDOT for golf cart use.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.212.html"
+  },
+  {
+    "id": "L326",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "If a uniformed school crossing guard raises a handheld STOP paddle at a green traffic light, what must you do?",
+    "options": [
+      "Obey the school crossing guard and come to a complete stop until they signal you to proceed",
+      "Continue through slowly because the overhead traffic light is green",
+      "Honk once to alert the crossing guard that your light is green"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lawful directions from a law enforcement officer or authorized school crossing guard always take priority over traffic signals and signs.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.072.html"
+  },
+  {
+    "id": "L327",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "Traffic ahead of an intersection is backed up, and your traffic light is green. What does Florida law require you to do?",
+    "options": [
+      "Pull into the middle of the intersection so you claim your spot before the light turns red",
+      "Wait behind the stop line until traffic clears enough for your entire vehicle to cross without blocking the intersection",
+      "Turn on your hazard lights and stop inside the crosswalk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Florida Statute § 316.2061, never enter an intersection or crosswalk unless there is enough room on the far side to clear it completely.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.2061.html"
+  },
+  {
+    "id": "L328",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When entering a roadway from a private driveway, alley, or parking lot in Florida, who must you yield to?",
+    "options": [
+      "Only vehicles approaching from your left",
+      "Only motor vehicles, not pedestrians on the sidewalk",
+      "All pedestrians on the sidewalk and all vehicles approaching on the roadway"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.125 requires drivers emerging from an alley, driveway, or building to stop before the sidewalk and yield to all pedestrians and approaching roadway traffic.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.125.html"
+  },
+  {
+    "id": "L329",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "At an uncontrolled T-intersection (where a side road ends at a through street with no signs or signals), who must yield the right-of-way?",
+    "options": [
+      "The driver on the terminating (ending) road must yield to traffic on the through street",
+      "Drivers on the through street must yield to the terminating road",
+      "Whoever is traveling faster has the right-of-way"
+    ],
+    "correctIndex": 0,
+    "explanation": "At an unmarked T-intersection, vehicles on the road that ends must yield to vehicles traveling on the continuing through roadway.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L330",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "When a vehicle ahead of you has stopped at a marked crosswalk on a multi-lane street, what must you do?",
+    "options": [
+      "Change lanes and pass it quickly if you do not see anyone immediately",
+      "Stop and never overtake or pass the stopped vehicle, because a pedestrian may be hidden in front of it",
+      "Flash your headlights and proceed at 10 mph past it"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.130 prohibits passing any vehicle stopped at a marked or unmarked crosswalk to allow a pedestrian to cross.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.130.html"
+  },
+  {
+    "id": "L331",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "When you are being passed by another vehicle on a two-lane Florida highway, what does the law require you to do?",
+    "options": [
+      "Increase your speed slightly so the passing driver drops back behind you",
+      "Move onto the grass shoulder immediately",
+      "Keep to the right and do not increase your speed until completely passed by the overtaking vehicle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Florida Statute § 316.083, the driver of a vehicle being overtaken must give way to the right and must not increase speed until completely passed.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.083.html"
+  },
+  {
+    "id": "L332",
+    "group": "laws",
+    "category": "Sharing the Road & Safety",
+    "signId": null,
+    "question": "When driving near a motorcycle on a Florida highway, how much of a lane is the motorcyclist legally entitled to use?",
+    "options": [
+      "The full width of the traffic lane, just like any other motor vehicle",
+      "Only the right half of the lane so cars can share the left half",
+      "Only the paved shoulder when traffic is congested"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Florida Statute § 316.209, motorcycles are entitled to full use of a lane; motorists must never crowd or share a lane side-by-side with a motorcycle.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.209.html"
+  },
+  {
+    "id": "L333",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "When entering a multi-lane roundabout in Florida, what should you do before entering?",
+    "options": [
+      "Enter in any lane and change lanes freely inside the circle",
+      "Choose the correct lane based on signs and pavement arrows before entering, and yield to all traffic already circulating in the roundabout",
+      "Stop inside the roundabout to let entering cars merge in front of you"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a multi-lane roundabout, select your lane before entering (right lane for right/straight, left lane for left/U-turn as signed), yield to circulating traffic, and do not change lanes inside the circle.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L334",
+    "group": "laws",
+    "category": "Right-of-Way & School Buses",
+    "signId": null,
+    "question": "When a red light turns green at an intersection, what must you do before accelerating into the intersection?",
+    "options": [
+      "Accelerate immediately because cross traffic has a red light",
+      "Honk to warn cross traffic that your light changed",
+      "Yield to any vehicles or pedestrians still lawfully inside the intersection or crosswalk"
+    ],
+    "correctIndex": 2,
+    "explanation": "A green light means you may proceed only after yielding to vehicles and pedestrians still lawfully clearing the intersection or crosswalk.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
+  },
+  {
+    "id": "L335",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "Before turning right on a steady red light (where no \"No Turn on Red\" sign is posted), what must you do first?",
+    "options": [
+      "Come to a complete stop behind the stop line, yield to pedestrians and cross traffic, and turn only when safe",
+      "Slow to 5 mph and roll around the corner if no cars are close",
+      "Turn from the middle lane if the right lane is occupied"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida law allows a right turn on red only after coming to a complete stop and yielding to all pedestrians and vehicles with the green signal, unless prohibited by a sign.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.075.html"
   }
 ]

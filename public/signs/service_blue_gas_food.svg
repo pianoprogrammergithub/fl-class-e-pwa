@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Blue Motorist Services Sign">
+  <rect x="18" y="24" width="164" height="152" rx="14" fill="#1d4ed8" stroke="#ffffff" stroke-width="5"/>
+  <rect x="26" y="32" width="148" height="136" rx="10" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <text x="100" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="20" fill="#ffffff">SERVICES</text>
+  <text x="100" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#ffffff">GAS · FOOD</text>
+  <text x="100" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#ffffff">LODGING</text>
+</svg>

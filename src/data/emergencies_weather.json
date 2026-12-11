@@ -1048,5 +1048,230 @@
     "correctIndex": 2,
     "explanation": "Defensive driving combines visual scanning, proper following distance, speed control, and expecting the unexpected from other road users.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L351",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "During a heavy Florida downpour, you encounter standing or moving floodwater covering the roadway ahead. What is the safest action?",
+    "options": [
+      "Accelerate smoothly through the middle of the water before it gets deeper",
+      "Turn around and find an alternate route (\"Turn Around, Don't Drown\")—never drive through flooded roads",
+      "Follow closely behind a pickup truck to use its wake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Just 6 inches of moving water can stall a car and 12 inches can float many vehicles, while floodwater hides washed-out pavement. Always turn around.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L352",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "During a Florida hurricane evacuation when officials activate highway \"contraflow\" (one-way evacuation lanes), what should drivers expect?",
+    "options": [
+      "Normal two-way traffic remains active on all interstate lanes",
+      "Exit ramps remain open in both directions for local errands",
+      "All lanes on both sides of the interstate carry traffic away from the storm, with controlled access directed by law enforcement and FDOT"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under emergency contraflow operations, inbound lanes are reversed to double outbound evacuation capacity; follow law enforcement, overhead signs, and FL511 instructions.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L353",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If dense Florida fog or wildfire smoke drops visibility to near zero and you must pull off the road to wait it out, what should you do once safely off the roadway?",
+    "options": [
+      "Pull completely off the paved road and shoulder, set your parking brake, and turn OFF your headlights and taillights so other drivers do not mistakenly follow your lights off the road",
+      "Stop in the right travel lane with your high beams on",
+      "Park halfway on the shoulder with your foot held on the brake pedal"
+    ],
+    "correctIndex": 0,
+    "explanation": "In zero-visibility fog or smoke, pull completely off the road and turn off all lights (including brake lights) so disoriented motorists do not rear-end you by following your taillights.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L354",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When an oncoming vehicle fails to dim its high-beam headlights at night, where should you look to avoid being blinded by glare?",
+    "options": [
+      "Directly into the oncoming headlights to judge their lane position",
+      "Down and toward the right edge line of your own lane until the vehicle passes",
+      "Into your rearview mirror until the glare fades"
+    ],
+    "correctIndex": 1,
+    "explanation": "Glancing toward the right edge line of your lane keeps your eyes out of direct glare while helping you stay centered in your lane.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L355",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If a deer or other large animal suddenly steps onto the roadway directly in front of your vehicle at highway speed, what is generally the safest response?",
+    "options": [
+      "Swerve violently into the oncoming lane or toward roadside trees",
+      "Close your eyes and release the steering wheel",
+      "Brake firmly while keeping your vehicle straight in your lane rather than swerving sharply into oncoming traffic or off the road"
+    ],
+    "correctIndex": 2,
+    "explanation": "Violent swerving often causes fatal head-on collisions or rollovers. Brake firmly, stay in your lane, and sound your horn if time permits.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L356",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When descending a long, steep downgrade or bridge ramp, how should you control your speed to prevent brake overheating and fade?",
+    "options": [
+      "Shift into Neutral and coast down the hill",
+      "Ride the brake pedal continuously from top to bottom",
+      "Shift into a lower gear to use engine braking and apply the brakes lightly and intermittently"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using a lower gear lets the engine help control your speed on long downgrades, preventing the brakes from overheating and losing stopping power.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L357",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If your headlights suddenly go out while driving at night, what should you do?",
+    "options": [
+      "Slam on your brakes and stop immediately in the travel lane",
+      "Try the headlight switch and dimmer switch once, turn on your hazard/parking lights, slow down, and steer safely off the roadway",
+      "Continue driving home by following the taillights of the car ahead"
+    ],
+    "correctIndex": 1,
+    "explanation": "If headlights fail, test the switch/dimmer once, activate parking or hazard lights for visibility, reduce speed, and pull safely off the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L358",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What should you do if your vehicle's hood unexpectedly flies up and blocks your windshield while driving?",
+    "options": [
+      "Turn off the ignition and lock the steering wheel immediately",
+      "Open the driver door to look ahead while maintaining highway speed",
+      "Look through the gap beneath the hood or out the side window, ease off the accelerator, signal, and brake smoothly onto the shoulder"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stay calm, use the space below the hood or your side window to keep your bearings, avoid sudden braking, and guide the vehicle smoothly off the road.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L359",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "How can you prevent dangerous carbon monoxide poisoning from your vehicle's exhaust?",
+    "options": [
+      "Never run the engine in an enclosed garage, keep the exhaust system repaired, and do not sit in a parked idling car with windows closed for long periods",
+      "Keep the heater on high whenever you smell exhaust fumes",
+      "Carbon monoxide has a strong odor, so you only need to worry if you smell smoke"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carbon monoxide is colorless and odorless and can be fatal in minutes inside enclosed spaces or with a leaking exhaust system.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L360",
+    "group": "laws",
+    "category": "Florida Traffic Laws",
+    "signId": null,
+    "question": "Under Florida Statute § 316.6135, is it legal to leave a child under age 6 unattended in a motor vehicle?",
+    "options": [
+      "Yes, for up to 30 minutes if the windows are cracked open",
+      "No—leaving a child under 6 unattended for more than 15 minutes (or for ANY length of time if the engine is running or the child is in danger/heat) is illegal",
+      "Yes, as long as the doors are locked"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida law strictly prohibits leaving a child under 6 unattended in a vehicle for more than 15 minutes, or for any period if the engine is running or the child's health is in danger—cabin heat can become fatal in minutes.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.6135.html"
+  },
+  {
+    "id": "L361",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "How far ahead should a defensive driver scan the roadway in city and highway driving to spot hazards early?",
+    "options": [
+      "Only 1 to 2 seconds directly ahead of the front bumper",
+      "Only at the brake lights of the car immediately ahead",
+      "About 12 to 15 seconds ahead (roughly one city block in town or a quarter-mile on the highway) while checking mirrors frequently"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scanning 12–15 seconds ahead and checking mirrors regularly gives you time to recognize developing hazards and adjust speed or lane position smoothly.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L362",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "What is the ONLY truly effective remedy if you begin feeling drowsy, yawning repeatedly, or drifting out of your lane while driving?",
+    "options": [
+      "Pull off the road at a safe rest area or exit and get real sleep (or switch to a well-rested driver)",
+      "Turn up the radio volume and open the window",
+      "Drive slightly faster to reach your destination sooner"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cold air, loud music, and caffeine only mask fatigue briefly; only pulling over to sleep or letting a rested driver take over prevents drowsy-driving crashes.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L363",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "If another driver exhibits road rage—tailgating, shouting, or making hostile gestures—what is the safest response?",
+    "options": [
+      "Make eye contact and gesture back to stand your ground",
+      "Stay calm, avoid eye contact, give them plenty of space to pass, and drive to a public place or call *FHP / 911 if followed",
+      "Tap your brakes sharply to force them to back off"
+    ],
+    "correctIndex": 1,
+    "explanation": "Never engage or escalate with an aggressive driver. Avoid eye contact, let them pass, and if they follow you, drive to a police station or busy public area and call for help.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L364",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "When is a Florida roadway typically MOST slippery during a rainstorm?",
+    "options": [
+      "After two hours of steady downpour",
+      "Only after the rain has completely stopped",
+      "During the first 10 to 15 minutes of rain, when water mixes with oil and grease on the pavement before washing away"
+    ],
+    "correctIndex": 2,
+    "explanation": "At the start of a rain shower, water lifts oil, rubber, and dirt from the asphalt into a slick film, drastically reducing tire traction.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L365",
+    "group": "laws",
+    "category": "Emergencies & Safe Driving",
+    "signId": null,
+    "question": "After driving through deep standing water that gets your brakes wet, how should you test and dry them safely?",
+    "options": [
+      "Drive slowly in a low gear while gently applying light pressure on the brake pedal until normal braking returns",
+      "Accelerate to 60 mph so wind dries the rotors",
+      "Pump the parking brake repeatedly at highway speed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Test your brakes lightly after water exposure; driving slowly while applying gentle brake pressure generates mild friction heat that dries wet pads and rotors.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
   }
 ]

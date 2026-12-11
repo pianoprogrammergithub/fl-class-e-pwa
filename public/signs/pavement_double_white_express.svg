@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Double Solid White Lines Express Lane Marking">
+  <rect x="20" y="14" width="160" height="172" rx="12" fill="#334155"/>
+  <line x1="88" y1="14" x2="88" y2="186" stroke="#ffffff" stroke-width="10"/>
+  <line x1="112" y1="14" x2="112" y2="186" stroke="#ffffff" stroke-width="10"/>
+</svg>

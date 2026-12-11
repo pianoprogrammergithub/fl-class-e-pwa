@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Railroad Crossbuck with 3 Tracks Plaque">
+  <rect x="94" y="18" width="12" height="168" fill="#64748b"/>
+  <g transform="rotate(35 100 66)">
+    <rect x="26" y="54" width="148" height="24" rx="4" fill="#ffffff" stroke="#111827" stroke-width="4"/>
+    <text x="100" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#111827">RAILROAD</text>
+  </g>
+  <g transform="rotate(-35 100 66)">
+    <rect x="26" y="54" width="148" height="24" rx="4" fill="#ffffff" stroke="#111827" stroke-width="4"/>
+    <text x="100" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#111827">CROSSING</text>
+  </g>
+  <rect x="50" y="124" width="100" height="48" rx="6" fill="#ffffff" stroke="#111827" stroke-width="4"/>
+  <text x="100" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="20" fill="#111827">3</text>
+  <text x="100" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="15" fill="#111827">TRACKS</text>
+</svg>

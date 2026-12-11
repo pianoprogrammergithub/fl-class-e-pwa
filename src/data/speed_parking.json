@@ -1123,5 +1123,230 @@
     "correctIndex": 1,
     "explanation": "Interstate shoulders are for emergencies only. For rest breaks or phone calls, always exit to a rest area, service plaza, or off-highway parking lot.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L336",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When flashing yellow beacons are active on a Florida school zone speed limit sign, what applies?",
+    "options": [
+      "You may drive up to 10 mph over the school zone limit if no children are visible",
+      "The reduced school zone speed limit is in effect, and speeding fines are doubled",
+      "Only school buses must follow the reduced speed limit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Active flashing beacons indicate the school zone speed limit is enforced; speeding in an active school zone carries doubled fines under Florida law.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1895.html"
+  },
+  {
+    "id": "L337",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "In a Florida highway construction work zone, when are speeding fines doubled?",
+    "options": [
+      "Only at night between midnight and 5:00 a.m.",
+      "Only when a law enforcement patrol car has its siren on",
+      "Whenever workers are present or operating equipment in the posted work zone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Florida Statute § 318.18, speeding fines are doubled in posted highway work zones when construction personnel are present or operating equipment.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0318/Sections/0318.18.html"
+  },
+  {
+    "id": "L338",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Unless otherwise posted, what is the standard statutory speed limit on a divided four-lane highway outside a business or residential district in Florida?",
+    "options": [
+      "55 mph (unless a higher limit such as 65 or 70 mph is posted)",
+      "35 mph",
+      "75 mph"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Florida, the default highway speed limit outside business/residential areas is 55 mph unless posted higher (up to 65 mph on four-lane divided highways or 70 mph on limited-access interstates).",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.183.html"
+  },
+  {
+    "id": "L339",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When driving at night with low-beam headlights on a dark Florida highway, why should you keep your speed under control?",
+    "options": [
+      "Low beams only illuminate about 150 feet ahead, so driving too fast leaves you unable to stop within the lit roadway",
+      "Low beams automatically shut off above 55 mph",
+      "Nighttime speed limits are always 20 mph lower than daytime limits on every road"
+    ],
+    "correctIndex": 0,
+    "explanation": "Low-beam headlights illuminate only about 150 feet ahead; you must keep your speed low enough so your total stopping distance stays within the distance you can clearly see.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L340",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When driving in heavy rain, at night, or while towing a trailer in Florida, how should you adjust the standard 4-second following distance?",
+    "options": [
+      "Reduce it to 2 seconds so you can see the taillights ahead more clearly",
+      "Keep it strictly at 3 seconds regardless of weather",
+      "Increase your following distance beyond 4 seconds to allow extra stopping time and visibility"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 4-second following rule is the minimum for ideal dry daylight conditions; increase following distance in rain, darkness, heavy traffic, or when towing.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L341",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "Why should you maintain an extra-long following distance behind a large commercial truck or a motorcycle?",
+    "options": [
+      "Large trucks block your forward view and have huge rear blind spots, while motorcycles can stop much more quickly than cars",
+      "Trucks and motorcycles are exempt from Florida speed limits",
+      "Tailgating improves fuel economy and braking response"
+    ],
+    "correctIndex": 0,
+    "explanation": "Extra space behind trucks keeps you out of their rear No-Zone and improves sightlines; extra space behind motorcycles protects riders who can decelerate abruptly.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L342",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Under Florida law, how far must you park from the driveway entrance to any fire station on the SAME side of the street?",
+    "options": [
+      "At least 10 feet",
+      "At least 20 feet",
+      "At least 5 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.1945 prohibits parking within 20 feet of the driveway entrance to any fire station on the same side of the street.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1945.html"
+  },
+  {
+    "id": "L343",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When properly signposted, how far must you park from the entrance to a fire station on the OPPOSITE side of the street?",
+    "options": [
+      "At least 20 feet",
+      "At least 30 feet",
+      "At least 75 feet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Florida Statute § 316.1945, parking is prohibited within 75 feet on the side of a street opposite a fire station entrance when properly signposted, so large fire apparatus can swing out.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1945.html"
+  },
+  {
+    "id": "L344",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "When parallel parking on a Florida two-way street with a curb, within what maximum distance of the right-hand curb must your right-hand wheels be?",
+    "options": [
+      "Within 12 inches of the curb",
+      "Within 24 inches of the curb",
+      "Within 36 inches of the curb"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.195 requires parallel-parked vehicles to face the direction of traffic with the right-hand wheels parallel to and within 12 inches of the right-hand curb.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.195.html"
+  },
+  {
+    "id": "L345",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "What does Florida law require before you leave a motor vehicle unattended?",
+    "options": [
+      "Leave the engine running with the air conditioning on if you will return within 10 minutes",
+      "Stop the engine, lock the ignition, remove the key, and set the parking brake",
+      "Leave the transmission in Neutral with hazard lights flashing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.1975 requires stopping the engine, locking the ignition, removing the key, and effectively setting the brake before leaving a vehicle unattended.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1975.html"
+  },
+  {
+    "id": "L346",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Under Florida Statute § 316.1945, which of the following locations is strictly prohibited for stopping, standing, or parking?",
+    "options": [
+      "In a marked municipal parking space with a paid meter",
+      "In a private residential driveway with the owner's permission",
+      "On a sidewalk, inside an intersection, on a bridge or overpass, inside a highway tunnel, or in a bicycle lane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida law prohibits stopping, standing, or parking on sidewalks, in intersections, on bridges/elevated structures, in tunnels, or in dedicated bicycle lanes.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1945.html"
+  },
+  {
+    "id": "L347",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "May you park facing against the flow of traffic on the left side of a standard two-way residential street in Florida?",
+    "options": [
+      "No—on a two-way street you must park on the right side facing the same direction as traffic",
+      "Yes, as long as your headlights are turned off",
+      "Yes, if you are parked for less than 30 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parking facing oncoming traffic on a two-way street is illegal under Florida Statute § 316.195 because it forces you to drive into oncoming traffic when pulling out.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.195.html"
+  },
+  {
+    "id": "L348",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "When a vehicle doubles its speed (for example, from 30 mph to 60 mph), how does its braking distance change?",
+    "options": [
+      "It stays roughly the same with modern disc brakes",
+      "It increases by roughly four times (quadruples)",
+      "It increases by only 50%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because kinetic energy increases with the square of speed, doubling your speed roughly quadruples your braking distance and impact force.",
+    "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L349",
+    "group": "laws",
+    "category": "Speed & Distance Rules",
+    "signId": null,
+    "question": "In Florida, if you are driving significantly below the posted speed limit in the left lane of a multi-lane highway while faster vehicles approach from behind, what does the law require?",
+    "options": [
+      "Stay in the left lane as long as you are driving at least 40 mph",
+      "Tap your brakes repeatedly to slow the vehicle behind you",
+      "Move out of the left lane to the right so faster traffic can pass safely"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.081 prohibits continuing to drive in the farthest left lane when you know or reasonably should know you are being overtaken by a faster vehicle.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.081.html"
+  },
+  {
+    "id": "L350",
+    "group": "laws",
+    "category": "Parking & Hills",
+    "signId": null,
+    "question": "Why is parking in the diagonal striped access aisle next to a disabled parking space illegal in Florida—even if you display a disabled parking placard?",
+    "options": [
+      "The striped access aisle must remain completely clear for wheelchair ramps, lifts, and safe boarding",
+      "It is reserved exclusively for delivery vans",
+      "It is only illegal on weekends"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Florida Statute § 316.1955, no vehicle—even one with a disabled placard—may block or park in the striped access aisle adjacent to a disabled parking space.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1955.html"
   }
 ]

@@ -1048,5 +1048,230 @@
     "correctIndex": 0,
     "explanation": "Florida issues a single rear license plate. Covering or obscuring the plate letters, numbers, or validation decal is illegal, and the plate light must illuminate it from 50 feet.",
     "sourceUrl": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf"
+  },
+  {
+    "id": "L366",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Within how many days must a Florida driver license holder notify FLHSMV after changing their legal name or residential address?",
+    "options": [
+      "Within 90 days",
+      "Within 30 days",
+      "Only when the license expires"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 322.19 requires updating your driver license or ID card within 30 calendar days of any change in legal name or residential address.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0322/Sections/0322.19.html"
+  },
+  {
+    "id": "L367",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "How long must a teen driver hold a Florida Learner's License before applying for a Class E intermediate driver license, and how many supervised driving hours are required?",
+    "options": [
+      "At least 6 months and 25 hours of supervised driving",
+      "At least 3 months and 10 hours of supervised driving",
+      "At least 12 months with no moving-violation convictions and at least 50 hours of supervised driving (including 10 hours at night)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Florida's Graduated Driver Licensing law, a teen must hold a learner's license for at least 12 months (or turn 18) and log 50 hours of supervised driving, including 10 hours at night.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0322/Sections/0322.05.html"
+  },
+  {
+    "id": "L368",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What are the nighttime driving restrictions for a 16-year-old holding a Florida Class E driver license?",
+    "options": [
+      "May not drive between 11:00 p.m. and 6:00 a.m. unless driving to or from work or accompanied by a licensed driver age 21 or older",
+      "May not drive after 8:00 p.m. under any circumstance",
+      "No nighttime restrictions apply once age 16 is reached"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Florida Statute § 322.095 / § 322.16, 16-year-old Class E drivers may not drive from 11:00 p.m. to 6:00 a.m. unless accompanied by a licensed driver 21+ or traveling to/from work.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0322/Sections/0322.16.html"
+  },
+  {
+    "id": "L369",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida's primary seat belt law, who MUST wear a safety belt while a passenger vehicle is in motion?",
+    "options": [
+      "Only the driver and passengers under age 12",
+      "The driver, all front-seat passengers regardless of age, and all passengers under age 18 in any seating position",
+      "Only occupants riding on interstate highways"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.614 is a primary enforcement law requiring the driver, all front-seat passengers, and all passengers under 18 anywhere in the vehicle to wear seat belts.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.614.html"
+  },
+  {
+    "id": "L370",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida child restraint law (FL Stat. § 316.613), what restraint is required for children ages 0 through 3 versus ages 4 through 5?",
+    "options": [
+      "A standard adult lap belt is permitted starting at age 2",
+      "Booster seats are optional for all children age 3 and older",
+      "Children ages 0–3 must ride in a separate crash-tested child carrier or vehicle-integrated child seat; children ages 4–5 must use a separate carrier, integrated seat, or child booster seat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.613 mandates a crash-tested child car seat for ages 0–3 and a car seat or booster seat for ages 4–5.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.613.html"
+  },
+  {
+    "id": "L371",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "Under Florida's Open Container Law (FL Stat. § 316.1936), who is prohibited from possessing an open container of alcohol inside a motor vehicle on a public road?",
+    "options": [
+      "Both the driver and passengers (with narrow exceptions such as chartered buses, limousines, or living quarters of a motor home)",
+      "Only the driver—passengers may legally drink alcohol in any private car",
+      "Only drivers under age 21"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida law prohibits both drivers and passengers from possessing an open alcoholic beverage container in a vehicle on any public road or parking area, except in specifically exempt vehicles.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.1936.html"
+  },
+  {
+    "id": "L372",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "What triggers ENHANCED DUI penalties in Florida—including higher fines, longer jail terms, and mandatory ignition interlock on a first conviction?",
+    "options": [
+      "Driving 5 mph over the speed limit with a BAL of 0.05%",
+      "A Blood/Breath Alcohol Level (BAL) of 0.15% or higher, or having a minor in the vehicle at the time of the DUI offense",
+      "Being convicted of a DUI on a weekday morning"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Florida Statute § 316.193(4), a BAL of 0.15% or higher or transporting a minor during a DUI triggers enhanced fines, jail maximums, and mandatory ignition interlock even on a first offense.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.193.html"
+  },
+  {
+    "id": "L373",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are assessed on a Florida driving record for a conviction of unlawful speeding by MORE than 15 mph over the posted speed limit (or reckless driving)?",
+    "options": [
+      "2 points",
+      "6 points",
+      "4 points"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Florida's point system (FL Stat. § 322.27), speeding 15 mph or less over the limit is 3 points, speeding more than 15 mph over the limit or reckless driving is 4 points, and speeding resulting in a crash or leaving the scene of a property-damage crash is 6 points.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0322/Sections/0322.27.html"
+  },
+  {
+    "id": "L374",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How many points are assessed on a Florida driving record for unlawfully passing a stopped school bus on the side where children enter and exit, OR for leaving the scene of a crash with property damage over $50?",
+    "options": [
+      "6 points",
+      "3 points",
+      "2 points"
+    ],
+    "correctIndex": 0,
+    "explanation": "Passing a stopped school bus on the loading/unloading side and leaving the scene of a crash resulting in property damage of more than $50 each carry 6 points on a Florida license.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0322/Sections/0322.27.html"
+  },
+  {
+    "id": "L375",
+    "group": "laws",
+    "category": "DUI, Insurance & Points",
+    "signId": null,
+    "question": "How often may an eligible non-commercial Florida driver elect a Basic Driver Improvement (BDI) traffic school course to avoid points on a qualifying moving violation?",
+    "options": [
+      "Unlimited times per year",
+      "Once within a 12-month period, and no more than five times in a lifetime (under FL Stat. § 318.14)",
+      "Only once in a lifetime"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 318.14 limits BDI traffic school elections to avoid points to once every 12 months and a maximum of 5 times in a lifetime (and CDL holders are ineligible).",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0318/Sections/0318.14.html"
+  },
+  {
+    "id": "L376",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida law, what is the rule regarding wearing headphones or earbuds while driving a motor vehicle?",
+    "options": [
+      "Wearing noise-canceling headphones over both ears is legal as long as the volume is low",
+      "No listening devices of any kind—including hearing aids—are allowed",
+      "Wearing a headset, headphones, or listening device over BOTH ears is prohibited; only a single-ear device for cell phone communication (or a hearing aid) is permitted"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.304 prohibits wearing a headset, headphone, or other listening device while driving, except a single-ear cell phone earpiece (leaving the other ear uncovered) or a hearing aid.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.304.html"
+  },
+  {
+    "id": "L377",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida vehicle equipment laws, what rear-view mirror requirement applies to passenger cars?",
+    "options": [
+      "A mirror located so the driver has a clear view of the highway for at least 200 feet to the rear",
+      "Only a right-side mirror is required if the vehicle has a backup camera",
+      "Rearview mirrors are optional on vehicles manufactured before 2015"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida Statute § 316.294 requires every motor vehicle to be equipped with a mirror reflecting a view of the highway for at least 200 feet to the rear.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.294.html"
+  },
+  {
+    "id": "L378",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida equipment standards, from what minimum distance must your vehicle's horn be audible under normal conditions?",
+    "options": [
+      "At least 50 feet",
+      "At least 200 feet",
+      "At least 1,000 feet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Florida Statute § 316.271 requires every motor vehicle to have a horn in good working order capable of emitting sound audible under normal conditions from a distance of at least 200 feet.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.271.html"
+  },
+  {
+    "id": "L379",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "What does Florida law prohibit regarding a vehicle's muffler and exhaust system?",
+    "options": [
+      "Installing a catalytic converter on a passenger sedan",
+      "Replacing a rusted muffler with a factory-standard muffler",
+      "Using a muffler cutout, bypass, or modifying the exhaust system to create excessive or unusual noise or smoke"
+    ],
+    "correctIndex": 2,
+    "explanation": "Florida Statute § 316.272 requires a working muffler in constant operation and prohibits cutouts, bypasses, or modifications that amplify exhaust noise above factory levels.",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.272.html"
+  },
+  {
+    "id": "L380",
+    "group": "laws",
+    "category": "Licensing & Equipment",
+    "signId": null,
+    "question": "Under Florida law, which vehicle equipment items are strictly prohibited on a civilian passenger vehicle?",
+    "options": [
+      "Red or blue flashing lights visible from the front (reserved for emergency/law enforcement vehicles) and a television/video screen visible from the driver's seat while driving",
+      "Daytime running lights and GPS navigation displays",
+      "Windshield wipers and white backup lights"
+    ],
+    "correctIndex": 0,
+    "explanation": "Florida law prohibits civilian vehicles from displaying red or blue lights visible from the front (§ 316.2397) and prohibits video/TV screens visible to the driver while operating the vehicle (§ 316.303).",
+    "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.303.html"
   }
 ]
