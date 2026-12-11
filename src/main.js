@@ -13,6 +13,7 @@ import {
 
 const ACTIVE_SESSION_KEY = 'fl_class_e_active_session_v1';
 const OPTION_LETTERS = ['A', 'B', 'C'];
+const REPORT_EMAIL_TO = 'vinaypawan@gmail.com';
 
 const app = document.getElementById('app');
 
@@ -20,18 +21,25 @@ let state = {
   view: 'lobby', // 'lobby' | 'exam' | 'results'
   questions: [],
   answers: [],
+  locked: [],
   flagged: [],
   guessed: [],
   currentIndex: 0,
+  lastResult: null, // { index, questionNumber, isCorrect } | null
+  earlyPassPromptShown: false,
+  earlyPassModalOpen: false,
   startedAt: 0,
   endTime: 0,
   mapOpen: false,
   confirmSubmitOpen: false,
   results: null,
   reviewFilter: 'all', // 'all' | 'missed' | 'flagged' | 'guessed'
+  copyFeedback: false,
 };
 
 let timerInterval = null;
+let confettiRafId = null;
+let copyFeedbackTimeout = null;
 
 function escapeHtml(str) {
   return String(str)
@@ -40,6 +48,12 @@ function escapeHtml(str) {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
+}
+
+function truncateText(str, maxLen) {
+  const clean = String(str || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  return `${clean.slice(0, maxLen - 1).trimEnd()}…`;
 }
 
 function formatCountdown(ms) {
@@ -56,6 +70,20 @@ function formatDuration(ms) {
   return `${mins}m ${String(secs).padStart(2, '0')}s`;
 }
 
+function formatDateTime(ts) {
+  try {
+    return new Date(ts).toLocaleString(undefined, {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+    });
+  } catch {
+    return new Date(ts).toISOString();
+  }
+}
+
 function saveActiveSession() {
   if (state.view !== 'exam') return;
   try {
@@ -64,9 +92,12 @@ function saveActiveSession() {
       JSON.stringify({
         questions: state.questions,
         answers: state.answers,
+        locked: state.locked,
         flagged: state.flagged,
         guessed: state.guessed,
         currentIndex: state.currentIndex,
+        lastResult: state.lastResult,
+        earlyPassPromptShown: state.earlyPassPromptShown,
         startedAt: state.startedAt,
         endTime: state.endTime,
       })
@@ -109,6 +140,96 @@ function stopTimer() {
   }
 }
 
+function stopConfetti() {
+  if (confettiRafId !== null) {
+    cancelAnimationFrame(confettiRafId);
+    confettiRafId = null;
+  }
+  const existing = document.getElementById('confetti-canvas');
+  if (existing) existing.remove();
+}
+
+function launchConfetti() {
+  stopConfetti();
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+
+  const canvas = document.createElement('canvas');
+  canvas.id = 'confetti-canvas';
+  canvas.className = 'fixed inset-0 z-50 pointer-events-none';
+  canvas.style.width = '100vw';
+  canvas.style.height = '100dvh';
+  document.body.appendChild(canvas);
+
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+  canvas.width = Math.floor(width * dpr);
+  canvas.height = Math.floor(height * dpr);
+
+  const ctx = canvas.getContext('2d');
+  if (!ctx) {
+    canvas.remove();
+    return;
+  }
+  ctx.scale(dpr, dpr);
+
+  const colors = ['#10b981', '#0ea5e9', '#f59e0b', '#6366f1', '#ec4899', '#14b8a6'];
+  const particles = Array.from({ length: 75 }, () => ({
+    x: width * (0.1 + Math.random() * 0.8),
+    y: -10 - Math.random() * 120,
+    vx: (Math.random() - 0.5) * 4.5,
+    vy: 2.2 + Math.random() * 4.2,
+    size: 6 + Math.random() * 6,
+    rotation: Math.random() * Math.PI * 2,
+    vRot: (Math.random() - 0.5) * 0.22,
+    color: colors[Math.floor(Math.random() * colors.length)],
+    shape: Math.random() > 0.35 ? 'rect' : 'circle',
+  }));
+
+  const startTime = performance.now();
+  const durationMs = 3400;
+
+  function tick(now) {
+    const elapsed = now - startTime;
+    const progress = elapsed / durationMs;
+
+    if (progress >= 1 || !document.getElementById('confetti-canvas')) {
+      stopConfetti();
+      return;
+    }
+
+    ctx.clearRect(0, 0, width, height);
+    const alpha = progress > 0.7 ? Math.max(0, 1 - (progress - 0.7) / 0.3) : 1;
+    ctx.globalAlpha = alpha;
+
+    for (const p of particles) {
+      p.x += p.vx + Math.sin(elapsed * 0.004 + p.rotation) * 0.6;
+      p.y += p.vy;
+      p.vy += 0.07;
+      p.rotation += p.vRot;
+
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation);
+      ctx.fillStyle = p.color;
+      if (p.shape === 'rect') {
+        ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
+      } else {
+        ctx.beginPath();
+        ctx.arc(0, 0, p.size * 0.38, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    confettiRafId = requestAnimationFrame(tick);
+  }
+
+  confettiRafId = requestAnimationFrame(tick);
+}
+
 function startTimer() {
   stopTimer();
   timerInterval = setInterval(() => {
@@ -123,27 +244,105 @@ function startTimer() {
     }
     if (remaining <= 0) {
       stopTimer();
-      finishExam();
+      finishExam({ earlyFinish: false });
     }
   }, 500);
 }
 
+function getAnsweredCount() {
+  return state.answers.filter((a) => a !== null).length;
+}
+
+function getLockedCount() {
+  return state.locked.filter(Boolean).length;
+}
+
+function getLockedCorrectCount() {
+  let count = 0;
+  for (let i = 0; i < state.questions.length; i++) {
+    if (state.locked[i] && state.answers[i] === state.questions[i].correctIndex) {
+      count++;
+    }
+  }
+  return count;
+}
+
+function getUnlockedRemainingCount() {
+  return EXAM_TOTAL_QUESTIONS - getLockedCount();
+}
+
+function findNextUnlockedIndex(fromIndex) {
+  for (let i = fromIndex + 1; i < EXAM_TOTAL_QUESTIONS; i++) {
+    if (!state.locked[i]) return i;
+  }
+  for (let i = 0; i < fromIndex; i++) {
+    if (!state.locked[i]) return i;
+  }
+  return -1;
+}
+
+function findPrevUnlockedIndex(fromIndex) {
+  for (let i = fromIndex - 1; i >= 0; i--) {
+    if (!state.locked[i]) return i;
+  }
+  return -1;
+}
+
+/**
+ * Locks the current question if an answer has been selected.
+ * Updates `lastResult` and checks whether the 40-correct early pass threshold was just reached.
+ */
+function lockCurrentIfAnswered() {
+  const idx = state.currentIndex;
+  if (state.locked[idx] || state.answers[idx] === null) {
+    return false;
+  }
+
+  state.locked[idx] = true;
+  const q = state.questions[idx];
+  const isCorrect = state.answers[idx] === q.correctIndex;
+  state.lastResult = {
+    index: idx,
+    questionNumber: idx + 1,
+    isCorrect,
+  };
+
+  const lockedCorrect = getLockedCorrectCount();
+  const remainingUnlocked = getUnlockedRemainingCount();
+  if (
+    !state.earlyPassPromptShown &&
+    lockedCorrect >= EXAM_PASS_THRESHOLD &&
+    remainingUnlocked > 0
+  ) {
+    state.earlyPassPromptShown = true;
+    state.earlyPassModalOpen = true;
+  }
+
+  return true;
+}
+
 function startNewExam() {
+  stopConfetti();
   const questions = buildExam();
   const now = Date.now();
   state = {
     view: 'exam',
     questions,
     answers: new Array(EXAM_TOTAL_QUESTIONS).fill(null),
+    locked: new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     flagged: new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     guessed: new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     currentIndex: 0,
+    lastResult: null,
+    earlyPassPromptShown: false,
+    earlyPassModalOpen: false,
     startedAt: now,
     endTime: now + EXAM_DURATION_MS,
     mapOpen: false,
     confirmSubmitOpen: false,
     results: null,
     reviewFilter: 'all',
+    copyFeedback: false,
   };
   saveActiveSession();
   startTimer();
@@ -152,57 +351,153 @@ function startNewExam() {
 }
 
 function resumeSavedExam() {
+  stopConfetti();
   const saved = loadActiveSession();
   if (!saved) {
     startNewExam();
     return;
   }
+
+  const locked =
+    Array.isArray(saved.locked) && saved.locked.length === EXAM_TOTAL_QUESTIONS
+      ? saved.locked
+      : new Array(EXAM_TOTAL_QUESTIONS).fill(false);
+
+  let currentIndex = Math.min(EXAM_TOTAL_QUESTIONS - 1, Math.max(0, saved.currentIndex || 0));
+  if (locked[currentIndex]) {
+    const firstUnlocked = locked.findIndex((isLocked) => !isLocked);
+    if (firstUnlocked !== -1) {
+      currentIndex = firstUnlocked;
+    }
+  }
+
   state = {
     view: 'exam',
     questions: saved.questions,
     answers: saved.answers,
-    flagged: saved.flagged,
-    guessed: Array.isArray(saved.guessed) && saved.guessed.length === EXAM_TOTAL_QUESTIONS
-      ? saved.guessed
+    locked,
+    flagged: Array.isArray(saved.flagged) && saved.flagged.length === EXAM_TOTAL_QUESTIONS
+      ? saved.flagged
       : new Array(EXAM_TOTAL_QUESTIONS).fill(false),
-    currentIndex: Math.min(EXAM_TOTAL_QUESTIONS - 1, Math.max(0, saved.currentIndex || 0)),
+    guessed:
+      Array.isArray(saved.guessed) && saved.guessed.length === EXAM_TOTAL_QUESTIONS
+        ? saved.guessed
+        : new Array(EXAM_TOTAL_QUESTIONS).fill(false),
+    currentIndex,
+    lastResult: saved.lastResult || null,
+    earlyPassPromptShown: Boolean(saved.earlyPassPromptShown),
+    earlyPassModalOpen: false,
     startedAt: saved.startedAt,
     endTime: saved.endTime,
     mapOpen: false,
     confirmSubmitOpen: false,
     results: null,
     reviewFilter: 'all',
+    copyFeedback: false,
   };
+
   if (state.endTime <= Date.now()) {
-    finishExam();
+    finishExam({ earlyFinish: false });
     return;
   }
+
   startTimer();
   render();
 }
 
-function finishExam() {
+function finishExam({ earlyFinish = false } = {}) {
   stopTimer();
+  stopConfetti();
   const elapsedMs = Math.min(EXAM_DURATION_MS, Math.max(0, Date.now() - state.startedAt));
-  const results = scoreAndRecordExam(state.questions, state.answers, elapsedMs, state.guessed);
+  const results = scoreAndRecordExam(state.questions, state.answers, elapsedMs, state.guessed, {
+    earlyFinish,
+  });
   clearActiveSession();
   state.view = 'results';
   state.results = results;
   state.mapOpen = false;
   state.confirmSubmitOpen = false;
+  state.earlyPassModalOpen = false;
   state.reviewFilter = 'all';
+  state.copyFeedback = false;
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
-function getAnsweredCount() {
-  return state.answers.filter((a) => a !== null).length;
+function advanceNext() {
+  const wasEarlyModalOpen = state.earlyPassModalOpen;
+  lockCurrentIfAnswered();
+  const nextIdx = findNextUnlockedIndex(state.currentIndex);
+
+  if (nextIdx === -1) {
+    finishExam({ earlyFinish: false });
+    return;
+  }
+
+  state.currentIndex = nextIdx;
+  saveActiveSession();
+  renderExam();
+  if (!wasEarlyModalOpen && state.earlyPassModalOpen) {
+    launchConfetti();
+  }
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function navigatePrev() {
+  const prevIdx = findPrevUnlockedIndex(state.currentIndex);
+  if (prevIdx === -1) return;
+
+  const wasEarlyModalOpen = state.earlyPassModalOpen;
+  lockCurrentIfAnswered();
+  const targetIdx = state.locked[prevIdx] ? findPrevUnlockedIndex(state.currentIndex) : prevIdx;
+  if (targetIdx === -1) {
+    finishExam({ earlyFinish: false });
+    return;
+  }
+
+  state.currentIndex = targetIdx;
+  saveActiveSession();
+  renderExam();
+  if (!wasEarlyModalOpen && state.earlyPassModalOpen) {
+    launchConfetti();
+  }
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function jumpToUnlockedQuestion(targetIdx) {
+  if (targetIdx === state.currentIndex || state.locked[targetIdx]) {
+    state.mapOpen = false;
+    renderExam();
+    return;
+  }
+
+  const wasEarlyModalOpen = state.earlyPassModalOpen;
+  lockCurrentIfAnswered();
+  state.currentIndex = targetIdx;
+  state.mapOpen = false;
+  saveActiveSession();
+  renderExam();
+  if (!wasEarlyModalOpen && state.earlyPassModalOpen) {
+    launchConfetti();
+  }
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 function renderLobby() {
   const pool = getPoolCounts();
   const summary = getProgressSummary();
   const savedSession = loadActiveSession();
+
+  let lastAttemptText = '';
+  if (summary.lastAttempt) {
+    const la = summary.lastAttempt;
+    if (la.earlyFinish) {
+      const att = la.attemptedCount ?? la.totalQuestions;
+      lastAttemptText = `${la.totalCorrect}/${att} answered (${la.percentage}%) — PASS (Early Pass)`;
+    } else {
+      lastAttemptText = `${la.totalCorrect}/${la.totalQuestions} (${la.percentage}%) — ${la.passed ? 'PASS' : 'FAIL'}`;
+    }
+  }
 
   app.innerHTML = `
     <header class="bg-[#0f2942] text-white border-b border-slate-800">
@@ -232,7 +527,7 @@ function renderLobby() {
           <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
             <dt class="text-xs text-slate-500 font-medium">Passing Score</dt>
             <dd class="font-bold text-slate-900 mt-0.5">${EXAM_PASS_THRESHOLD} / ${EXAM_TOTAL_QUESTIONS} (80%)</dd>
-            <p class="text-xs text-slate-500 mt-0.5">Results after submission only</p>
+            <p class="text-xs text-slate-500 mt-0.5">Early pass at 40 correct</p>
           </div>
           <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
             <dt class="text-xs text-slate-500 font-medium">Verified Pool</dt>
@@ -242,8 +537,8 @@ function renderLobby() {
         </dl>
 
         <div class="mt-4 pt-4 border-t border-slate-200 text-xs text-slate-600 space-y-1.5">
-          <p><strong>Exam conditions:</strong> No hints, no instant right/wrong feedback, and no running score during the test. Full explanations and official FLHSMV links unlock after you submit.</p>
-          <p><strong>Adaptive selection:</strong> Prioritizes unseen questions first, then resurfaces previously missed items until answered correctly in two separate exams.</p>
+          <p><strong>FLHSMV kiosk conditions:</strong> Submitted answers lock on advance, showing only whether the last attempted question was correct or incorrect. Zero hints, answer reveals, or explanations appear until the exam finishes.</p>
+          <p><strong>Adaptive selection:</strong> Prioritizes unseen questions first, then resurfaces previously missed items and lucky guesses until answered confidently.</p>
         </div>
       </section>
 
@@ -256,8 +551,8 @@ function renderLobby() {
             <span>Completed Exams: <strong class="text-slate-900">${summary.attemptCount}</strong> (${summary.passedCount} passed)</span>
           </div>
           ${
-            summary.lastAttempt
-              ? `<p class="text-xs text-slate-500 mt-2">Last attempt: <strong class="text-slate-800">${summary.lastAttempt.totalCorrect}/${summary.lastAttempt.totalQuestions} (${summary.lastAttempt.percentage}%) — ${summary.lastAttempt.passed ? 'PASS' : 'FAIL'}</strong></p>`
+            lastAttemptText
+              ? `<p class="text-xs text-slate-500 mt-2">Last attempt: <strong class="text-slate-800">${escapeHtml(lastAttemptText)}</strong></p>`
               : ''
           }
         </section>
@@ -309,6 +604,11 @@ function renderExam() {
   const isGuessed = state.guessed[state.currentIndex];
   const answeredCount = getAnsweredCount();
   const remainingMs = state.endTime - Date.now();
+  const prevUnlockedIdx = findPrevUnlockedIndex(state.currentIndex);
+  const nextUnlockedIdx = findNextUnlockedIndex(state.currentIndex);
+  const isFinalUnlocked = nextUnlockedIdx === -1;
+  const nextDisabled = isFinalUnlocked && selected === null;
+  const nextLabel = isFinalUnlocked ? 'Finish Exam' : selected !== null ? 'Next' : 'Skip';
 
   app.innerHTML = `
     <header class="sticky top-0 z-20 bg-[#0f2942] text-white border-b border-slate-800">
@@ -355,6 +655,26 @@ function renderExam() {
       </div>
 
       <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
+        ${
+          state.lastResult
+            ? `
+          <div class="mb-4">
+            <span
+              role="status"
+              aria-live="polite"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold border tabular-nums ${
+                state.lastResult.isCorrect
+                  ? 'bg-emerald-50/80 border-emerald-200 text-emerald-800'
+                  : 'bg-rose-50/80 border-rose-200 text-rose-800'
+              }"
+            >
+              Last Q (#${state.lastResult.questionNumber}): ${state.lastResult.isCorrect ? '✓ Correct' : '✗ Incorrect'}
+            </span>
+          </div>
+        `
+            : ''
+        }
+
         ${
           q.signId
             ? `
@@ -405,6 +725,7 @@ function renderExam() {
             })
             .join('')}
         </div>
+
         <div class="mt-4 pt-3 border-t border-slate-100 flex items-center">
           <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 cursor-pointer select-none">
             <input
@@ -424,7 +745,7 @@ function renderExam() {
         <button
           id="btn-prev"
           type="button"
-          ${state.currentIndex === 0 ? 'disabled' : ''}
+          ${prevUnlockedIdx === -1 ? 'disabled' : ''}
           class="px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 font-semibold text-sm hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
         >
           Previous
@@ -441,16 +762,17 @@ function renderExam() {
         <button
           id="btn-next"
           type="button"
-          ${state.currentIndex === EXAM_TOTAL_QUESTIONS - 1 ? 'disabled' : ''}
+          ${nextDisabled ? 'disabled' : ''}
           class="px-5 py-3 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] text-white font-semibold text-sm disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
         >
-          Next
+          ${nextLabel}
         </button>
       </div>
     </footer>
 
     ${state.mapOpen ? renderQuestionMapModal() : ''}
     ${state.confirmSubmitOpen ? renderConfirmSubmitModal(answeredCount) : ''}
+    ${state.earlyPassModalOpen ? renderEarlyPassModal() : ''}
   `;
 
   document.querySelectorAll('.option-btn').forEach((btn) => {
@@ -473,23 +795,8 @@ function renderExam() {
     saveActiveSession();
   });
 
-  document.getElementById('btn-prev')?.addEventListener('click', () => {
-    if (state.currentIndex > 0) {
-      state.currentIndex--;
-      saveActiveSession();
-      renderExam();
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    }
-  });
-
-  document.getElementById('btn-next')?.addEventListener('click', () => {
-    if (state.currentIndex < EXAM_TOTAL_QUESTIONS - 1) {
-      state.currentIndex++;
-      saveActiveSession();
-      renderExam();
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    }
-  });
+  document.getElementById('btn-prev')?.addEventListener('click', navigatePrev);
+  document.getElementById('btn-next')?.addEventListener('click', advanceNext);
 
   document.getElementById('btn-toggle-map')?.addEventListener('click', () => {
     state.mapOpen = !state.mapOpen;
@@ -516,11 +823,8 @@ function renderExam() {
     });
     document.querySelectorAll('.map-cell').forEach((cell) => {
       cell.addEventListener('click', () => {
-        state.currentIndex = Number(cell.getAttribute('data-q-index'));
-        state.mapOpen = false;
-        saveActiveSession();
-        renderExam();
-        window.scrollTo({ top: 0, behavior: 'instant' });
+        const targetIdx = Number(cell.getAttribute('data-q-index'));
+        jumpToUnlockedQuestion(targetIdx);
       });
     });
   }
@@ -531,14 +835,27 @@ function renderExam() {
       renderExam();
     });
     document.getElementById('btn-confirm-submit')?.addEventListener('click', () => {
-      finishExam();
+      lockCurrentIfAnswered();
+      finishExam({ earlyFinish: false });
+    });
+  }
+
+  if (state.earlyPassModalOpen) {
+    document.getElementById('btn-early-keep-going')?.addEventListener('click', () => {
+      stopConfetti();
+      state.earlyPassModalOpen = false;
+      renderExam();
+    });
+    document.getElementById('btn-early-finish')?.addEventListener('click', () => {
+      finishExam({ earlyFinish: true });
     });
   }
 }
 
 function renderQuestionMapModal() {
   const flaggedCount = state.flagged.filter(Boolean).length;
-  const answeredCount = getAnsweredCount();
+  const lockedCount = getLockedCount();
+  const remainingCount = EXAM_TOTAL_QUESTIONS - lockedCount;
 
   return `
     <div id="map-backdrop" class="fixed inset-0 z-30 bg-slate-900/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
@@ -546,7 +863,7 @@ function renderQuestionMapModal() {
         <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
           <div>
             <h3 class="text-base font-bold text-slate-900">Question Map (1–50)</h3>
-            <p class="text-xs text-slate-500 mt-0.5">Answered: ${answeredCount} · Unanswered: ${EXAM_TOTAL_QUESTIONS - answeredCount} · Flagged: ${flaggedCount}</p>
+            <p class="text-xs text-slate-500 mt-0.5">Submitted: ${lockedCount} · Remaining: ${remainingCount} · Flagged: ${flaggedCount}</p>
           </div>
           <button id="btn-close-map" type="button" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 cursor-pointer">
             Close
@@ -558,18 +875,20 @@ function renderQuestionMapModal() {
             ${state.questions
               .map((_, i) => {
                 const isCurrent = i === state.currentIndex;
-                const isAnswered = state.answers[i] !== null;
+                const isLocked = state.locked[i];
                 const isFlagged = state.flagged[i];
 
-                let cls = 'bg-slate-100 text-slate-700 border-slate-200';
-                if (isAnswered) cls = 'bg-slate-700 text-white border-slate-700';
-                if (isCurrent) cls = 'bg-[#0f2942] text-white border-[#0f2942] ring-2 ring-sky-400';
+                let cls = 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 cursor-pointer';
+                if (isLocked) cls = 'bg-slate-600 text-white/90 border-slate-600 opacity-75 cursor-not-allowed';
+                if (isCurrent) cls = 'bg-[#0f2942] text-white border-[#0f2942] ring-2 ring-sky-400 cursor-pointer';
 
                 return `
                   <button
                     type="button"
                     data-q-index="${i}"
-                    class="map-cell relative h-10 rounded-lg border text-xs font-bold tabular-nums cursor-pointer transition-colors ${cls}"
+                    ${isLocked ? 'disabled' : ''}
+                    aria-label="Question ${i + 1}${isLocked ? ' (submitted and locked)' : ''}"
+                    class="map-cell relative h-10 rounded-lg border text-xs font-bold tabular-nums transition-colors ${cls}"
                   >
                     ${i + 1}
                     ${
@@ -584,7 +903,7 @@ function renderQuestionMapModal() {
           </div>
 
           <div class="mt-4 pt-3 border-t border-slate-200 flex flex-wrap gap-4 text-xs text-slate-600">
-            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-700 inline-block"></span> Answered</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-600 opacity-75 inline-block"></span> Submitted (Locked)</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-100 border border-slate-300 inline-block"></span> Unanswered</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-amber-400 inline-block"></span> Flagged</span>
           </div>
@@ -629,13 +948,46 @@ function renderConfirmSubmitModal(answeredCount) {
   `;
 }
 
-function renderResults() {
-  const r = state.results;
-  const missedCount = r.totalQuestions - r.totalCorrect;
-  const flaggedCount = state.flagged.filter(Boolean).length;
-  const guessedCount = state.guessed.filter(Boolean).length;
+function renderEarlyPassModal() {
+  const remaining = getUnlockedRemainingCount();
+  return `
+    <div class="fixed inset-0 z-40 bg-slate-900/55 flex items-center justify-center p-4">
+      <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl border-2 border-emerald-400 p-6 text-center">
+        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-emerald-100 text-2xl mb-3" aria-hidden="true">
+          🎉
+        </div>
+        <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+          Congratulations! You Passed!
+        </h3>
+        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 mt-1">
+          40 Correct Reached
+        </p>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+          You have already met Florida's official 40-correct passing threshold. Want to keep going for the remaining <strong>${remaining} question${remaining === 1 ? '' : 's'}</strong> for extra practice?
+        </p>
+        <div class="mt-5 flex flex-col gap-2.5">
+          <button
+            id="btn-early-keep-going"
+            type="button"
+            class="w-full py-3 px-4 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] text-white text-sm font-semibold cursor-pointer transition-colors"
+          >
+            Keep Going (${remaining} left)
+          </button>
+          <button
+            id="btn-early-finish"
+            type="button"
+            class="w-full py-3 px-4 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-sm font-semibold cursor-pointer transition-colors"
+          >
+            Finish & View Results
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
 
-  const reviewItems = state.questions
+function getAttemptedItems(r) {
+  return state.questions
     .map((q, index) => ({
       q,
       index,
@@ -644,12 +996,150 @@ function renderResults() {
       isFlagged: state.flagged[index],
       isGuessed: state.guessed[index],
     }))
-    .filter((item) => {
-      if (state.reviewFilter === 'missed') return !item.isCorrect;
-      if (state.reviewFilter === 'flagged') return item.isFlagged;
-      if (state.reviewFilter === 'guessed') return item.isGuessed;
-      return true;
+    .filter((item) => (!r.earlyFinish ? true : item.userAnswer !== null));
+}
+
+function buildExamReportText({ maxMissed = Infinity, maxLucky = Infinity } = {}) {
+  const r = state.results;
+  const attemptedItems = getAttemptedItems(r);
+  const missedItems = attemptedItems.filter((item) => !item.isCorrect);
+  const luckyGuessItems = attemptedItems.filter((item) => item.isCorrect && item.isGuessed);
+
+  const resultLabel = r.passed
+    ? r.earlyFinish
+      ? 'PASS (Early Pass — 40-correct threshold met)'
+      : 'PASS'
+    : 'FAIL';
+
+  const scoreLine = r.earlyFinish
+    ? `${r.totalCorrect} / ${r.attemptedCount} answered (${r.percentage}%)`
+    : `${r.totalCorrect} / ${r.totalQuestions} (${r.percentage}%)`;
+
+  const lines = [
+    'FL Class E Knowledge Exam Report',
+    `Date: ${formatDateTime(r.completedAt)}`,
+    `Result: ${resultLabel}`,
+    `Score: ${scoreLine}`,
+    `Time Used: ${formatDuration(r.elapsedMs)}`,
+    '',
+    'Breakdown:',
+    `- Road Signs: ${r.signsCorrect}/${r.signsTotal}`,
+    `- Traffic Laws: ${r.lawsCorrect}/${r.lawsTotal}`,
+    `- Missed: ${missedItems.length} | Lucky Guesses: ${luckyGuessItems.length}`,
+  ];
+
+  if (missedItems.length > 0) {
+    lines.push('', `Missed Questions (${missedItems.length}):`);
+    const shown = missedItems.slice(0, maxMissed);
+    shown.forEach((item, idx) => {
+      const userChoice =
+        item.userAnswer === null
+          ? 'Unanswered'
+          : `${OPTION_LETTERS[item.userAnswer]}) ${truncateText(item.q.options[item.userAnswer], 75)}`;
+      const correctChoice = `${OPTION_LETTERS[item.q.correctIndex]}) ${truncateText(item.q.options[item.q.correctIndex], 75)}`;
+      lines.push(`${idx + 1}. [${item.q.id}] ${truncateText(item.q.question, 100)}`);
+      lines.push(`   Selected: ${userChoice}`);
+      lines.push(`   Correct: ${correctChoice}`);
+      if (item.q.sourceUrl) {
+        lines.push(`   Ref: ${item.q.sourceUrl}`);
+      }
     });
+    if (missedItems.length > shown.length) {
+      lines.push(
+        `...and ${missedItems.length - shown.length} more missed (use Share/Copy Report for full list).`
+      );
+    }
+  } else {
+    lines.push('', 'Missed Questions: None');
+  }
+
+  if (luckyGuessItems.length > 0) {
+    lines.push('', `Lucky Guesses (${luckyGuessItems.length}):`);
+    const shownLucky = luckyGuessItems.slice(0, maxLucky);
+    shownLucky.forEach((item, idx) => {
+      const correctChoice = `${OPTION_LETTERS[item.q.correctIndex]}) ${truncateText(item.q.options[item.q.correctIndex], 75)}`;
+      lines.push(`${idx + 1}. [${item.q.id}] ${truncateText(item.q.question, 95)}`);
+      lines.push(`   Answer: ${correctChoice} (Correct, marked Guessed)`);
+    });
+    if (luckyGuessItems.length > shownLucky.length) {
+      lines.push(
+        `...and ${luckyGuessItems.length - shownLucky.length} more lucky guesses (use Share/Copy Report for full list).`
+      );
+    }
+  }
+
+  return lines.join('\n');
+}
+
+function buildMailtoHref() {
+  const r = state.results;
+  const denom = r.earlyFinish ? r.attemptedCount : r.totalQuestions;
+  const statusWord = r.passed ? (r.earlyFinish ? 'PASS (Early)' : 'PASS') : 'FAIL';
+  const subject = `FL Class E Exam Report — ${statusWord} (${r.totalCorrect}/${denom}, ${r.percentage}%)`;
+
+  const limits = [
+    { maxMissed: Infinity, maxLucky: Infinity },
+    { maxMissed: 6, maxLucky: 4 },
+    { maxMissed: 3, maxLucky: 2 },
+    { maxMissed: 1, maxLucky: 0 },
+    { maxMissed: 0, maxLucky: 0 },
+  ];
+
+  let body = '';
+  for (const lim of limits) {
+    body = buildExamReportText(lim);
+    if (encodeURIComponent(body).length <= 1550) {
+      break;
+    }
+  }
+
+  return `mailto:${REPORT_EMAIL_TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+async function copyTextToClipboard(text) {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.opacity = '0';
+  document.body.appendChild(textarea);
+  textarea.select();
+  document.execCommand('copy');
+  textarea.remove();
+}
+
+function triggerCopyFeedback() {
+  state.copyFeedback = true;
+  const btn = document.getElementById('btn-copy-report');
+  if (btn) btn.textContent = '✓ Report Copied';
+  if (copyFeedbackTimeout) clearTimeout(copyFeedbackTimeout);
+  copyFeedbackTimeout = setTimeout(() => {
+    state.copyFeedback = false;
+    const b = document.getElementById('btn-copy-report');
+    if (b) b.textContent = 'Copy Report';
+  }, 2200);
+}
+
+function renderResults() {
+  const r = state.results;
+  const summary = getProgressSummary();
+  const attemptedItems = getAttemptedItems(r);
+  const missedCount = attemptedItems.filter((item) => !item.isCorrect).length;
+  const flaggedCount = attemptedItems.filter((item) => item.isFlagged).length;
+  const guessedCount = attemptedItems.filter((item) => item.isGuessed).length;
+  const canWebShare = typeof navigator.share === 'function';
+  const mailtoHref = buildMailtoHref();
+
+  const reviewItems = attemptedItems.filter((item) => {
+    if (state.reviewFilter === 'missed') return !item.isCorrect;
+    if (state.reviewFilter === 'flagged') return item.isFlagged;
+    if (state.reviewFilter === 'guessed') return item.isGuessed;
+    return true;
+  });
 
   app.innerHTML = `
     <header class="bg-[#0f2942] text-white border-b border-slate-800">
@@ -679,16 +1169,24 @@ function renderResults() {
             <span class="inline-block px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-wider ${
               r.passed ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'
             }">
-              ${r.passed ? 'PASSED' : 'DID NOT PASS'}
+              ${r.passed ? (r.earlyFinish ? 'PASSED · EARLY PASS' : 'PASSED') : 'DID NOT PASS'}
             </span>
             <h2 class="text-2xl font-extrabold mt-2 tabular-nums">
-              ${r.totalCorrect} / ${r.totalQuestions} (${r.percentage}%)
+              ${
+                r.earlyFinish
+                  ? `${r.totalCorrect} / ${r.attemptedCount} answered (${r.percentage}%)`
+                  : `${r.totalCorrect} / ${r.totalQuestions} (${r.percentage}%)`
+              }
             </h2>
             <p class="text-xs mt-1 opacity-85">
-              Passing threshold: ${EXAM_PASS_THRESHOLD}/${EXAM_TOTAL_QUESTIONS} (80%) · Time used: ${formatDuration(r.elapsedMs)}
+              ${
+                r.earlyFinish
+                  ? `Official 40-correct pass threshold met · Time used: ${formatDuration(r.elapsedMs)}`
+                  : `Passing threshold: ${EXAM_PASS_THRESHOLD}/${EXAM_TOTAL_QUESTIONS} (80%) · Time used: ${formatDuration(r.elapsedMs)}`
+              }
             </p>
             <p class="text-xs mt-1 font-medium opacity-90">
-              Lucky Guesses Queued for Brush-Up: <strong class="tabular-nums">${r.luckyGuessesCount}</strong>
+              Lucky Guesses Queued for Brush-Up: <strong class="tabular-nums">${r.luckyGuessesCount}</strong> · Pool Covered: <strong class="tabular-nums">${summary.seenCount}/${summary.totalPool}</strong>
             </p>
           </div>
 
@@ -703,6 +1201,36 @@ function renderResults() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-4 flex flex-wrap items-center gap-2.5">
+        ${
+          canWebShare
+            ? `
+          <button
+            id="btn-share-report"
+            type="button"
+            class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] text-white text-xs font-semibold cursor-pointer transition-colors"
+          >
+            Share Report
+          </button>
+        `
+            : ''
+        }
+        <a
+          id="btn-email-vinay"
+          href="${escapeHtml(mailtoHref)}"
+          class="flex-1 sm:flex-none text-center px-4 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-semibold cursor-pointer transition-colors"
+        >
+          Email to Vinay
+        </a>
+        <button
+          id="btn-copy-report"
+          type="button"
+          class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-semibold cursor-pointer transition-colors"
+        >
+          ${state.copyFeedback ? '✓ Report Copied' : 'Copy Report'}
+        </button>
       </section>
 
       <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
@@ -731,7 +1259,7 @@ function renderResults() {
             data-filter="all"
             class="filter-btn px-3 py-1.5 rounded-lg cursor-pointer ${state.reviewFilter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'}"
           >
-            All (${r.totalQuestions})
+            All (${attemptedItems.length})
           </button>
           <button
             type="button"
@@ -844,20 +1372,37 @@ function renderResults() {
                 })
                 .join('')
         }
-        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center">
-          <label class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 cursor-pointer select-none">
-            <input
-              id="chk-guessed"
-              type="checkbox"
-              ${isGuessed ? 'checked' : ''}
-              class="w-4 h-4 rounded border-slate-300 text-[#0f2942] focus:ring-[#0f2942] cursor-pointer"
-            />
-            <span>Guessed / Not sure</span>
-          </label>
-        </div>
       </section>
     </main>
   `;
+
+  document.getElementById('btn-share-report')?.addEventListener('click', async () => {
+    const reportText = buildExamReportText();
+    const denom = r.earlyFinish ? r.attemptedCount : r.totalQuestions;
+    try {
+      await navigator.share({
+        title: `FL Class E Exam Report (${r.totalCorrect}/${denom})`,
+        text: reportText,
+      });
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      try {
+        await copyTextToClipboard(reportText);
+        triggerCopyFeedback();
+      } catch {
+        // Ignore clipboard errors
+      }
+    }
+  });
+
+  document.getElementById('btn-copy-report')?.addEventListener('click', async () => {
+    try {
+      await copyTextToClipboard(buildExamReportText());
+      triggerCopyFeedback();
+    } catch {
+      // Ignore clipboard errors
+    }
+  });
 
   document.querySelectorAll('.filter-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -886,7 +1431,14 @@ function render() {
 
 // Keyboard shortcuts during exam: 1-3 or A-C to pick option, ArrowLeft/ArrowRight to navigate, F to flag
 window.addEventListener('keydown', (e) => {
-  if (state.view !== 'exam' || state.mapOpen || state.confirmSubmitOpen) return;
+  if (
+    state.view !== 'exam' ||
+    state.mapOpen ||
+    state.confirmSubmitOpen ||
+    state.earlyPassModalOpen
+  ) {
+    return;
+  }
   if (e.metaKey || e.ctrlKey || e.altKey) return;
 
   const key = e.key.toLowerCase();
@@ -902,14 +1454,13 @@ window.addEventListener('keydown', (e) => {
     state.answers[state.currentIndex] = 2;
     saveActiveSession();
     renderExam();
-  } else if (key === 'arrowleft' && state.currentIndex > 0) {
-    state.currentIndex--;
-    saveActiveSession();
-    renderExam();
-  } else if (key === 'arrowright' && state.currentIndex < EXAM_TOTAL_QUESTIONS - 1) {
-    state.currentIndex++;
-    saveActiveSession();
-    renderExam();
+  } else if (key === 'arrowleft') {
+    navigatePrev();
+  } else if (key === 'arrowright') {
+    const isFinalUnlocked = findNextUnlockedIndex(state.currentIndex) === -1;
+    if (!isFinalUnlocked || state.answers[state.currentIndex] !== null) {
+      advanceNext();
+    }
   } else if (key === 'f') {
     state.flagged[state.currentIndex] = !state.flagged[state.currentIndex];
     saveActiveSession();

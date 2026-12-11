@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fl-class-e-pwa-v4';
+const CACHE_NAME = 'fl-class-e-pwa-v5';
 
 const CORE_ASSETS = [
   './',

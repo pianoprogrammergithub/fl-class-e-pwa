@@ -176,18 +176,22 @@ export function buildExam() {
 }
 
 /**
- * Grades a completed 50-question exam and updates localStorage history:
+ * Grades a completed (or early-finished) 50-question exam and updates localStorage history:
  * - Official Pass/Fail score counts all correct answers (including those marked "Guessed / Not sure").
+ * - If `options.earlyFinish` is true (user chose to stop after reaching 40 correct), unattempted
+ *   questions (`answers[i] === null`) are skipped and NOT penalized as missed in adaptive history.
  * - Missed questions are flagged `needsReview = true` with `correctStreakAfterMiss = 0`.
  * - Questions answered correctly while marked "Guessed / Not sure" are NOT credited toward confident
  *   mastery and are flagged `brushUp = true` so they resurface until answered correctly without guessing.
  * - Confident correct answers clear `brushUp` and increment `correctStreakAfterMiss` (clearing
  *   `needsReview` after 2 distinct confident correct sessions).
  */
-export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) {
+export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = [], options = {}) {
+  const earlyFinish = Boolean(options && options.earlyFinish);
   const history = loadHistory();
   const now = Date.now();
 
+  let attemptedCount = 0;
   let totalCorrect = 0;
   let signsCorrect = 0;
   let signsTotal = 0;
@@ -200,6 +204,12 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) 
   for (let i = 0; i < questions.length; i++) {
     const q = questions[i];
     const selected = answers[i];
+
+    if (earlyFinish && selected === null) {
+      continue;
+    }
+
+    attemptedCount++;
     const isCorrect = selected === q.correctIndex;
     const isGuessed = Boolean(guessed[i]);
 
@@ -261,8 +271,9 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) 
 
   saveHistory(history);
 
+  const denominator = earlyFinish ? Math.max(1, attemptedCount) : questions.length;
   const passed = totalCorrect >= EXAM_PASS_THRESHOLD;
-  const percentage = Math.round((totalCorrect / questions.length) * 100);
+  const percentage = Math.round((totalCorrect / denominator) * 100);
   const categories = Array.from(categoryMap.values()).sort((a, b) =>
     a.category.localeCompare(b.category)
   );
@@ -270,6 +281,8 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) 
   const result = {
     completedAt: now,
     totalQuestions: questions.length,
+    attemptedCount,
+    earlyFinish,
     totalCorrect,
     percentage,
     passed,
@@ -288,6 +301,8 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = []) 
     completedAt: now,
     totalCorrect,
     totalQuestions: questions.length,
+    attemptedCount,
+    earlyFinish,
     percentage,
     passed,
     signsCorrect,
