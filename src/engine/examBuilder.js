@@ -186,7 +186,14 @@ export function buildExam() {
  * - Confident correct answers clear `brushUp` and increment `correctStreakAfterMiss` (clearing
  *   `needsReview` after 2 distinct confident correct sessions).
  */
-export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = [], options = {}) {
+export function scoreAndRecordExam(
+  questions,
+  answers,
+  elapsedMs,
+  guessed = [],
+  options = {},
+  flagged = []
+) {
   const earlyFinish = Boolean(options && options.earlyFinish);
   const history = loadHistory();
   const now = Date.now();
@@ -200,6 +207,7 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = [], 
   let guessedCount = 0;
   let luckyGuessesCount = 0;
   const categoryMap = new Map();
+  const attemptItems = [];
 
   for (let i = 0; i < questions.length; i++) {
     const q = questions[i];
@@ -212,6 +220,14 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = [], 
     attemptedCount++;
     const isCorrect = selected === q.correctIndex;
     const isGuessed = Boolean(guessed[i]);
+    const isFlagged = Boolean(flagged[i]);
+
+    attemptItems.push({
+      qId: q.id,
+      userAnswer: selected,
+      isGuessed,
+      isFlagged,
+    });
 
     if (isCorrect) totalCorrect++;
     if (isGuessed) {
@@ -312,8 +328,213 @@ export function scoreAndRecordExam(questions, answers, elapsedMs, guessed = [], 
     guessedCount,
     luckyGuessesCount,
     elapsedMs,
+    items: attemptItems,
   });
   saveAttempts(attempts);
 
   return result;
+}
+
+/**
+ * Computes comprehensive progress statistics across the 500-question pool and attempt history.
+ */
+export function getDetailedStatistics() {
+  const all = getAllQuestions();
+  const history = loadHistory();
+  const attempts = loadAttempts();
+
+  const tallyGroup = (pool) => {
+    let mastered = 0;
+    let needsReview = 0;
+    let brushUp = 0;
+    let unseen = 0;
+    for (const q of pool) {
+      const rec = history[q.id];
+      if (!rec || !rec.seenCount) {
+        unseen++;
+      } else if (rec.needsReview) {
+        needsReview++;
+      } else if (rec.brushUp) {
+        brushUp++;
+      } else {
+        mastered++;
+      }
+    }
+    return {
+      total: pool.length,
+      seen: pool.length - unseen,
+      mastered,
+      needsReview,
+      brushUp,
+      unseen,
+    };
+  };
+
+  const overall = tallyGroup(all);
+  const signs = tallyGroup(all.filter((q) => q.group === 'signs'));
+  const laws = tallyGroup(all.filter((q) => q.group === 'laws'));
+
+  const attemptCount = attempts.length;
+  const passedCount = attempts.filter((a) => a.passed).length;
+  const passRate = attemptCount > 0 ? Math.round((passedCount / attemptCount) * 100) : 0;
+  const latestAttempt = attempts[0] || null;
+
+  let bestAttempt = null;
+  for (const a of attempts) {
+    if (
+      !bestAttempt ||
+      a.percentage > bestAttempt.percentage ||
+      (a.percentage === bestAttempt.percentage && a.totalCorrect > bestAttempt.totalCorrect)
+    ) {
+      bestAttempt = a;
+    }
+  }
+
+  return {
+    overall,
+    signs,
+    laws,
+    attemptCount,
+    passedCount,
+    passRate,
+    latestAttempt,
+    bestAttempt,
+    attempts,
+  };
+}
+
+/**
+ * Reconstructs full review state from a saved attempt record that contains `items`.
+ * Returns null for older summary-only attempt records without item details.
+ */
+export function hydrateAttemptForReview(attempt) {
+  if (!attempt || !Array.isArray(attempt.items) || attempt.items.length === 0) {
+    return null;
+  }
+
+  const byId = new Map(getAllQuestions().map((q) => [q.id, q]));
+  const questions = [];
+  const answers = [];
+  const guessed = [];
+  const flagged = [];
+  const categoryMap = new Map();
+
+  for (const item of attempt.items) {
+    const q = byId.get(item.qId);
+    if (!q) continue;
+    questions.push(q);
+    answers.push(item.userAnswer ?? null);
+    guessed.push(Boolean(item.isGuessed));
+    flagged.push(Boolean(item.isFlagged));
+
+    const catStats = categoryMap.get(q.category) || { category: q.category, correct: 0, total: 0 };
+    catStats.total++;
+    if (item.userAnswer === q.correctIndex) catStats.correct++;
+    categoryMap.set(q.category, catStats);
+  }
+
+  if (questions.length === 0) return null;
+
+  const categories = Array.from(categoryMap.values()).sort((a, b) =>
+    a.category.localeCompare(b.category)
+  );
+
+  const results = {
+    completedAt: attempt.completedAt,
+    totalQuestions: attempt.totalQuestions ?? EXAM_TOTAL_QUESTIONS,
+    attemptedCount: attempt.attemptedCount ?? questions.length,
+    earlyFinish: Boolean(attempt.earlyFinish),
+    totalCorrect: attempt.totalCorrect,
+    percentage: attempt.percentage,
+    passed: Boolean(attempt.passed),
+    signsCorrect: attempt.signsCorrect ?? 0,
+    signsTotal: attempt.signsTotal ?? 0,
+    lawsCorrect: attempt.lawsCorrect ?? 0,
+    lawsTotal: attempt.lawsTotal ?? 0,
+    guessedCount: attempt.guessedCount ?? guessed.filter(Boolean).length,
+    luckyGuessesCount: attempt.luckyGuessesCount ?? 0,
+    elapsedMs: attempt.elapsedMs ?? 0,
+    categories,
+  };
+
+  return { questions, answers, guessed, flagged, results };
+}
+
+/**
+ * Builds a canonical JSON backup payload containing full adaptive history and attempts.
+ */
+export function exportProgressBackup() {
+  const all = getAllQuestions();
+  return {
+    schemaVersion: 1,
+    exportedAt: new Date().toISOString(),
+    poolSize: all.length,
+    history: loadHistory(),
+    attempts: loadAttempts(),
+  };
+}
+
+/**
+ * Validates and restores a JSON backup payload into localStorage.
+ */
+export function importProgressBackup(rawData) {
+  if (!rawData || typeof rawData !== 'object' || Array.isArray(rawData)) {
+    return { ok: false, error: 'Invalid backup file: expected a JSON object.' };
+  }
+
+  if (rawData.schemaVersion !== 1) {
+    return {
+      ok: false,
+      error: `Unsupported backup schema version (${String(rawData.schemaVersion)}). Expected schemaVersion: 1.`,
+    };
+  }
+
+  if (!rawData.history || typeof rawData.history !== 'object' || Array.isArray(rawData.history)) {
+    return { ok: false, error: 'Invalid backup file: missing or malformed "history" object.' };
+  }
+
+  if (!Array.isArray(rawData.attempts)) {
+    return { ok: false, error: 'Invalid backup file: missing or malformed "attempts" array.' };
+  }
+
+  const sanitizedHistory = {};
+  for (const [qId, rec] of Object.entries(rawData.history)) {
+    if (!rec || typeof rec !== 'object' || typeof rec.seenCount !== 'number' || rec.seenCount < 0) {
+      return { ok: false, error: `Invalid history record for question "${qId}".` };
+    }
+    sanitizedHistory[qId] = {
+      seenCount: Math.floor(rec.seenCount),
+      needsReview: Boolean(rec.needsReview),
+      brushUp: Boolean(rec.brushUp),
+      correctStreakAfterMiss:
+        typeof rec.correctStreakAfterMiss === 'number' && rec.correctStreakAfterMiss >= 0
+          ? Math.floor(rec.correctStreakAfterMiss)
+          : 0,
+      lastSeenAt: typeof rec.lastSeenAt === 'number' ? rec.lastSeenAt : 0,
+    };
+  }
+
+  const sanitizedAttempts = [];
+  for (let i = 0; i < Math.min(25, rawData.attempts.length); i++) {
+    const a = rawData.attempts[i];
+    if (
+      !a ||
+      typeof a !== 'object' ||
+      typeof a.totalCorrect !== 'number' ||
+      typeof a.totalQuestions !== 'number' ||
+      typeof a.passed !== 'boolean'
+    ) {
+      return { ok: false, error: `Invalid attempt entry at index ${i}.` };
+    }
+    sanitizedAttempts.push(a);
+  }
+
+  saveHistory(sanitizedHistory);
+  saveAttempts(sanitizedAttempts);
+
+  return {
+    ok: true,
+    historyCount: Object.keys(sanitizedHistory).length,
+    attemptCount: sanitizedAttempts.length,
+  };
 }

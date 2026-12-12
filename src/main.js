@@ -6,8 +6,12 @@ import {
   EXAM_SIGNS_COUNT,
   EXAM_TOTAL_QUESTIONS,
   buildExam,
+  exportProgressBackup,
+  getDetailedStatistics,
   getPoolCounts,
   getProgressSummary,
+  hydrateAttemptForReview,
+  importProgressBackup,
   scoreAndRecordExam,
 } from './engine/examBuilder.js';
 
@@ -18,7 +22,7 @@ const REPORT_EMAIL_TO = 'vinaypawan@gmail.com';
 const app = document.getElementById('app');
 
 let state = {
-  view: 'lobby', // 'lobby' | 'exam' | 'results'
+  view: 'home', // 'home' | 'exam' | 'results' | 'stats'
   questions: [],
   answers: [],
   locked: [],
@@ -34,7 +38,9 @@ let state = {
   confirmSubmitOpen: false,
   results: null,
   reviewFilter: 'all', // 'all' | 'missed' | 'flagged' | 'guessed'
+  reviewReturnTo: 'home', // 'home' | 'stats'
   copyFeedback: false,
+  backupNotice: null, // { type: 'success' | 'error', text: string } | null
 };
 
 let timerInterval = null;
@@ -82,6 +88,20 @@ function formatDateTime(ts) {
   } catch {
     return new Date(ts).toISOString();
   }
+}
+
+function formatBackupFilename() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `fl-class-e-progress-${y}-${m}-${d}.json`;
+}
+
+function formatAttemptScore(a) {
+  if (!a) return '—';
+  const denom = a.earlyFinish ? (a.attemptedCount ?? a.totalQuestions) : a.totalQuestions;
+  return `${a.totalCorrect}/${denom} (${a.percentage}%)`;
 }
 
 function saveActiveSession() {
@@ -321,6 +341,35 @@ function lockCurrentIfAnswered() {
   return true;
 }
 
+function goHome() {
+  if (state.view === 'exam') {
+    saveActiveSession();
+    stopTimer();
+    stopConfetti();
+  }
+  state.mapOpen = false;
+  state.confirmSubmitOpen = false;
+  state.earlyPassModalOpen = false;
+  state.backupNotice = null;
+  state.view = 'home';
+  render();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function goStats() {
+  if (state.view === 'exam') {
+    saveActiveSession();
+    stopTimer();
+    stopConfetti();
+  }
+  state.mapOpen = false;
+  state.confirmSubmitOpen = false;
+  state.earlyPassModalOpen = false;
+  state.view = 'stats';
+  render();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
 function startNewExam() {
   stopConfetti();
   const questions = buildExam();
@@ -342,7 +391,9 @@ function startNewExam() {
     confirmSubmitOpen: false,
     results: null,
     reviewFilter: 'all',
+    reviewReturnTo: 'home',
     copyFeedback: false,
+    backupNotice: null,
   };
   saveActiveSession();
   startTimer();
@@ -376,9 +427,10 @@ function resumeSavedExam() {
     questions: saved.questions,
     answers: saved.answers,
     locked,
-    flagged: Array.isArray(saved.flagged) && saved.flagged.length === EXAM_TOTAL_QUESTIONS
-      ? saved.flagged
-      : new Array(EXAM_TOTAL_QUESTIONS).fill(false),
+    flagged:
+      Array.isArray(saved.flagged) && saved.flagged.length === EXAM_TOTAL_QUESTIONS
+        ? saved.flagged
+        : new Array(EXAM_TOTAL_QUESTIONS).fill(false),
     guessed:
       Array.isArray(saved.guessed) && saved.guessed.length === EXAM_TOTAL_QUESTIONS
         ? saved.guessed
@@ -393,7 +445,9 @@ function resumeSavedExam() {
     confirmSubmitOpen: false,
     results: null,
     reviewFilter: 'all',
+    reviewReturnTo: 'home',
     copyFeedback: false,
+    backupNotice: null,
   };
 
   if (state.endTime <= Date.now()) {
@@ -403,15 +457,21 @@ function resumeSavedExam() {
 
   startTimer();
   render();
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 function finishExam({ earlyFinish = false } = {}) {
   stopTimer();
   stopConfetti();
   const elapsedMs = Math.min(EXAM_DURATION_MS, Math.max(0, Date.now() - state.startedAt));
-  const results = scoreAndRecordExam(state.questions, state.answers, elapsedMs, state.guessed, {
-    earlyFinish,
-  });
+  const results = scoreAndRecordExam(
+    state.questions,
+    state.answers,
+    elapsedMs,
+    state.guessed,
+    { earlyFinish },
+    state.flagged
+  );
   clearActiveSession();
   state.view = 'results';
   state.results = results;
@@ -419,7 +479,24 @@ function finishExam({ earlyFinish = false } = {}) {
   state.confirmSubmitOpen = false;
   state.earlyPassModalOpen = false;
   state.reviewFilter = 'all';
+  state.reviewReturnTo = 'home';
   state.copyFeedback = false;
+  render();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function openSavedAttemptReview(attempt) {
+  const hydrated = hydrateAttemptForReview(attempt);
+  if (!hydrated) return;
+  state.questions = hydrated.questions;
+  state.answers = hydrated.answers;
+  state.guessed = hydrated.guessed;
+  state.flagged = hydrated.flagged;
+  state.results = hydrated.results;
+  state.reviewFilter = 'all';
+  state.reviewReturnTo = 'stats';
+  state.copyFeedback = false;
+  state.view = 'results';
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -483,7 +560,7 @@ function jumpToUnlockedQuestion(targetIdx) {
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
-function renderLobby() {
+function renderHome() {
   const pool = getPoolCounts();
   const summary = getProgressSummary();
   const savedSession = loadActiveSession();
@@ -506,11 +583,104 @@ function renderLobby() {
           <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300">FLHSMV Official Format</p>
           <h1 class="text-lg font-bold tracking-tight">Florida Class E Knowledge Exam</h1>
         </div>
-        <span class="text-xs font-semibold px-2.5 py-1 rounded bg-white/10 text-slate-100">50 Questions</span>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded bg-white/10 text-slate-100">${pool.total} Qs</span>
       </div>
     </header>
 
     <main class="flex-1 max-w-2xl w-full mx-auto px-4 py-6 flex flex-col gap-5">
+      ${
+        savedSession
+          ? `
+        <section class="bg-sky-50 rounded-xl border-2 border-[#0f2942]/30 shadow-xs p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-sky-800">Exam In Progress</p>
+              <p class="text-sm font-semibold text-slate-900 mt-0.5 tabular-nums">
+                ${savedSession.answers.filter((a) => a !== null).length} of ${EXAM_TOTAL_QUESTIONS} answered · ${formatCountdown(savedSession.endTime - Date.now())} remaining
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <button
+              id="btn-resume-exam"
+              type="button"
+              class="flex-1 py-3 px-4 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] active:bg-[#0a1d2f] text-white font-semibold text-sm shadow-xs cursor-pointer transition-colors"
+            >
+              Resume In-Progress Exam
+            </button>
+            <button
+              id="btn-start-exam"
+              type="button"
+              class="py-3 px-4 rounded-xl bg-white hover:bg-slate-100 text-slate-800 font-semibold text-sm border border-slate-300 cursor-pointer transition-colors"
+            >
+              Start New 50-Question Exam
+            </button>
+          </div>
+        </section>
+      `
+          : ''
+      }
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <button
+          id="${savedSession ? 'btn-enter-test-resume' : 'btn-start-exam'}"
+          type="button"
+          class="text-left p-5 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] active:bg-[#0a1d2f] text-white shadow-xs cursor-pointer transition-colors flex flex-col justify-between gap-3"
+        >
+          <div>
+            <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-white/15 text-sky-200">
+              50 Questions · 60 Min
+            </span>
+            <h2 class="text-lg font-bold mt-2.5">Enter Test Mode</h2>
+            <p class="text-xs text-slate-200 mt-1 leading-relaxed">
+              ${
+                savedSession
+                  ? 'Continue your active 50-question FLHSMV kiosk exam right where you left off.'
+                  : 'Start a fresh official-format 50-question exam (38 Laws + 12 Signs).'
+              }
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-sky-200">
+            ${savedSession ? 'Resume Exam →' : 'Start Exam →'}
+          </span>
+        </button>
+
+        <button
+          id="btn-view-stats"
+          type="button"
+          class="text-left p-5 rounded-xl bg-white hover:bg-slate-50 active:bg-slate-100 text-slate-900 border-2 border-slate-200 shadow-xs cursor-pointer transition-colors flex flex-col justify-between gap-3"
+        >
+          <div>
+            <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-700 tabular-nums">
+              ${summary.attemptCount} ${summary.attemptCount === 1 ? 'Exam' : 'Exams'} · ${summary.seenCount}/${summary.totalPool} Seen
+            </span>
+            <h2 class="text-lg font-bold mt-2.5">View Statistics</h2>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              Pool mastery tiers, past-exam drilldown, and JSON backup export, share &amp; restore.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-[#0f2942]">Open Statistics &amp; Data →</span>
+        </button>
+      </section>
+
+      ${
+        summary.attemptCount > 0 || summary.seenCount > 0
+          ? `
+        <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-4">
+          <div class="flex items-center justify-between text-xs text-slate-600">
+            <span>Pool Covered: <strong class="text-slate-900 tabular-nums">${summary.seenCount} / ${summary.totalPool}</strong></span>
+            <span>Completed Exams: <strong class="text-slate-900 tabular-nums">${summary.attemptCount}</strong> (${summary.passedCount} passed)</span>
+          </div>
+          ${
+            lastAttemptText
+              ? `<p class="text-xs text-slate-500 mt-2">Last attempt: <strong class="text-slate-800">${escapeHtml(lastAttemptText)}</strong></p>`
+              : ''
+          }
+        </section>
+      `
+          : ''
+      }
+
       <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
         <h2 class="text-base font-bold text-slate-900 mb-3">Official Exam Parameters</h2>
         <dl class="grid grid-cols-2 gap-3 text-sm">
@@ -541,60 +711,13 @@ function renderLobby() {
           <p><strong>Adaptive selection:</strong> Prioritizes unseen questions first, then resurfaces previously missed items and lucky guesses until answered confidently.</p>
         </div>
       </section>
-
-      ${
-        summary.attemptCount > 0 || summary.seenCount > 0
-          ? `
-        <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-4">
-          <div class="flex items-center justify-between text-xs text-slate-600">
-            <span>Pool Covered: <strong class="text-slate-900">${summary.seenCount} / ${summary.totalPool}</strong></span>
-            <span>Completed Exams: <strong class="text-slate-900">${summary.attemptCount}</strong> (${summary.passedCount} passed)</span>
-          </div>
-          ${
-            lastAttemptText
-              ? `<p class="text-xs text-slate-500 mt-2">Last attempt: <strong class="text-slate-800">${escapeHtml(lastAttemptText)}</strong></p>`
-              : ''
-          }
-        </section>
-      `
-          : ''
-      }
-
-      <div class="flex flex-col gap-3 mt-1">
-        ${
-          savedSession
-            ? `
-          <button
-            id="btn-resume-exam"
-            type="button"
-            class="w-full py-3.5 px-5 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] active:bg-[#0a1d2f] text-white font-semibold text-base shadow-xs cursor-pointer transition-colors"
-          >
-            Resume Exam in Progress (${savedSession.answers.filter((a) => a !== null).length}/50 Answered)
-          </button>
-          <button
-            id="btn-start-exam"
-            type="button"
-            class="w-full py-3 px-5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 font-semibold text-sm border border-slate-300 cursor-pointer transition-colors"
-          >
-            Discard Saved & Start Fresh 50-Question Exam
-          </button>
-        `
-            : `
-          <button
-            id="btn-start-exam"
-            type="button"
-            class="w-full py-4 px-5 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] active:bg-[#0a1d2f] text-white font-semibold text-base shadow-xs cursor-pointer transition-colors"
-          >
-            Start 50-Question Exam
-          </button>
-        `
-        }
-      </div>
     </main>
   `;
 
   document.getElementById('btn-start-exam')?.addEventListener('click', startNewExam);
   document.getElementById('btn-resume-exam')?.addEventListener('click', resumeSavedExam);
+  document.getElementById('btn-enter-test-resume')?.addEventListener('click', resumeSavedExam);
+  document.getElementById('btn-view-stats')?.addEventListener('click', goStats);
 }
 
 function renderExam() {
@@ -612,13 +735,23 @@ function renderExam() {
 
   app.innerHTML = `
     <header class="sticky top-0 z-20 bg-[#0f2942] text-white border-b border-slate-800">
-      <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-        <div class="min-w-0">
-          <div class="text-sm font-bold leading-tight">Question ${state.currentIndex + 1} of ${EXAM_TOTAL_QUESTIONS}</div>
-          <div class="text-xs text-slate-300 mt-0.5 tabular-nums">Answered: ${answeredCount} / ${EXAM_TOTAL_QUESTIONS}</div>
+      <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button
+            id="btn-exam-home"
+            type="button"
+            class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer transition-colors shrink-0"
+            title="Return to Home (progress is saved)"
+          >
+            Home
+          </button>
+          <div class="min-w-0">
+            <div class="text-sm font-bold leading-tight truncate">Question ${state.currentIndex + 1} of ${EXAM_TOTAL_QUESTIONS}</div>
+            <div class="text-xs text-slate-300 mt-0.5 tabular-nums">Answered: ${answeredCount} / ${EXAM_TOTAL_QUESTIONS}</div>
+          </div>
         </div>
 
-        <div class="flex items-center gap-2">
+        <div class="flex items-center gap-2 shrink-0">
           <div
             id="exam-timer"
             aria-label="Time remaining"
@@ -774,6 +907,8 @@ function renderExam() {
     ${state.confirmSubmitOpen ? renderConfirmSubmitModal(answeredCount) : ''}
     ${state.earlyPassModalOpen ? renderEarlyPassModal() : ''}
   `;
+
+  document.getElementById('btn-exam-home')?.addEventListener('click', goHome);
 
   document.querySelectorAll('.option-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -986,6 +1121,348 @@ function renderEarlyPassModal() {
   `;
 }
 
+function renderStats() {
+  const stats = getDetailedStatistics();
+  const savedSession = loadActiveSession();
+  const pctOf = (n, total) => (total > 0 ? Math.round((n / total) * 100) : 0);
+
+  const mPct = pctOf(stats.overall.mastered, stats.overall.total);
+  const rPct = pctOf(stats.overall.needsReview, stats.overall.total);
+  const bPct = pctOf(stats.overall.brushUp, stats.overall.total);
+
+  app.innerHTML = `
+    <header class="bg-[#0f2942] text-white border-b border-slate-800">
+      <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between gap-3">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300">Progress &amp; Backup</p>
+          <h1 class="text-lg font-bold tracking-tight">Statistics &amp; History</h1>
+        </div>
+        <div class="flex items-center gap-2">
+          <button
+            id="btn-stats-home"
+            type="button"
+            class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
+          >
+            ← Home
+          </button>
+          <button
+            id="btn-stats-test"
+            type="button"
+            class="px-3 py-1.5 rounded-lg bg-sky-500/25 hover:bg-sky-500/35 border border-sky-300/30 text-xs font-semibold cursor-pointer"
+          >
+            ${savedSession ? 'Resume Exam' : 'Enter Test Mode'}
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-6 flex flex-col gap-5">
+      <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
+        <h2 class="text-sm font-bold text-slate-900 mb-3">Exam Performance Summary</h2>
+        <dl class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <dt class="text-xs text-slate-500 font-medium">Completed</dt>
+            <dd class="text-lg font-extrabold text-slate-900 mt-0.5 tabular-nums">${stats.attemptCount}</dd>
+            <p class="text-[11px] text-slate-500 mt-0.5">Last 25 stored</p>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <dt class="text-xs text-slate-500 font-medium">Pass Rate</dt>
+            <dd class="text-lg font-extrabold ${stats.attemptCount > 0 && stats.passRate >= 80 ? 'text-emerald-700' : 'text-slate-900'} mt-0.5 tabular-nums">
+              ${stats.attemptCount > 0 ? `${stats.passRate}%` : '—'}
+            </dd>
+            <p class="text-[11px] text-slate-500 mt-0.5 tabular-nums">${stats.passedCount} / ${stats.attemptCount} passed</p>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <dt class="text-xs text-slate-500 font-medium">Latest Score</dt>
+            <dd class="text-base font-extrabold text-slate-900 mt-1 tabular-nums">${formatAttemptScore(stats.latestAttempt)}</dd>
+            <p class="text-[11px] text-slate-500 mt-0.5">${stats.latestAttempt ? (stats.latestAttempt.passed ? 'PASS' : 'FAIL') : 'No attempts yet'}</p>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <dt class="text-xs text-slate-500 font-medium">Best Score</dt>
+            <dd class="text-base font-extrabold text-emerald-700 mt-1 tabular-nums">${formatAttemptScore(stats.bestAttempt)}</dd>
+            <p class="text-[11px] text-slate-500 mt-0.5">${stats.bestAttempt ? formatDateTime(stats.bestAttempt.completedAt) : '—'}</p>
+          </div>
+        </dl>
+      </section>
+
+      <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 class="text-sm font-bold text-slate-900">500-Question Pool Mastery</h2>
+          <span class="text-xs font-semibold text-slate-600 tabular-nums">
+            Seen: ${stats.overall.seen} / ${stats.overall.total} (${pctOf(stats.overall.seen, stats.overall.total)}%)
+          </span>
+        </div>
+
+        <div class="w-full h-3 rounded-full bg-slate-100 overflow-hidden flex border border-slate-200/80 mb-4" aria-label="Pool mastery breakdown">
+          <div style="width:${mPct}%" class="bg-emerald-500 h-full" title="Confidently Mastered"></div>
+          <div style="width:${bPct}%" class="bg-amber-400 h-full" title="Lucky Guesses (Brush-Up)"></div>
+          <div style="width:${rPct}%" class="bg-rose-500 h-full" title="Needs Review (Missed)"></div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+          <div class="rounded-lg p-3 bg-emerald-50/70 border border-emerald-200">
+            <div class="text-emerald-800 font-medium">Confidently Mastered</div>
+            <div class="text-lg font-extrabold text-emerald-950 mt-0.5 tabular-nums">${stats.overall.mastered}</div>
+          </div>
+          <div class="rounded-lg p-3 bg-rose-50/70 border border-rose-200">
+            <div class="text-rose-800 font-medium">Needs Review (Missed)</div>
+            <div class="text-lg font-extrabold text-rose-950 mt-0.5 tabular-nums">${stats.overall.needsReview}</div>
+          </div>
+          <div class="rounded-lg p-3 bg-amber-50/70 border border-amber-200">
+            <div class="text-amber-900 font-medium">Lucky Guesses</div>
+            <div class="text-lg font-extrabold text-amber-950 mt-0.5 tabular-nums">${stats.overall.brushUp}</div>
+          </div>
+          <div class="rounded-lg p-3 bg-slate-50 border border-slate-200">
+            <div class="text-slate-600 font-medium">Unseen</div>
+            <div class="text-lg font-extrabold text-slate-900 mt-0.5 tabular-nums">${stats.overall.unseen}</div>
+          </div>
+        </div>
+
+        <div class="mt-4 pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <div class="flex items-center justify-between font-semibold text-slate-800">
+              <span>Road Signs (${stats.signs.total})</span>
+              <span class="tabular-nums">${stats.signs.seen}/${stats.signs.total} seen</span>
+            </div>
+            <p class="text-slate-500 mt-1 tabular-nums">
+              Mastered: ${stats.signs.mastered} · Missed: ${stats.signs.needsReview} · Lucky: ${stats.signs.brushUp} · Unseen: ${stats.signs.unseen}
+            </p>
+          </div>
+          <div class="bg-slate-50 rounded-lg p-3 border border-slate-200/80">
+            <div class="flex items-center justify-between font-semibold text-slate-800">
+              <span>Traffic Laws (${stats.laws.total})</span>
+              <span class="tabular-nums">${stats.laws.seen}/${stats.laws.total} seen</span>
+            </div>
+            <p class="text-slate-500 mt-1 tabular-nums">
+              Mastered: ${stats.laws.mastered} · Missed: ${stats.laws.needsReview} · Lucky: ${stats.laws.brushUp} · Unseen: ${stats.laws.unseen}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
+        <h2 class="text-sm font-bold text-slate-900">Export, Share &amp; Restore Progress (JSON)</h2>
+        <p class="text-xs text-slate-600 mt-1">
+          Back up your adaptive mastery history and recent exam attempts as a JSON file, share it via iPhone AirDrop/Messages/Mail, or restore a backup on any device.
+        </p>
+
+        ${
+          state.backupNotice
+            ? `
+          <div class="mt-3 px-3 py-2.5 rounded-lg text-xs font-medium border ${
+            state.backupNotice.type === 'success'
+              ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
+              : 'bg-rose-50 border-rose-200 text-rose-900'
+          }">
+            ${escapeHtml(state.backupNotice.text)}
+          </div>
+        `
+            : ''
+        }
+
+        <div class="mt-3.5 flex flex-wrap items-center gap-2.5">
+          <button
+            id="btn-download-json"
+            type="button"
+            class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-[#0f2942] hover:bg-[#163a5c] text-white text-xs font-semibold cursor-pointer transition-colors"
+          >
+            Save / Download JSON
+          </button>
+          <button
+            id="btn-share-json"
+            type="button"
+            class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-semibold cursor-pointer transition-colors"
+          >
+            Share JSON
+          </button>
+          <label
+            for="input-import-json"
+            class="flex-1 sm:flex-none text-center px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-semibold cursor-pointer transition-colors"
+          >
+            Import JSON
+          </label>
+          <input
+            id="input-import-json"
+            type="file"
+            accept="application/json,.json"
+            class="sr-only"
+          />
+        </div>
+      </section>
+
+      <section class="bg-white rounded-xl border border-slate-200 shadow-xs p-5">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 class="text-sm font-bold text-slate-900">Recent Attempts (Last ${stats.attempts.length})</h2>
+          <span class="text-xs text-slate-500">Tap an attempt to open full review</span>
+        </div>
+
+        ${
+          stats.attempts.length === 0
+            ? `<p class="text-sm text-slate-500 py-4 text-center">No completed exams yet. Enter Test Mode to take your first 50-question exam.</p>`
+            : `
+          <div class="flex flex-col gap-2.5">
+            ${stats.attempts
+              .map((a, idx) => {
+                const hasDetails = Array.isArray(a.items) && a.items.length > 0;
+                const badgeText = a.passed ? (a.earlyFinish ? 'EARLY PASS' : 'PASS') : 'FAIL';
+                const badgeCls = a.passed
+                  ? 'bg-emerald-100 text-emerald-800'
+                  : 'bg-rose-100 text-rose-800';
+                const denom = a.earlyFinish ? (a.attemptedCount ?? a.totalQuestions) : a.totalQuestions;
+
+                return `
+                  <button
+                    type="button"
+                    data-attempt-index="${idx}"
+                    ${hasDetails ? '' : 'disabled'}
+                    class="attempt-row w-full text-left p-3.5 rounded-xl border transition-colors ${
+                      hasDetails
+                        ? 'border-slate-200 bg-slate-50/70 hover:bg-sky-50/60 hover:border-sky-300 cursor-pointer'
+                        : 'border-slate-200/70 bg-slate-50/40 opacity-80 cursor-default'
+                    }"
+                  >
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div class="flex items-center gap-2">
+                        <span class="px-2 py-0.5 rounded text-[11px] font-bold ${badgeCls}">${badgeText}</span>
+                        <span class="text-sm font-extrabold text-slate-900 tabular-nums">${a.totalCorrect}/${denom} (${a.percentage}%)</span>
+                      </div>
+                      <span class="text-xs text-slate-500">${escapeHtml(formatDateTime(a.completedAt))}</span>
+                    </div>
+                    <div class="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 tabular-nums">
+                      <span>Signs: ${a.signsCorrect}/${a.signsTotal} · Laws: ${a.lawsCorrect}/${a.lawsTotal} · Lucky: ${a.luckyGuessesCount ?? 0} · ${formatDuration(a.elapsedMs ?? 0)}</span>
+                      <span class="font-semibold ${hasDetails ? 'text-[#0f2942]' : 'text-slate-400'}">
+                        ${hasDetails ? 'Review →' : 'Summary only'}
+                      </span>
+                    </div>
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+        `
+        }
+      </section>
+    </main>
+  `;
+
+  document.getElementById('btn-stats-home')?.addEventListener('click', goHome);
+  document.getElementById('btn-stats-test')?.addEventListener('click', () => {
+    if (loadActiveSession()) {
+      resumeSavedExam();
+    } else {
+      startNewExam();
+    }
+  });
+
+  document.getElementById('btn-download-json')?.addEventListener('click', () => {
+    try {
+      const payload = exportProgressBackup();
+      const jsonStr = JSON.stringify(payload, null, 2);
+      const blob = new Blob([jsonStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = formatBackupFilename();
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      state.backupNotice = {
+        type: 'success',
+        text: `Downloaded ${a.download} (${Object.keys(payload.history).length} questions tracked, ${payload.attempts.length} attempts).`,
+      };
+      renderStats();
+    } catch {
+      state.backupNotice = {
+        type: 'error',
+        text: 'Could not generate JSON download in this browser.',
+      };
+      renderStats();
+    }
+  });
+
+  document.getElementById('btn-share-json')?.addEventListener('click', async () => {
+    const payload = exportProgressBackup();
+    const jsonStr = JSON.stringify(payload, null, 2);
+    const filename = formatBackupFilename();
+
+    try {
+      if (typeof navigator.share === 'function') {
+        const file = new File([jsonStr], filename, { type: 'application/json' });
+        if (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] })) {
+          await navigator.share({
+            files: [file],
+            title: 'FL Class E Progress Backup',
+          });
+          return;
+        }
+        await navigator.share({
+          title: 'FL Class E Progress Backup',
+          text: jsonStr,
+        });
+        return;
+      }
+
+      await copyTextToClipboard(jsonStr);
+      state.backupNotice = {
+        type: 'success',
+        text: 'File sharing is unavailable in this browser — copied JSON backup to clipboard instead.',
+      };
+      renderStats();
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      try {
+        await copyTextToClipboard(jsonStr);
+        state.backupNotice = {
+          type: 'success',
+          text: 'Copied JSON backup to clipboard.',
+        };
+      } catch {
+        state.backupNotice = {
+          type: 'error',
+          text: 'Unable to share or copy JSON backup.',
+        };
+      }
+      renderStats();
+    }
+  });
+
+  document.getElementById('input-import-json')?.addEventListener('change', async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const parsed = JSON.parse(text);
+      const outcome = importProgressBackup(parsed);
+      if (outcome.ok) {
+        state.backupNotice = {
+          type: 'success',
+          text: `Backup restored: ${outcome.historyCount} question records and ${outcome.attemptCount} exam attempts loaded.`,
+        };
+      } else {
+        state.backupNotice = {
+          type: 'error',
+          text: outcome.error,
+        };
+      }
+    } catch {
+      state.backupNotice = {
+        type: 'error',
+        text: 'Could not parse JSON file. Please select a valid FL Class E progress backup (.json).',
+      };
+    }
+    renderStats();
+  });
+
+  document.querySelectorAll('.attempt-row').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.getAttribute('data-attempt-index'));
+      const attempt = stats.attempts[idx];
+      if (attempt) openSavedAttemptReview(attempt);
+    });
+  });
+}
+
 function getAttemptedItems(r) {
   return state.questions
     .map((q, index) => ({
@@ -1143,18 +1620,29 @@ function renderResults() {
 
   app.innerHTML = `
     <header class="bg-[#0f2942] text-white border-b border-slate-800">
-      <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between gap-2">
         <div>
-          <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300">Official Exam Result</p>
+          <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300">
+            ${state.reviewReturnTo === 'stats' ? `Saved Exam · ${escapeHtml(formatDateTime(r.completedAt))}` : 'Official Exam Result'}
+          </p>
           <h1 class="text-lg font-bold tracking-tight">Post-Exam Review</h1>
         </div>
-        <button
-          id="btn-back-lobby"
-          type="button"
-          class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
-        >
-          Lobby
-        </button>
+        <div class="flex items-center gap-2">
+          <button
+            id="btn-results-stats"
+            type="button"
+            class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
+          >
+            ${state.reviewReturnTo === 'stats' ? '← Statistics' : 'Statistics'}
+          </button>
+          <button
+            id="btn-back-home"
+            type="button"
+            class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
+          >
+            Home
+          </button>
+        </div>
       </div>
     </header>
 
@@ -1412,16 +1900,15 @@ function renderResults() {
   });
 
   document.getElementById('btn-new-exam')?.addEventListener('click', startNewExam);
-  document.getElementById('btn-back-lobby')?.addEventListener('click', () => {
-    state.view = 'lobby';
-    render();
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  });
+  document.getElementById('btn-results-stats')?.addEventListener('click', goStats);
+  document.getElementById('btn-back-home')?.addEventListener('click', goHome);
 }
 
 function render() {
-  if (state.view === 'lobby') {
-    renderLobby();
+  if (state.view === 'home') {
+    renderHome();
+  } else if (state.view === 'stats') {
+    renderStats();
   } else if (state.view === 'exam') {
     renderExam();
   } else {
